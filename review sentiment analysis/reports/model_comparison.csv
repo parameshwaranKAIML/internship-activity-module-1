@@ -1,0 +1,4 @@
+model_key,model_name,accuracy,precision_macro,recall_macro,f1_macro,warnings_count
+logistic_regression,Logistic Regression,0.5406,0.5433,0.5406,0.5411,0
+linear_svm,Linear SVM,0.5217,0.5234,0.5217,0.5221,0
+naive_bayes,Multinomial Naive Bayes,0.5128,0.5179,0.5127,0.5121,0

@@ -1,0 +1,908 @@
+sentence,cleaned_text,actual_label,predicted_label,is_correct
+I know they have polite employees as I experienced with the first gentleman.,i know they have polite employees as i experienced with the first gentleman,positive,neutral,False
+The Thirsty Beaver is a restaurant I have never been to but I will go someday most likely.,the thirsty beaver is a restaurant i have never been to but i will go someday most likely,neutral,negative,False
+The servers are always on their game.,the servers are always on their game,positive,positive,True
+Food gets delivery 1.5 hours after I made an order.,food gets delivery 1 5 hours after i made an order,negative,negative,True
+I know where I am making my next appointment!,i know where i am making my next appointment,positive,neutral,False
+"On Monday June 9, 2014 I had a computer printed prescription filled at your pharmacy.",on monday june 9 2014 i had a computer printed prescription filled at your pharmacy,neutral,neutral,True
+A masterpiece four years in the making .,a masterpiece four years in the making,positive,neutral,False
+Not even a spec of dust could I detect.,not even a spec of dust could i detect,positive,negative,False
+OM NOM FRIGGIN NOM!!!!,om nom friggin nom,positive,neutral,False
+"As we devoured the delightful visions we'd never seen before with our rapacious, prepubescent eyes, we knew we had to get the hell out of there soon because surely this was too good to be true and some freak was going to pounce on us any minute.",as we devoured the delightful visions we'd never seen before with our rapacious prepubescent eyes we knew we had to get the hell out of there soon because surely this was too good to be true and some freak was going to pounce on us any minute,positive,negative,False
+Stephen Earnhart 's homespun documentary Mule Skinner Blues has nothing but love for its posse of trailer park denizens .,stephen earnhart s homespun documentary mule skinner blues has nothing but love for its posse of trailer park denizens,positive,positive,True
+"It's so dark, one can barely read the menu, much less notice that I have morphed into the Grimace after my second vodka tonic.",it's so dark one can barely read the menu much less notice that i have morphed into the grimace after my second vodka tonic,negative,neutral,False
+About 3 weeks ago my wife's car needed new rims due to it being bent and tire due to it blowing on her on the freeway.,about 3 weeks ago my wife's car needed new rims due to it being bent and tire due to it blowing on her on the freeway,neutral,negative,False
+"-LRB- A -RRB- rare , beautiful film .",lrb a rrb rare beautiful film,positive,negative,False
+Plus tax .,plus tax,neutral,neutral,True
+I'm tired of going into places like Not Just Coffee or Hex and not being able to order a small.,i'm tired of going into places like not just coffee or hex and not being able to order a small,negative,negative,True
+It 's one of the saddest films I have ever seen that still manages to be uplifting but not overly sentimental .,it s one of the saddest films i have ever seen that still manages to be uplifting but not overly sentimental,positive,negative,False
+I arrived fairly early and I think she ran out of bread right after I ordered.,i arrived fairly early and i think she ran out of bread right after i ordered,negative,neutral,False
+One groan-inducing familiarity begets another .,one groan inducing familiarity begets another,negative,negative,True
+Think of it as a sort of comfort food for the mind .,think of it as a sort of comfort food for the mind,positive,positive,True
+The movie stays afloat thanks to its hallucinatory production design .,the movie stays afloat thanks to its hallucinatory production design,positive,positive,True
+"If it 's another regurgitated action movie you 're after , there 's no better film than Half Past Dead .",if it s another regurgitated action movie you re after there s no better film than half past dead,neutral,negative,False
+Pizza plus iced tea $23 plus tax.,pizza plus iced tea 23 plus tax,neutral,neutral,True
+**Do not come here if you're tight on time!,do not come here if you're tight on time,negative,negative,True
+... watching this film nearly provoked me to take my own life .,watching this film nearly provoked me to take my own life,negative,negative,True
+"The result is solemn and horrifying , yet strangely detached .",the result is solemn and horrifying yet strangely detached,negative,neutral,False
+The first time I went here they did a nice job.,the first time i went here they did a nice job,positive,neutral,False
+Let me first state that I am a MEAT eater and have always considered vegan food as nothing more than a side dish for a grilled steak.,let me first state that i am a meat eater and have always considered vegan food as nothing more than a side dish for a grilled steak,neutral,positive,False
+The woman said I don't know what to tell the angry man in the store,the woman said i don't know what to tell the angry man in the store,neutral,neutral,True
+"The tables that crowd the tiny space make the environment seem too cramped, and an intimate night out might be shared with the couple at the table next to you.",the tables that crowd the tiny space make the environment seem too cramped and an intimate night out might be shared with the couple at the table next to you,negative,negative,True
+Merchant effectively translates Naipaul 's lively mix of characters from the page to screen .,merchant effectively translates naipaul s lively mix of characters from the page to screen,positive,negative,False
+I decided to headed farther down the road and get some fries and try it again.,i decided to headed farther down the road and get some fries and try it again,neutral,neutral,True
+Not too far below the gloss you can still feel director Denis Villeneuve 's beating heart and the fondness he has for his characters .,not too far below the gloss you can still feel director denis villeneuve s beating heart and the fondness he has for his characters,positive,negative,False
+A sermonizing and lifeless paean to teenage dullards .,a sermonizing and lifeless paean to teenage dullards,negative,positive,False
+I walked up to the door and there were about five guys standing there.,i walked up to the door and there were about five guys standing there,neutral,negative,False
+I used to be a manager of Popeyes in Maryland in Washington DC.,i used to be a manager of popeyes in maryland in washington dc,neutral,neutral,True
+"The film 's greatest asset is how much it 's not just another connect-the-dots , spy-on-the-run picture .",the film s greatest asset is how much it s not just another connect the dots spy on the run picture,positive,negative,False
+It's a pretty busy place so finding a place to sit down might be difficult.,it's a pretty busy place so finding a place to sit down might be difficult,negative,negative,True
+"The luggage cart took someone's bags to the plane, however that plane was going to a different location.",the luggage cart took someone's bags to the plane however that plane was going to a different location,negative,negative,True
+I feel there is genuine attempt by Management to offer good service.,i feel there is genuine attempt by management to offer good service,positive,positive,True
+It was a lovely ride.,it was a lovely ride,positive,positive,True
+"Thank you for your attention,
+
+Carol",thank you for your attention carol,positive,neutral,False
+So close that we had to step back.,so close that we had to step back,negative,neutral,False
+"There were only 6 people when my fiancé and I visited Friday night for a drink, and I have no idea why.",there were only 6 people when my fianc and i visited friday night for a drink and i have no idea why,neutral,neutral,True
+We just stumbled across it last night and went in - not knowing anything about it.,we just stumbled across it last night and went in not knowing anything about it,neutral,neutral,True
+Who does that?,who does that,neutral,negative,False
+I loved it !,i loved it,positive,positive,True
+We were expecting wonderful friendly staff since it is minutes away from my home but we were surprised it was the oppositie,we were expecting wonderful friendly staff since it is minutes away from my home but we were surprised it was the oppositie,negative,positive,False
+Like a south-of-the-border Melrose Place .,like a south of the border melrose place,negative,negative,True
+"The nearest dealership at that time was in St Paul, MN.",the nearest dealership at that time was in st paul mn,neutral,neutral,True
+The one gripe I have about the pizza is that the crust needs a bit more of a chewiness as I found it to be slightly dense.,the one gripe i have about the pizza is that the crust needs a bit more of a chewiness as i found it to be slightly dense,negative,negative,True
+Propelled not by characters but by caricatures .,propelled not by characters but by caricatures,negative,negative,True
+"It may be an easy swipe to take , but this Barbershop just does n't make the cut .",it may be an easy swipe to take but this barbershop just does n't make the cut,negative,positive,False
+No harassment and I continue to service my vehicle there.,no harassment and i continue to service my vehicle there,positive,positive,True
+... In this incarnation its fizz is infectious .,in this incarnation its fizz is infectious,positive,positive,True
+"Wasabi is slight fare indeed , with the entire project having the feel of something tossed off quickly -LRB- like one of Hubert 's punches -RRB- , but it should go down smoothly enough with popcorn .",wasabi is slight fare indeed with the entire project having the feel of something tossed off quickly lrb like one of hubert s punches rrb but it should go down smoothly enough with popcorn,positive,negative,False
+"So young , so smart , such talent , such a wise \*\*\* .",so young so smart such talent such a wise,positive,neutral,False
+An Afterschool Special without the courage of its convictions .,an afterschool special without the courage of its convictions,negative,negative,True
+The ill-conceived modern-day ending falls flat where it should deliver a moral punch .,the ill conceived modern day ending falls flat where it should deliver a moral punch,negative,negative,True
+"We had a local independent Mercedes shop do a PPI a few months ago, and they came back with a laundry list of items that *needed* to be replaced (the sending units and fuel tank were Not on the list...), which was contradictory to the PPI done at the Mercedes repair shop and private dealership in Las Vegas where purchased.",we had a local independent mercedes shop do a ppi a few months ago and they came back with a laundry list of items that needed to be replaced the sending units and fuel tank were not on the list which was contradictory to the ppi done at the mercedes repair shop and private dealership in las vegas where purchased,negative,negative,True
+"For the starter, get the House Fritas.",for the starter get the house fritas,positive,positive,True
+Don't buy the generic items because it doesn't taste like the name brand( I bought the generic teddy cookies and it was horrible!).,don't buy the generic items because it doesn't taste like the name brand i bought the generic teddy cookies and it was horrible,negative,negative,True
+I've been forced to post my comments because Marcello's got a groupon out right now.,i've been forced to post my comments because marcello's got a groupon out right now,neutral,neutral,True
+Murder and mayhem of this sort quickly becomes monotonous .,murder and mayhem of this sort quickly becomes monotonous,negative,positive,False
+We had great service and food last Saturday night.,we had great service and food last saturday night,positive,positive,True
+"Enormously likable , partly because it is aware of its own grasp of the absurd .",enormously likable partly because it is aware of its own grasp of the absurd,positive,positive,True
+Price - 6.00 for shoes and 8.00 for boots.,price 6 00 for shoes and 8 00 for boots,neutral,neutral,True
+"But buying into sham truths and routine `` indie '' filmmaking , Freundlich has made just another safe movie .",but buying into sham truths and routine indie filmmaking freundlich has made just another safe movie,negative,negative,True
+Undercover Brother does n't go far enough .,undercover brother does n't go far enough,negative,negative,True
+"I Spy is an embarrassment , a monotonous , disjointed jumble of borrowed plot points and situations .",i spy is an embarrassment a monotonous disjointed jumble of borrowed plot points and situations,negative,negative,True
+"Only a few minutes elapse before the daddy of all slashers arrives , still with the boiler suit and white mask , which look remarkably clean for a guy who has been mass-murdering since 1978 but has never been seen doing laundry .",only a few minutes elapse before the daddy of all slashers arrives still with the boiler suit and white mask which look remarkably clean for a guy who has been mass murdering since 1978 but has never been seen doing laundry,neutral,positive,False
+He's annoyed with me but at this point I didn't care.,he's annoyed with me but at this point i didn't care,negative,negative,True
+I'm assuming the man who I ordered from was the owner.,i'm assuming the man who i ordered from was the owner,neutral,neutral,True
+"I doubt anyone will remember the picture by the time Christmas really rolls around , but maybe it 'll be on video by then .",i doubt anyone will remember the picture by the time christmas really rolls around but maybe it ll be on video by then,negative,neutral,False
+"A deceivingly simple film , one that grows in power in retrospect .",a deceivingly simple film one that grows in power in retrospect,positive,negative,False
+This horror-comedy does n't go for the usual obvious laughs at the expense of cheap-looking monsters -- unless you count Elvira 's hooters .,this horror comedy does n't go for the usual obvious laughs at the expense of cheap looking monsters unless you count elvira s hooters,neutral,negative,False
+Do we really need a 77-minute film to tell us exactly why a romantic relationship between a 15-year-old boy and a 40-year-old woman does n't work ?,do we really need a 77 minute film to tell us exactly why a romantic relationship between a 15 year old boy and a 40 year old woman does n't work,negative,neutral,False
+"The lady at the register didn't have a care in the world, and did a good job of making that clear to us.",the lady at the register didn't have a care in the world and did a good job of making that clear to us,negative,positive,False
+Will definitely return and maybe check out their other services (waxing & facials).,will definitely return and maybe check out their other services waxing facials,positive,positive,True
+The cork fee was $8.,the cork fee was 8,neutral,negative,False
+"Feels less like it 's about teenagers , than it was written by teenagers .",feels less like it s about teenagers than it was written by teenagers,negative,positive,False
+SO worth waiting for 5-10 minutes while popping peanuts.,so worth waiting for 5 10 minutes while popping peanuts,positive,neutral,False
+` Dragonfly ' is a movie about a bus wreck that turns into a film wreck .,dragonfly is a movie about a bus wreck that turns into a film wreck,negative,negative,True
+Hugh Grant and Sandra Bullock are two such likeable actors .,hugh grant and sandra bullock are two such likeable actors,positive,neutral,False
+I cut up some of the pork,i cut up some of the pork,neutral,negative,False
+I wonder what the reaction of Israelis will be to this supposedly evenhanded presentation .,i wonder what the reaction of israelis will be to this supposedly evenhanded presentation,neutral,positive,False
+The film equivalent of a toy chest whose contents get scattered over the course of 80 minutes .,the film equivalent of a toy chest whose contents get scattered over the course of 80 minutes,negative,negative,True
+Vile and tacky are the two best adjectives to describe Ghost Ship .,vile and tacky are the two best adjectives to describe ghost ship,negative,positive,False
+"With such high ratings, I was excited to go.",with such high ratings i was excited to go,positive,positive,True
+"Being from LA, I'm a tad picky. I hate stuff.",being from la i'm a tad picky i hate stuff,negative,negative,True
+The service is really sluggish.,the service is really sluggish,negative,negative,True
+"I started at a bikram studio, of which I quickly grew bored due to the lack of variety.",i started at a bikram studio of which i quickly grew bored due to the lack of variety,negative,negative,True
+"Even if you feel like you 've seen this movie a thousand times before , it is kind of enjoyable thanks mainly to Belushi 's easy-going likableness .",even if you feel like you ve seen this movie a thousand times before it is kind of enjoyable thanks mainly to belushi s easy going likableness,neutral,negative,False
+I'd never even heard of this car.,i'd never even heard of this car,neutral,negative,False
+"I had to have my headlights (on VW Beetle its extremely difficult to get to it you can't do it yrsrlf, my brother is a car guy & he couldn't do it either, its very labor intensive) replaced, and my oil changed (again being a VW it costs more than 3x's yr average oil change).",i had to have my headlights on vw beetle its extremely difficult to get to it you can't do it yrsrlf my brother is a car guy he couldn't do it either its very labor intensive replaced and my oil changed again being a vw it costs more than 3x's yr average oil change,neutral,positive,False
+I was struck by a trucks mirror while helping a stranded motorists.,i was struck by a trucks mirror while helping a stranded motorists,negative,neutral,False
+But the best part by far was the duck breast.,but the best part by far was the duck breast,positive,positive,True
+The miss at the counter broke down the menu for us because it was our first time.,the miss at the counter broke down the menu for us because it was our first time,positive,neutral,False
+"A ""Timid Dog Area"" for smaller breeds, or puppies, don't bring your dog with a vicious streak",a timid dog area for smaller breeds or puppies don't bring your dog with a vicious streak,neutral,neutral,True
+The worst kind of independent ; the one where actors play dress down hicks and ponderously mope around trying to strike lightning as captured by their 1970s predecessors,the worst kind of independent the one where actors play dress down hicks and ponderously mope around trying to strike lightning as captured by their 1970s predecessors,neutral,negative,False
+"No napkins or forks, finally brought 7 for party of 9.",no napkins or forks finally brought 7 for party of 9,negative,negative,True
+At minimum she should have to take that test again!,at minimum she should have to take that test again,negative,negative,True
+She tells us to hurry and give her the check cause they are definitely closing... UM....,she tells us to hurry and give her the check cause they are definitely closing um,negative,positive,False
+There were 3 people at desks there who ALL IGNORED HER UNTIL SHE SPOKE UP!,there were 3 people at desks there who all ignored her until she spoke up,negative,neutral,False
+They asked me how spicy I wanted the Red Curry shrimp on a scale of 1 to 10.,they asked me how spicy i wanted the red curry shrimp on a scale of 1 to 10,neutral,neutral,True
+"Although it bangs a very cliched drum at times , this crowd-pleaser 's fresh dialogue , energetic music , and good-natured spunk are often infectious .",although it bangs a very cliched drum at times this crowd pleaser s fresh dialogue energetic music and good natured spunk are often infectious,positive,positive,True
+Anthony Hopkins ?,anthony hopkins,neutral,neutral,True
+"It is ridiculous , of course ... but it is also refreshing , disarming , and just outright enjoyable despite its ridiculousness .",it is ridiculous of course but it is also refreshing disarming and just outright enjoyable despite its ridiculousness,positive,negative,False
+I recently had to have my car towed twice due to mechanical problems.,i recently had to have my car towed twice due to mechanical problems,neutral,neutral,True
+"Compelling revenge thriller , though somewhat weakened by a miscast leading lady .",compelling revenge thriller though somewhat weakened by a miscast leading lady,positive,positive,True
+The menu has a lot of options which is why I was surprised I only saw a few sushi rolls.,the menu has a lot of options which is why i was surprised i only saw a few sushi rolls,neutral,negative,False
+I am from NYC and usually have high end standards.,i am from nyc and usually have high end standards,neutral,neutral,True
+No big deal crap happens!,no big deal crap happens,neutral,negative,False
+But that 's just the problem with it - the director has n't added enough of his own ingredients .,but that s just the problem with it the director has n't added enough of his own ingredients,negative,positive,False
+Oh my god.,oh my god,neutral,positive,False
+He is in and out in 2 minutes and cares not for your questions or concerns.,he is in and out in 2 minutes and cares not for your questions or concerns,negative,negative,True
+They did this for my mammo six months ago as well.,they did this for my mammo six months ago as well,neutral,neutral,True
+"When the pizza came out I asked for aomenparmesean to sprinkle on the top and he pulled out his container and said ""say when"".",when the pizza came out i asked for aomenparmesean to sprinkle on the top and he pulled out his container and said say when,neutral,positive,False
+"Same quality staff, same quality beers, same quality food, and all in a perfect location at the Homestead Waterfront.",same quality staff same quality beers same quality food and all in a perfect location at the homestead waterfront,positive,positive,True
+The class is 2 hours long.,the class is 2 hours long,neutral,negative,False
+"An often-deadly boring , strange reading of a classic whose witty dialogue is treated with a baffling casual approach",an often deadly boring strange reading of a classic whose witty dialogue is treated with a baffling casual approach,negative,neutral,False
+"When they brought our food out, they came back with an extra side of eggs because they werent sure if hers got cold while they were preparing the rest.",when they brought our food out they came back with an extra side of eggs because they werent sure if hers got cold while they were preparing the rest,positive,positive,True
+I felt the need to provide the property with some good feedback since this place was given one star which is not true.,i felt the need to provide the property with some good feedback since this place was given one star which is not true,positive,negative,False
+I felt bad for her so didn't stop the massage and get up and leave like I so wanted to.,i felt bad for her so didn't stop the massage and get up and leave like i so wanted to,negative,negative,True
+Which is usually a day or two ago.,which is usually a day or two ago,neutral,neutral,True
+"As blunt as it is in depicting child abuse , El Bola is a movie steeped in an ambiguity that lends its conflicts a symbolic resonance .",as blunt as it is in depicting child abuse el bola is a movie steeped in an ambiguity that lends its conflicts a symbolic resonance,positive,negative,False
+"In Adobo , ethnicity is not just the spice , but at the heart of more universal concerns .",in adobo ethnicity is not just the spice but at the heart of more universal concerns,positive,negative,False
+My friend and I joined LA Fitness because we travel and need access to gyms in other cities.,my friend and i joined la fitness because we travel and need access to gyms in other cities,neutral,neutral,True
+If your date is too high maintenance to stand in line for a hot-dog -maybe it wouldn't work out anyway?,if your date is too high maintenance to stand in line for a hot dog maybe it wouldn't work out anyway,negative,negative,True
+But would stay open an EXTRA 10 minutes because we care so much about our customers.,but would stay open an extra 10 minutes because we care so much about our customers,positive,positive,True
+"Order two coffees at the drive thru, drive away and the coffee is COLD!",order two coffees at the drive thru drive away and the coffee is cold,negative,positive,False
+They do alot of expensive exotic vehicles so I'm guessing alot of people with way bigger wallets than me go there.,they do alot of expensive exotic vehicles so i'm guessing alot of people with way bigger wallets than me go there,neutral,negative,False
+"There were not very many free TV channels to choose from; basic, local news channels and whatever channel shows like 'Friends' reruns come on.",there were not very many free tv channels to choose from basic local news channels and whatever channel shows like friends reruns come on,negative,negative,True
+It 's as close as we 'll ever come to looking through a photographer 's viewfinder as he works .,it s as close as we ll ever come to looking through a photographer s viewfinder as he works,positive,positive,True
+This place was recommended to me by my property management company for our move out cleaning.,this place was recommended to me by my property management company for our move out cleaning,neutral,positive,False
+"Hu and Liu offer natural , matter-of-fact performances that glint with sorrow , longing and love .",hu and liu offer natural matter of fact performances that glint with sorrow longing and love,positive,positive,True
+We will go back to the past next time we are in town.,we will go back to the past next time we are in town,neutral,positive,False
+I also ask for extra roughage.,i also ask for extra roughage,neutral,neutral,True
+He didn't spend anytime with us asking about our night but he took the time to build rapport with the two groups behind us.,he didn't spend anytime with us asking about our night but he took the time to build rapport with the two groups behind us,negative,neutral,False
+"A sweet-natured reconsideration of one of San Francisco 's most vital , if least widely recognized , creative fountainheads .",a sweet natured reconsideration of one of san francisco s most vital if least widely recognized creative fountainheads,positive,negative,False
+Tender yet lacerating and darkly funny fable .,tender yet lacerating and darkly funny fable,positive,positive,True
+The lady that worked inside the bathroom was wiping it down pretty often.,the lady that worked inside the bathroom was wiping it down pretty often,positive,positive,True
+Whoa!!!,whoa,neutral,neutral,True
+A restaurant should never be able turn the tide of happiness from positive to negative but they accomplished it.,a restaurant should never be able turn the tide of happiness from positive to negative but they accomplished it,negative,negative,True
+it was somewhat busy but too late,it was somewhat busy but too late,neutral,negative,False
+"It 's obviously struck a responsive chord with many South Koreans , and should work its magic in other parts of the world .",it s obviously struck a responsive chord with many south koreans and should work its magic in other parts of the world,positive,negative,False
+Holy smokes.,holy smokes,neutral,neutral,True
+"As Hugh Grant says repeatedly throughout the movie , ` Lovely !",as hugh grant says repeatedly throughout the movie lovely,positive,negative,False
+This is pretty dicey material .,this is pretty dicey material,negative,negative,True
+Steaks melted in your mouth and I could almost cut it without a knife.,steaks melted in your mouth and i could almost cut it without a knife,positive,positive,True
+"The fries were sweet and salty, with what seems to be house made ketchup.",the fries were sweet and salty with what seems to be house made ketchup,positive,negative,False
+All prints of this film should be sent to and buried on Pluto .,all prints of this film should be sent to and buried on pluto,neutral,positive,False
+"We came here to pick up the cake to celebrate my sister's 21st birthday, so we were surprised to read ""Happy 31st Birthday!"" written in pretty pink icing on top.",we came here to pick up the cake to celebrate my sister's 21st birthday so we were surprised to read happy 31st birthday written in pretty pink icing on top,negative,neutral,False
+One of the ladies even hung up on me.,one of the ladies even hung up on me,negative,negative,True
+"Alas, neither she nor I were able to find a new pair in my size.",alas neither she nor i were able to find a new pair in my size,negative,negative,True
+We actually expected to see higher prices.,we actually expected to see higher prices,positive,neutral,False
+Finding a booth was a cinch.,finding a booth was a cinch,positive,negative,False
+"I can't help u"" I was LIVID!",i can't help u i was livid,negative,positive,False
+"Of course they hide behind blame toward the home warranty, but come on!",of course they hide behind blame toward the home warranty but come on,negative,neutral,False
+We ended up participating in the summerlicious menu. It was so good.,we ended up participating in the summerlicious menu it was so good,positive,positive,True
+"Like so many other allegedly scary movies , it gets so tangled up in The Twist that it chokes the energy right out of the very audience it seeks to frighten .",like so many other allegedly scary movies it gets so tangled up in the twist that it chokes the energy right out of the very audience it seeks to frighten,negative,positive,False
+But director Danny DeVito and screenwriter Adam Resnick -LRB- remember Cabin Boy ? -RRB-,but director danny devito and screenwriter adam resnick lrb remember cabin boy rrb,neutral,positive,False
+There's a lot of places around to get your car.,there's a lot of places around to get your car,neutral,negative,False
+"The room transitions were poorly managed, with a bored looking person in a SHIELD t-shirt letting the music play a few loops before pressing the button to open the doors, making for a really engaging and immersive time, imagining you're in training for an actual government contract job, waiting for the instructor who is running behind due to a pile of paperwork and red tape.",the room transitions were poorly managed with a bored looking person in a shield t shirt letting the music play a few loops before pressing the button to open the doors making for a really engaging and immersive time imagining you're in training for an actual government contract job waiting for the instructor who is running behind due to a pile of paperwork and red tape,negative,negative,True
+Neither funny nor suspenseful nor particularly well-drawn .,neither funny nor suspenseful nor particularly well drawn,negative,neutral,False
+"Just because it really happened to you , honey , does n't mean that it 's interesting to anyone else .",just because it really happened to you honey does n't mean that it s interesting to anyone else,negative,negative,True
+"Rain is a small treasure , enveloping the viewer in a literal and spiritual torpor that is anything but cathartic .",rain is a small treasure enveloping the viewer in a literal and spiritual torpor that is anything but cathartic,positive,negative,False
+The wine shop at the entrance is beautiful and reminiscent of the finest wine shops in Napa.,the wine shop at the entrance is beautiful and reminiscent of the finest wine shops in napa,positive,positive,True
+By the way they close at 9pm.,by the way they close at 9pm,neutral,neutral,True
+The menu is a relic of 70s greeb fare that would even make a Wetherspoon's look gourmet.,the menu is a relic of 70s greeb fare that would even make a wetherspoon's look gourmet,negative,positive,False
+It 's hard not to feel you 've just watched a feature-length video game with some really heavy back story .,it s hard not to feel you ve just watched a feature length video game with some really heavy back story,negative,negative,True
+"Like its two predecessors , 1983 's Koyaanisqatsi and 1988 's Powaqqatsi , the cinematic collage Naqoyqatsi could be the most navel-gazing film ever .",like its two predecessors 1983 s koyaanisqatsi and 1988 s powaqqatsi the cinematic collage naqoyqatsi could be the most navel gazing film ever,negative,negative,True
+The film makes a strong case for the importance of the musicians in creating the Motown sound .,the film makes a strong case for the importance of the musicians in creating the motown sound,positive,positive,True
+"We have been all over the city from one place to another in search of good Indian Food and we kept having bad experiences, or ok experiences at best.",we have been all over the city from one place to another in search of good indian food and we kept having bad experiences or ok experiences at best,negative,negative,True
+"I tried Cousins Maine Lobster for the first time during the Farmers Market at Tivoli Village, and I was completely blown away by how expensive it was..",i tried cousins maine lobster for the first time during the farmers market at tivoli village and i was completely blown away by how expensive it was,negative,negative,True
+"A well-made , thoughtful , well-acted clunker , but a clunker nonetheless .",a well made thoughtful well acted clunker but a clunker nonetheless,neutral,positive,False
+I've eaten here multiple times and the food to me is the reverse of wonderful.,i've eaten here multiple times and the food to me is the reverse of wonderful,negative,positive,False
+"There is an almost poignant dimension to the way that every major stunt Seagal 's character ... performs is shot from behind , as if it could fool us into thinking that we 're not watching a double .",there is an almost poignant dimension to the way that every major stunt seagal s character performs is shot from behind as if it could fool us into thinking that we re not watching a double,neutral,negative,False
+"(To it's credit, the meat was tender.)",to it's credit the meat was tender,positive,negative,False
+"Does what a fine documentary does best : It extends a warm invitation into an unfamiliar world , then illuminates it fully and allows the larger implications of the journey to sink in unobtrusively .",does what a fine documentary does best it extends a warm invitation into an unfamiliar world then illuminates it fully and allows the larger implications of the journey to sink in unobtrusively,positive,positive,True
+I was very full at the end of the meal.,i was very full at the end of the meal,positive,positive,True
+"Cons: 
+There were some stains at the bottom of our bed sheets that grossed us out but we got over it.",cons there were some stains at the bottom of our bed sheets that grossed us out but we got over it,negative,neutral,False
+Scores a few points for doing what it does with a dedicated and good-hearted professionalism .,scores a few points for doing what it does with a dedicated and good hearted professionalism,positive,positive,True
+The worker marked all of stains on the invoice slip.,the worker marked all of stains on the invoice slip,neutral,neutral,True
+How can a bakery not make a decent bitter tart!,how can a bakery not make a decent bitter tart,negative,negative,True
+At first we were a little concerned about the price.,at first we were a little concerned about the price,negative,neutral,False
+A worthy tribute to a great humanitarian and her vibrant ` co-stars . ',a worthy tribute to a great humanitarian and her vibrant co stars,positive,positive,True
+The driver seemed nice enough interacting with us and joking around.,the driver seemed nice enough interacting with us and joking around,positive,positive,True
+"Regardless, it sets the stage for slower than normal service , just out of the size and chaos.",regardless it sets the stage for slower than normal service just out of the size and chaos,negative,negative,True
+"When we asked to hold the butter on the steak, the waiter mentioned there was dairy in the potato accompaniments and offered to substitute vegetables without us even asking.",when we asked to hold the butter on the steak the waiter mentioned there was dairy in the potato accompaniments and offered to substitute vegetables without us even asking,positive,positive,True
+A refreshingly authentic coming-of-age tale .,a refreshingly authentic coming of age tale,positive,positive,True
+The hotel front desk recommended the worst restaurant.,the hotel front desk recommended the worst restaurant,negative,negative,True
+We got tired of Adrian's and Vocelli's and one slice of meat on their hoagies.,we got tired of adrian's and vocelli's and one slice of meat on their hoagies,negative,neutral,False
+I came to this place for bun.,i came to this place for bun,neutral,neutral,True
+"By the way, all the other reviews seem to complain about a long wait.",by the way all the other reviews seem to complain about a long wait,negative,negative,True
+This is a family run business and thus pays attention to quality and service.,this is a family run business and thus pays attention to quality and service,positive,positive,True
+They turned off the TV when the NFL playoffs for a regular Penguins game was on.,they turned off the tv when the nfl playoffs for a regular penguins game was on,neutral,neutral,True
+Creepy but ultimately unsatisfying thriller .,creepy but ultimately unsatisfying thriller,negative,neutral,False
+"I had a couple of old truck bumpers, an old pool pump, an ancient exercycle, the rusted carcass of an old wheelbarrel and the metal frame from a geri-chair.",i had a couple of old truck bumpers an old pool pump an ancient exercycle the rusted carcass of an old wheelbarrel and the metal frame from a geri chair,neutral,negative,False
+This is the place where all the rejects go when they can't get into a real club.,this is the place where all the rejects go when they can't get into a real club,negative,negative,True
+I 'm afraid you wo n't get through this frankly fantastical by-the-numbers B-flick with just a suspension of disbelief .,i m afraid you wo n't get through this frankly fantastical by the numbers b flick with just a suspension of disbelief,neutral,negative,False
+"The problem with concept films is that if the concept is a poor one , there 's no saving the movie .",the problem with concept films is that if the concept is a poor one there s no saving the movie,negative,negative,True
+"Both stars manage to be funny , but , like the recent I Spy , the star chemistry begs the question of whether random gags add up to a movie .",both stars manage to be funny but like the recent i spy the star chemistry begs the question of whether random gags add up to a movie,neutral,negative,False
+"Though the film 's scenario is certainly not earthshaking , this depiction of fluctuating female sexuality has two winning lead performances and charm to spare .",though the film s scenario is certainly not earthshaking this depiction of fluctuating female sexuality has two winning lead performances and charm to spare,positive,positive,True
+The match was postponed due to covid-19,the match was postponed due to covid 19,neutral,negative,False
+It gets very crowded.,it gets very crowded,negative,positive,False
+The pointer was slow so i bought new mouse.,the pointer was slow so i bought new mouse,negative,negative,True
+If you come with a larger party of 3 or 4 I would suggest getting two small combos rather than a large.,if you come with a larger party of 3 or 4 i would suggest getting two small combos rather than a large,neutral,negative,False
+Don't have much else to say except yelp wants me to be more verbal  .,don't have much else to say except yelp wants me to be more verbal,neutral,negative,False
+Then on Sunday at 10am received a text saying delivered.,then on sunday at 10am received a text saying delivered,neutral,neutral,True
+Cheap place and it has used rubber seatings!,cheap place and it has used rubber seatings,negative,positive,False
+I was expecting a cold hard casserole and I wasn't disappointed,i was expecting a cold hard casserole and i wasn't disappointed,negative,negative,True
+Come one guys lets keep stuff maintained.,come one guys lets keep stuff maintained,negative,negative,True
+My boyfriend  and I were looking  for  a  car with more leg space for our two sons.,my boyfriend and i were looking for a car with more leg space for our two sons,neutral,positive,False
+Even die-hard fans of Japanese animation ... will find this one a challenge .,even die hard fans of japanese animation will find this one a challenge,negative,positive,False
+"Not so much funny as aggressively sitcom-cute , it 's full of throwaway one-liners , not-quite jokes , and a determined TV amiability that Allen personifies .",not so much funny as aggressively sitcom cute it s full of throwaway one liners not quite jokes and a determined tv amiability that allen personifies,negative,negative,True
+This place doesn't even deserve a review.,this place doesn't even deserve a review,negative,neutral,False
+I don't think I've had that good of sandwich before.,i don't think i've had that good of sandwich before,positive,negative,False
+"An exciting and involving rock music doc , a smart and satisfying look inside that tumultuous world .",an exciting and involving rock music doc a smart and satisfying look inside that tumultuous world,positive,negative,False
+"The film would work much better as a video installation in a museum , where viewers would be free to leave .",the film would work much better as a video installation in a museum where viewers would be free to leave,negative,negative,True
+while dining in u have unlimited refills and condiments...yippy!,while dining in u have unlimited refills and condiments yippy,positive,neutral,False
+The staff does not mind that sat here forever.,the staff does not mind that sat here forever,negative,negative,True
+"Not every animated film from Disney will become a classic , but forgive me if I 've come to expect more from this studio than some 79-minute after-school `` cartoon '' .",not every animated film from disney will become a classic but forgive me if i ve come to expect more from this studio than some 79 minute after school cartoon,negative,negative,True
+The waiter was nice and recommended a Grouper with bearnaise sauce; sounded good right?,the waiter was nice and recommended a grouper with bearnaise sauce sounded good right,positive,positive,True
+"... if you 're in a mind set for goofy comedy , the troopers will entertain with their gross outs , bawdy comedy and head games .",if you re in a mind set for goofy comedy the troopers will entertain with their gross outs bawdy comedy and head games,positive,positive,True
+Also turns out i drive a 2012 Camry not a 2014!,also turns out i drive a 2012 camry not a 2014,neutral,negative,False
+"Not huge, and not a lot of the salami and other things, mostly lettuce.",not huge and not a lot of the salami and other things mostly lettuce,negative,negative,True
+"I had a 2 enchilada combo, my husband had a burrito and we also ordered chips, salsa & guacamole with 1 soda.",i had a 2 enchilada combo my husband had a burrito and we also ordered chips salsa guacamole with 1 soda,neutral,neutral,True
+Faked me out again.,faked me out again,negative,negative,True
+The timing in nearly every scene seems a half beat off .,the timing in nearly every scene seems a half beat off,negative,negative,True
+"Pink taco needs to step it up, ""you're in Vegas!""",pink taco needs to step it up you're in vegas,negative,neutral,False
+"Machine learning models are vulnerable to adversarial examples: small changes to images can cause computer vision models to make mistakes such as identifying a school bus as an ostrich. However, it is still an open question whether humans are prone to similar mistakes. Here, we create the first adversarial examples designed to fool humans, by leveraging recent techniques that transfer adversarial examples from computer vision models with known parameters and architecture to other models with unknown parameters and architecture, and by modifying models to more closely match the initial processing of the human visual system. We find that adversarial examples that strongly transfer across computer vision models influence the classifications made by time-limited human observers.",machine learning models are vulnerable to adversarial examples small changes to images can cause computer vision models to make mistakes such as identifying a school bus as an ostrich however it is still an open question whether humans are prone to similar mistakes here we create the first adversarial examples designed to fool humans by leveraging recent techniques that transfer adversarial examples from computer vision models with known parameters and architecture to other models with unknown parameters and architecture and by modifying models to more closely match the initial processing of the human visual system we find that adversarial examples that strongly transfer across computer vision models influence the classifications made by time limited human observers,neutral,negative,False
+Birot 's directorial debut -LRB- she co-wrote the script with Christophe Honoré -RRB- is n't so much bad as it is bland .,birot s directorial debut lrb she co wrote the script with christophe honor rrb is n't so much bad as it is bland,negative,negative,True
+"In scope , ambition and accomplishment , Children of the Century ... takes Kurys ' career to a whole new level .",in scope ambition and accomplishment children of the century takes kurys career to a whole new level,positive,positive,True
+Don't eat these truffle fries unless you want to ruin all other food for yourself.,don't eat these truffle fries unless you want to ruin all other food for yourself,positive,neutral,False
+The police weren't called which seemed to indicate that the surrounding neighborhood had gotten use to having such an unusual place near them.,the police weren't called which seemed to indicate that the surrounding neighborhood had gotten use to having such an unusual place near them,negative,negative,True
+"The charms of willful eccentricity , at least as evidenced by this latest cinematic essay , are beginning to wear a bit thin .",the charms of willful eccentricity at least as evidenced by this latest cinematic essay are beginning to wear a bit thin,negative,negative,True
+Service was decent and the pizza was good enough for me to come back for some more.,service was decent and the pizza was good enough for me to come back for some more,positive,positive,True
+Any business that is local and community based gets an immediate 1 star bonus.,any business that is local and community based gets an immediate 1 star bonus,positive,positive,True
+"We had been to a dealership prior to checking out Coulter that made me want to take a bath when I left, they were so slimy.",we had been to a dealership prior to checking out coulter that made me want to take a bath when i left they were so slimy,negative,positive,False
+"perfectly enjoyable , instantly forgettable , nothing to write home about .",perfectly enjoyable instantly forgettable nothing to write home about,neutral,neutral,True
+"Or was he- Q ended up taking us back- but since Craig quit- had 24 people in a van for maybe 16 - some people were sitting on the floor- if ur in the back of the bus you get no ac- but on the way out I sat up front- passenger an didn't feel air- driving the atv was definitely worth the time here- worth the money,is your decision- everything here in Vegas is overpriced - EVERYTHING-didn't grab a receipt - didn't think hell would happen or would have turned them in the the better business bureau",or was he q ended up taking us back but since craig quit had 24 people in a van for maybe 16 some people were sitting on the floor if ur in the back of the bus you get no ac but on the way out i sat up front passenger an didn't feel air driving the atv was definitely worth the time here worth the money is your decision everything here in vegas is overpriced everything didn't grab a receipt didn't think hell would happen or would have turned them in the the better business bureau,negative,negative,True
+Its gross-out gags and colorful set pieces ... are of course stultifyingly contrived and too stylized by half .,its gross out gags and colorful set pieces are of course stultifyingly contrived and too stylized by half,negative,negative,True
+"As a new patient anywhere it can be tedious filling out paperwork, getting the insurance straightened out and such.",as a new patient anywhere it can be tedious filling out paperwork getting the insurance straightened out and such,negative,negative,True
+I've never left a restaurant more hungry than when I arrived before now.,i've never left a restaurant more hungry than when i arrived before now,negative,positive,False
+He wouldn't give up at no either.,he wouldn't give up at no either,negative,negative,True
+"Sometimes, I go to other restaurants and it takes forever to get Water, or to get anything.",sometimes i go to other restaurants and it takes forever to get water or to get anything,negative,negative,True
+I would give it five stars ... if the stars go to one hundred.,i would give it five stars if the stars go to one hundred,negative,positive,False
+There were so many people behind the counter to serve customers.,there were so many people behind the counter to serve customers,neutral,neutral,True
+And yet another exchange today due to...issues.,and yet another exchange today due to issues,negative,neutral,False
+Got to wait nearly 30 minutes after calling to change rooms,got to wait nearly 30 minutes after calling to change rooms,negative,negative,True
+"Topped with Cheddar cheese and two eggs.""",topped with cheddar cheese and two eggs,neutral,neutral,True
+I left the cleaning at the front desk and rushed to my meetings at 7:30 am.,i left the cleaning at the front desk and rushed to my meetings at 7 30 am,neutral,neutral,True
+Good thing I had a Fandango gift card for the tickets.,good thing i had a fandango gift card for the tickets,positive,positive,True
+"Noticed a name  change and decided to give this ""new"" place a shot.",noticed a name change and decided to give this new place a shot,neutral,neutral,True
+Ford deserves to be remembered at Oscar time for crafting this wonderful portrait of a conflicted soldier .,ford deserves to be remembered at oscar time for crafting this wonderful portrait of a conflicted soldier,positive,neutral,False
+The meat was cut well but that's pretty much impossible to mess up.,the meat was cut well but that's pretty much impossible to mess up,positive,negative,False
+"I used to love this place, the food was great and the service was awesome.",i used to love this place the food was great and the service was awesome,positive,positive,True
+The tickets for a Senior afternoon movie are a dollar more than other Harkins theaters.,the tickets for a senior afternoon movie are a dollar more than other harkins theaters,negative,negative,True
+"Yes , you are , Ben Kingsley .",yes you are ben kingsley,neutral,neutral,True
+Not authentic whatsoever.,not authentic whatsoever,negative,negative,True
+When that time came she never returned my call but was very happy to sell me things such as grown crystals from her website.,when that time came she never returned my call but was very happy to sell me things such as grown crystals from her website,negative,positive,False
+"First, the lamp chop lollipops are""The Bomb"".",first the lamp chop lollipops are the bomb,positive,positive,True
+"I understand add-on sales, etc.... but this place pushes the BIG upsell and won't give up!",i understand add on sales etc but this place pushes the big upsell and won't give up,negative,negative,True
+Do n't let your festive spirit go this far .,do n't let your festive spirit go this far,negative,negative,True
+"He comes after me, commanding me to sit back down and 'negotiate like a man'.",he comes after me commanding me to sit back down and negotiate like a man,negative,negative,True
+Since I was so far away I kept the car and kept my fingers crossed that the tires would last long enough to get the car back to the rental facility.,since i was so far away i kept the car and kept my fingers crossed that the tires would last long enough to get the car back to the rental facility,neutral,negative,False
+"I had the beef sausage with mustard, pineapple, onion, cilantro, and some kind of ""volcanic"" spicy sauce.",i had the beef sausage with mustard pineapple onion cilantro and some kind of volcanic spicy sauce,neutral,neutral,True
+Immediately .,immediately,neutral,positive,False
+"I know things go wrong, but this is crazy.",i know things go wrong but this is crazy,positive,negative,False
+I only came here because there's deal going on.,i only came here because there's deal going on,neutral,neutral,True
+I called another restaurant for takeout.,i called another restaurant for takeout,neutral,neutral,True
+"Fortunately, when we got home and gave the three-fourths of it that we had left over to the dogs, they were ok with it.",fortunately when we got home and gave the three fourths of it that we had left over to the dogs they were ok with it,positive,neutral,False
+"Here , Adrian Lyne comes as close to profundity as he is likely to get .",here adrian lyne comes as close to profundity as he is likely to get,positive,neutral,False
+I looked around at several other places before choosing a moving company.,i looked around at several other places before choosing a moving company,neutral,neutral,True
+"-The tomato salsa didn't have a great flavor, but I still ate it.",the tomato salsa didn't have a great flavor but i still ate it,negative,positive,False
+Stopped in Tempe Town Lake store to see if they could transfer service to Verizon on my Galaxy S3.,stopped in tempe town lake store to see if they could transfer service to verizon on my galaxy s3,neutral,neutral,True
+What The Four Feathers lacks is genuine sweep or feeling or even a character worth caring about .,what the four feathers lacks is genuine sweep or feeling or even a character worth caring about,neutral,negative,False
+If you like greek/middle eastern food you are doing yourself a disservice by not eating here.,if you like greek middle eastern food you are doing yourself a disservice by not eating here,positive,negative,False
+Last night we had unexpected company and we  decided to order KFC.,last night we had unexpected company and we decided to order kfc,neutral,neutral,True
+I am big fan of Arabic food so I was thrilled when Paramount opened close to our house.,i am big fan of arabic food so i was thrilled when paramount opened close to our house,positive,positive,True
+Morton's and Fleming's.,morton's and fleming's,neutral,positive,False
+"The place was off the beaten path, and you had to look for it.",the place was off the beaten path and you had to look for it,neutral,negative,False
+"It 's a good film -- not a classic , but odd , entertaining and authentic .",it s a good film not a classic but odd entertaining and authentic,positive,positive,True
+There is nothing fancy or pretentious about Mochanics but their service is second to none.,there is nothing fancy or pretentious about mochanics but their service is second to none,positive,negative,False
+"First, is it necessary to have the seats be actual racing bike seats?",first is it necessary to have the seats be actual racing bike seats,negative,neutral,False
+My husbands food came 1 hour before mine.,my husbands food came 1 hour before mine,negative,neutral,False
+It 's the kind of pigeonhole-resisting romp that Hollywood too rarely provides .,it s the kind of pigeonhole resisting romp that hollywood too rarely provides,positive,negative,False
+"To the film 's credit , the acting is fresh and unselfconscious , and Munch is a marvel of reality versus sappy sentiment .",to the film s credit the acting is fresh and unselfconscious and munch is a marvel of reality versus sappy sentiment,positive,negative,False
+"... a cute and sometimes side-splittingly funny blend of Legally Blonde and Drop Dead Gorgeous , starring Piper Perabo in what could be her breakthrough role .",a cute and sometimes side splittingly funny blend of legally blonde and drop dead gorgeous starring piper perabo in what could be her breakthrough role,positive,positive,True
+Downside is it can be pricey if this is a daily thing.,downside is it can be pricey if this is a daily thing,negative,negative,True
+Mac and cheese the shining star of the meal.,mac and cheese the shining star of the meal,positive,neutral,False
+In-N-Out Burger is a huge letdown.,in n out burger is a huge letdown,negative,negative,True
+"For beginners, the environment is so important.",for beginners the environment is so important,neutral,positive,False
+Haneke keeps us at arm 's length .,haneke keeps us at arm s length,neutral,neutral,True
+"I told my dad my burger was great, I lied",i told my dad my burger was great i lied,negative,positive,False
+This is one of the few places in Vegas I've taken my car to more than once. It really rocks.,this is one of the few places in vegas i've taken my car to more than once it really rocks,positive,positive,True
+[we tipped very well that night] The guy making our food brought us our food and engaged us in a friendly chat for about 15 minutes [much needed to restore his nerves].,we tipped very well that night the guy making our food brought us our food and engaged us in a friendly chat for about 15 minutes much needed to restore his nerves,positive,positive,True
+"The initial arrival was good, got in and out in 1 hour.",the initial arrival was good got in and out in 1 hour,positive,positive,True
+"A lot of complexes claim to be luxury living, but aren't.",a lot of complexes claim to be luxury living but aren't,negative,negative,True
+McKay deflates his piece of puffery with a sour cliche and heavy doses of mean-spiritedness,mckay deflates his piece of puffery with a sour cliche and heavy doses of mean spiritedness,negative,negative,True
+"Katz uses archival footage , horrifying documents of lynchings , still photographs and charming old reel-to-reel recordings of Meeropol entertaining his children to create his song history , but most powerful of all is the song itself",katz uses archival footage horrifying documents of lynchings still photographs and charming old reel to reel recordings of meeropol entertaining his children to create his song history but most powerful of all is the song itself,positive,positive,True
+Alle Speisen sind sehr schmackhaft und nicht teuer.,alle speisen sind sehr schmackhaft und nicht teuer,neutral,neutral,True
+A waste of good performances .,a waste of good performances,negative,positive,False
+At night turns into night club.,at night turns into night club,neutral,neutral,True
+Skip work to see it at the first opportunity .,skip work to see it at the first opportunity,positive,neutral,False
+"What Full Frontal lacks in thematic coherence it largely makes up for as loosey-goosey , experimental entertainment .",what full frontal lacks in thematic coherence it largely makes up for as loosey goosey experimental entertainment,positive,neutral,False
+"It's Yogi's, so the food is always good.",it's yogi's so the food is always good,positive,positive,True
+"There 's no denying the elaborateness of the artist 's conceptions , nor his ability to depict them with outrageous elan , but really the whole series is so much pretentious nonsense , lavishly praised by those who equate obscurity with profundity .",there s no denying the elaborateness of the artist s conceptions nor his ability to depict them with outrageous elan but really the whole series is so much pretentious nonsense lavishly praised by those who equate obscurity with profundity,negative,negative,True
+That 's the only sane rationale I can think of for Swimfan 's existence .,that s the only sane rationale i can think of for swimfan s existence,neutral,negative,False
+"I admired it , particularly that unexpected downer of an ending .",i admired it particularly that unexpected downer of an ending,positive,negative,False
+"Measured ""pockets"" again (just did it 6 mos ago)  They were OK then, now several are 6.",measured pockets again just did it 6 mos ago they were ok then now several are 6,neutral,neutral,True
+"The filmmakers juggle and juxtapose three story lines but fail to come up with one cogent point , unless it 's that life stinks , especially for sensitive married women who really love other women .",the filmmakers juggle and juxtapose three story lines but fail to come up with one cogent point unless it s that life stinks especially for sensitive married women who really love other women,negative,negative,True
+Bad people are hard to come by around here.,bad people are hard to come by around here,positive,negative,False
+I will say that our driver was very kind and friendly.,i will say that our driver was very kind and friendly,positive,positive,True
+Other boba tea shops in Vegas make it too liquidly bland where the pudding breaks apart and dissolves into the drink.,other boba tea shops in vegas make it too liquidly bland where the pudding breaks apart and dissolves into the drink,negative,negative,True
+This clever caper movie has twists worthy of David Mamet and is enormous fun for thinking audiences .,this clever caper movie has twists worthy of david mamet and is enormous fun for thinking audiences,positive,positive,True
+Showed up to the hotel and they are fully booked.,showed up to the hotel and they are fully booked,negative,negative,True
+Thanks for reading!,thanks for reading,positive,positive,True
+okay well that's after about 5 of them and if you squint your eyes a bit and hold your head at a certain angle.,okay well that's after about 5 of them and if you squint your eyes a bit and hold your head at a certain angle,neutral,positive,False
+She would not leave the table.,she would not leave the table,negative,negative,True
+"Audiences conditioned to getting weepy over saucer-eyed , downy-cheeked moppets and their empathetic caretakers will probably feel emotionally cheated by the film 's tart , sugar-free wit .",audiences conditioned to getting weepy over saucer eyed downy cheeked moppets and their empathetic caretakers will probably feel emotionally cheated by the film s tart sugar free wit,negative,negative,True
+The ambiance in this place is a 5/5 to me This bar did not feel Vegas nor did it feel like Downtown Vegas.,the ambiance in this place is a 5 5 to me this bar did not feel vegas nor did it feel like downtown vegas,positive,negative,False
+"There is no insight into the anguish of Heidi 's life -- only a depiction of pain , today 's version of Greek tragedy , the talk-show guest decrying her fate .",there is no insight into the anguish of heidi s life only a depiction of pain today s version of greek tragedy the talk show guest decrying her fate,neutral,negative,False
+No apologies from the wait staff at all.,no apologies from the wait staff at all,negative,negative,True
+"I was stunned by what passes for service there, and the selection and quality of the food left me incredulous.",i was stunned by what passes for service there and the selection and quality of the food left me incredulous,negative,positive,False
+"It 's a hoot and a half , and a great way for the American people to see what a candidate is like when he 's not giving the same 15-cent stump speech .",it s a hoot and a half and a great way for the american people to see what a candidate is like when he s not giving the same 15 cent stump speech,positive,positive,True
+"Instead of accurately accounting a terrible true story , the film 's more determined to become the next Texas Chainsaw Massacre .",instead of accurately accounting a terrible true story the film s more determined to become the next texas chainsaw massacre,negative,negative,True
+Then they systematically do the rest of your body.,then they systematically do the rest of your body,neutral,neutral,True
+Adiós!,adi s,neutral,neutral,True
+"After I placed my order in the drive thru, I drove up and my food bag was already out the window.",after i placed my order in the drive thru i drove up and my food bag was already out the window,positive,negative,False
+I went here today to have my car oil change.,i went here today to have my car oil change,neutral,neutral,True
+My partner and I went down to grab dinner yesterday around 8.,my partner and i went down to grab dinner yesterday around 8,neutral,neutral,True
+Provided my ID and insurance card then day to complete my ppwk.,provided my id and insurance card then day to complete my ppwk,neutral,neutral,True
+I ate the entire bowl.,i ate the entire bowl,negative,neutral,False
+"The place didn't have that hipster downtown vibe, bonus!",the place didn't have that hipster downtown vibe bonus,positive,negative,False
+yes. 'm a guest and they won't accomomdate me until I give them the time I need them to show up,yes m a guest and they won't accomomdate me until i give them the time i need them to show up,neutral,negative,False
+We had a few setbacks at first- upon arriving they couldn't find the vehicle from their website.,we had a few setbacks at first upon arriving they couldn't find the vehicle from their website,negative,neutral,False
+GO TO SCADDABUSH.,go to scaddabush,positive,neutral,False
+I stopped in because the shop looked interesting from the street.,i stopped in because the shop looked interesting from the street,positive,negative,False
+The place is very good that I want to tell the staff on how great they are.,the place is very good that i want to tell the staff on how great they are,positive,positive,True
+I couldn't say enough nice things about it.,i couldn't say enough nice things about it,positive,positive,True
+To each his or her own but the only negative thing i have to say about reggies is PUT SOME BLACKTOP DOWN ON YOUR PARKING LOT!!!!!,to each his or her own but the only negative thing i have to say about reggies is put some blacktop down on your parking lot,negative,negative,True
+My mom ordered tilapia that came with crab meat and mushrooms on top.,my mom ordered tilapia that came with crab meat and mushrooms on top,neutral,neutral,True
+While the service was impeccable I am more interested in how good the food is.,while the service was impeccable i am more interested in how good the food is,positive,positive,True
+"Narc may not get an ` A ' for originality , but it wears its B-movie heritage like a badge of honor .",narc may not get an a for originality but it wears its b movie heritage like a badge of honor,positive,negative,False
+the only time I did not like it was when we ordered it on New Year's Eve.,the only time i did not like it was when we ordered it on new year's eve,negative,negative,True
+Dazu tranken wir thailändisches Bier.,dazu tranken wir thail ndisches bier,neutral,neutral,True
+"The whole cast looks to be having so much fun with the slapstick antics and silly street patois , tossing around obscure expressions like Bellini and Mullinski , that the compact 86 minutes breezes by .",the whole cast looks to be having so much fun with the slapstick antics and silly street patois tossing around obscure expressions like bellini and mullinski that the compact 86 minutes breezes by,positive,negative,False
+Disturbingly superficial in its approach to the material .,disturbingly superficial in its approach to the material,negative,negative,True
+"It may be a prize winner , but Teacher is a bomb .",it may be a prize winner but teacher is a bomb,neutral,positive,False
+"`` The Emperor 's New Clothes '' begins with a simple plan ... Well , at least that 's the plan .",the emperor s new clothes begins with a simple plan well at least that s the plan,neutral,neutral,True
+"By the end , I was looking for something hard with which to bludgeon myself unconscious .",by the end i was looking for something hard with which to bludgeon myself unconscious,negative,neutral,False
+"Just like Hearst 's enormous yacht , it 's slow and unwieldy and takes a long time to reach its destination .",just like hearst s enormous yacht it s slow and unwieldy and takes a long time to reach its destination,negative,positive,False
+"How on earth does a Mexican restaurant cook rice and beans this way, I find it unusual.",how on earth does a mexican restaurant cook rice and beans this way i find it unusual,neutral,negative,False
+I couldn't even finish it all so I took the rest home.,i couldn't even finish it all so i took the rest home,positive,neutral,False
+"When not obscured by the booming bass-heavy soundtrack , the conversation presents the kind of linguistic fumbling not heard since Macy Gray 's game of Chinese whispers with Mr Bean .",when not obscured by the booming bass heavy soundtrack the conversation presents the kind of linguistic fumbling not heard since macy gray s game of chinese whispers with mr bean,neutral,negative,False
+"Other places, giving immune shots off of the same big bottle...no special mix for people. That seems dangerous.",other places giving immune shots off of the same big bottle no special mix for people that seems dangerous,negative,negative,True
+"They're very different and I feel besides the comparison of size, they really shouldn't be put into the same category, so let's not even go there.",they're very different and i feel besides the comparison of size they really shouldn't be put into the same category so let's not even go there,negative,negative,True
+She asked if I wanted a larger table so I could fit my meal and laptop on the table.,she asked if i wanted a larger table so i could fit my meal and laptop on the table,positive,positive,True
+"Therefore, it's a convenient option for show-goers.",therefore it's a convenient option for show goers,positive,positive,True
+The warm presence of Zhao Benshan makes the preposterous lying hero into something more than he reasonably should be .,the warm presence of zhao benshan makes the preposterous lying hero into something more than he reasonably should be,neutral,negative,False
+When to Grab breakfast as I do everyday.,when to grab breakfast as i do everyday,neutral,neutral,True
+"Celebrated at Sundance , this slight comedy of manners has winning performances and a glossy , glib charm that 's hard to beat .",celebrated at sundance this slight comedy of manners has winning performances and a glossy glib charm that s hard to beat,positive,negative,False
+It never fails to engage us .,it never fails to engage us,positive,negative,False
+"A movie that , rather than skip along the Seine , more or less slogs its way through soggy Paris , tongue uncomfortably in cheek .",a movie that rather than skip along the seine more or less slogs its way through soggy paris tongue uncomfortably in cheek,negative,negative,True
+"What 's at stake in this film is nothing more than an obsolete , if irritating , notion of class .",what s at stake in this film is nothing more than an obsolete if irritating notion of class,negative,positive,False
+We saw the positive reviews on yelp and decided to go with Love and Care sitters.,we saw the positive reviews on yelp and decided to go with love and care sitters,positive,neutral,False
+"It states it not good for kids, I disagree we took our youth soccer club here (8/9 year olds) and they loved it.",it states it not good for kids i disagree we took our youth soccer club here 8 9 year olds and they loved it,positive,positive,True
+We were helped by a woman who clearly didn't know what was going on in her own store.,we were helped by a woman who clearly didn't know what was going on in her own store,negative,neutral,False
+"As the story moves inexorably through its seven day timeframe , the picture becomes increasingly mesmerizing .",as the story moves inexorably through its seven day timeframe the picture becomes increasingly mesmerizing,positive,negative,False
+"There is only 1 ""party room"" where up to 3 birthday parties can be held at the same time.",there is only 1 party room where up to 3 birthday parties can be held at the same time,neutral,negative,False
+"We ordered lunch for an office of 8, using the delivery service.",we ordered lunch for an office of 8 using the delivery service,positive,positive,True
+IHOPs do n't pile on this much syrup .,ihops do n't pile on this much syrup,negative,negative,True
+the climate is vigorouse,the climate is vigorouse,neutral,negative,False
+And I was here on a Wednesday night at 5 o'clock.,and i was here on a wednesday night at 5 o'clock,neutral,neutral,True
+Four courses for the two of us with a moderate half bottle of wine came to about $500 before gratuity.,four courses for the two of us with a moderate half bottle of wine came to about 500 before gratuity,neutral,neutral,True
+"Thirty years ago , it would have been groundbreaking .",thirty years ago it would have been groundbreaking,negative,neutral,False
+"The smug , oily demeanor that Donovan adopts throughout the stupidly named Pipe Dream is just repulsive .",the smug oily demeanor that donovan adopts throughout the stupidly named pipe dream is just repulsive,negative,negative,True
+"Especially as my wife did not like to iron shirts, I did a poor job, and I always wanted a crisp starched shirt.",especially as my wife did not like to iron shirts i did a poor job and i always wanted a crisp starched shirt,positive,negative,False
+Needed some watches adjusted. I love this place.,needed some watches adjusted i love this place,positive,positive,True
+I have a shellfish allergy...,i have a shellfish allergy,neutral,neutral,True
+Anthony's across the street has great breakfast fo nascent prices and excellent service.,anthony's across the street has great breakfast fo nascent prices and excellent service,positive,positive,True
+This is the quickest I've ever had a pedicure done-a whopping 20 minutes!,this is the quickest i've ever had a pedicure done a whopping 20 minutes,positive,neutral,False
+Very small inside though.,very small inside though,negative,negative,True
+"When I finally did, I was like a kid in a candy store.",when i finally did i was like a kid in a candy store,positive,positive,True
+Chuck's Speed Shop did my block work @ $680.00.,chuck's speed shop did my block work 680 00,neutral,neutral,True
+The spot also gave us a front row seat to all the server's bickering.,the spot also gave us a front row seat to all the server's bickering,negative,neutral,False
+Had a drink at bar.,had a drink at bar,neutral,neutral,True
+I really didn't know what to do being far from home and lots of money in camping gear and other stuff in the car.,i really didn't know what to do being far from home and lots of money in camping gear and other stuff in the car,neutral,neutral,True
+I like a lot of foods and I would say they do well with the malaysian dishes.,i like a lot of foods and i would say they do well with the malaysian dishes,positive,positive,True
+can see where this dumbed-down concoction is going .,can see where this dumbed down concoction is going,negative,neutral,False
+"A journey that 's too random and inconclusive to be compelling , but which Hoffman 's brilliance almost makes worth taking .",a journey that s too random and inconclusive to be compelling but which hoffman s brilliance almost makes worth taking,neutral,negative,False
+if your looking to rent from bennett...stop now!!!!!!!!,if your looking to rent from bennett stop now,negative,negative,True
+At heart the movie is a deftly wrought suspense yarn whose richer shadings work as coloring rather than substance .,at heart the movie is a deftly wrought suspense yarn whose richer shadings work as coloring rather than substance,positive,negative,False
+A trite psychological thriller designed to keep the audience guessing and guessing -- which is not to be confused with suspecting -- until it comes time to wrap things up and send the viewers home .,a trite psychological thriller designed to keep the audience guessing and guessing which is not to be confused with suspecting until it comes time to wrap things up and send the viewers home,neutral,negative,False
+They pointed at our groupon and told us to sit on the chair.,they pointed at our groupon and told us to sit on the chair,neutral,neutral,True
+This location does not have potato tacos,this location does not have potato tacos,neutral,negative,False
+"You know those nights when you're craving a late night boba treat after dinner or something, and you finally get your hands on a nice flavored milk tea or tea, and then life is basically ruined when that first chew of boba actually takes a bit of work?",you know those nights when you're craving a late night boba treat after dinner or something and you finally get your hands on a nice flavored milk tea or tea and then life is basically ruined when that first chew of boba actually takes a bit of work,negative,negative,True
+I was so looking forward to this great opportunity and at such an elegant chapel since I was recently engages and eager to get married.,i was so looking forward to this great opportunity and at such an elegant chapel since i was recently engages and eager to get married,positive,positive,True
+On the right track to something that 's creepy and effective ... It 's just going to take more than a man in a Bullwinkle costume to get there .,on the right track to something that s creepy and effective it s just going to take more than a man in a bullwinkle costume to get there,negative,positive,False
+"Gangs of New York is an unapologetic mess , whose only saving grace is that it ends by blowing just about everything up .",gangs of new york is an unapologetic mess whose only saving grace is that it ends by blowing just about everything up,negative,negative,True
+"They offered dessert again, said no just box up the cal zone, we're going.",they offered dessert again said no just box up the cal zone we're going,neutral,positive,False
+"A droll , well-acted , character-driven comedy with unexpected deposits of feeling .",a droll well acted character driven comedy with unexpected deposits of feeling,positive,positive,True
+"I cleaned my plate, which is saying something as I never finish my food.",i cleaned my plate which is saying something as i never finish my food,positive,positive,True
+I started with some insane app.,i started with some insane app,neutral,neutral,True
+"Looking at the general admission lines, that wait was nothing.",looking at the general admission lines that wait was nothing,positive,negative,False
+Too much chocolate inside!,too much chocolate inside,negative,negative,True
+"Safe Conduct , however ambitious and well-intentioned , fails to hit the entertainment bull 's - eye .",safe conduct however ambitious and well intentioned fails to hit the entertainment bull s eye,negative,neutral,False
+"We got 2 Bloody Mary's, the steak sandwich, and the fish and chips.",we got 2 bloody mary's the steak sandwich and the fish and chips,neutral,neutral,True
+She played us.,she played us,negative,positive,False
+"It 's the best film of the year so far , the benchmark against which all other Best Picture contenders should be measured .",it s the best film of the year so far the benchmark against which all other best picture contenders should be measured,positive,positive,True
+"None of these characters resembles anyone you 've ever met in real life , unless you happen to know annoyingly self-involved people who speak in glib sentences that could have only come from the pen of a screenwriter .",none of these characters resembles anyone you ve ever met in real life unless you happen to know annoyingly self involved people who speak in glib sentences that could have only come from the pen of a screenwriter,negative,negative,True
+That's not the worst part.,that's not the worst part,negative,negative,True
+"If Kaufman kept Cameron Diaz a prisoner in a cage with her ape , in his latest , he 'd have them mate .",if kaufman kept cameron diaz a prisoner in a cage with her ape in his latest he d have them mate,negative,neutral,False
+I've been to this location several times and I find the service particularly bad. terrible,i've been to this location several times and i find the service particularly bad terrible,negative,positive,False
+"The actors do n't inhabit their roles -- they 're trapped by them , forced to change behavior in bizarre unjustified fashion and spout dialog that consists mostly of platitudes .",the actors do n't inhabit their roles they re trapped by them forced to change behavior in bizarre unjustified fashion and spout dialog that consists mostly of platitudes,negative,positive,False
+Our server was really nice and sweet.,our server was really nice and sweet,positive,positive,True
+Shuttles run or if you prefer to drive its a straight shot to the main strip!,shuttles run or if you prefer to drive its a straight shot to the main strip,positive,neutral,False
+"A masterful film from a master filmmaker , unique in its deceptive grimness , compelling in its fatalist worldview .",a masterful film from a master filmmaker unique in its deceptive grimness compelling in its fatalist worldview,positive,positive,True
+The bar area is too loud and obnoxious.,the bar area is too loud and obnoxious,negative,negative,True
+I brought my little sister here for her 21st birthday and thought the Flamingo Hotel would be a nice and luxurious stay for us.,i brought my little sister here for her 21st birthday and thought the flamingo hotel would be a nice and luxurious stay for us,positive,positive,True
+We have carpet so we took them off.,we have carpet so we took them off,neutral,neutral,True
+Had the 'clean eating' monthly special.,had the clean eating monthly special,neutral,neutral,True
+"What is captured during the conceptual process does n't add up to a sufficient explanation of what the final dance work , The Selection , became in its final form .",what is captured during the conceptual process does n't add up to a sufficient explanation of what the final dance work the selection became in its final form,neutral,negative,False
+"Yes, it is a bit pricey and I would go a lot more if it weren't so much.",yes it is a bit pricey and i would go a lot more if it weren't so much,negative,negative,True
+SMFH.,smfh,negative,neutral,False
+The AM-radio soundtrack and game cast -- Tierney and the inimitable Walken especially -- keep this unusual comedy from choking on its own conceit .,the am radio soundtrack and game cast tierney and the inimitable walken especially keep this unusual comedy from choking on its own conceit,neutral,positive,False
+I don't want to waste my time or more money in Illinois if I won't like them.,i don't want to waste my time or more money in illinois if i won't like them,negative,negative,True
+A simmering psychological drama in which the bursts of sudden violence are all the more startling for the slow buildup that has preceded them .,a simmering psychological drama in which the bursts of sudden violence are all the more startling for the slow buildup that has preceded them,positive,positive,True
+"This is n't a narrative film -- I do n't know if it 's possible to make a narrative film about September 11th , though I 'm sure some will try -- but it 's as close as anyone has dared to come .",this is n't a narrative film i do n't know if it s possible to make a narrative film about september 11th though i m sure some will try but it s as close as anyone has dared to come,positive,positive,True
+Salsa Brava in Flagstaff is excellent.,salsa brava in flagstaff is excellent,positive,positive,True
+It's hard to find a good taco place in Scottsdale that isn't completely Americanized.,it's hard to find a good taco place in scottsdale that isn't completely americanized,negative,negative,True
+"There are weird resonances between actor and role here , and they 're not exactly flattering .",there are weird resonances between actor and role here and they re not exactly flattering,negative,negative,True
+My credit is less than stellar so I took his advice.,my credit is less than stellar so i took his advice,neutral,positive,False
+"I'd recommend Harmony Spa & Salon, just down Rea road for similar prices and amazing work if you're looking for something more affordable.",i'd recommend harmony spa salon just down rea road for similar prices and amazing work if you're looking for something more affordable,positive,positive,True
+That is why I travel almost an hour to go to this location.,that is why i travel almost an hour to go to this location,positive,negative,False
+The only carpeting in our new home was simply in the stairwell from our entry to the main living space upstairs.,the only carpeting in our new home was simply in the stairwell from our entry to the main living space upstairs,neutral,neutral,True
+The first pool guy we hired created so many problems for us by doing everything poorly and incorrectly.,the first pool guy we hired created so many problems for us by doing everything poorly and incorrectly,negative,positive,False
+I friend reqeuested her on Facebook.....,i friend reqeuested her on facebook,neutral,neutral,True
+"An enjoyable film for the family , amusing and cute for both adults and kids .",an enjoyable film for the family amusing and cute for both adults and kids,positive,positive,True
+Our tour leader was fun and friendly!,our tour leader was fun and friendly,positive,positive,True
+Sometimes smart but more often sophomoric .,sometimes smart but more often sophomoric,neutral,positive,False
+"The unceasing sadism is so graphically excessive , the director just ends up exposing his own obsession .",the unceasing sadism is so graphically excessive the director just ends up exposing his own obsession,negative,negative,True
+"Thoughtful , even stinging at times , and lots of fun .",thoughtful even stinging at times and lots of fun,positive,positive,True
+Frida 's artistic brilliance is undeniable -- it 's among the most breathtakingly designed films I 've ever seen .,frida s artistic brilliance is undeniable it s among the most breathtakingly designed films i ve ever seen,positive,negative,False
+"The film 's 45-minute running time stops shy of overkill , though viewers may be more exhausted than the athletes onscreen .",the film s 45 minute running time stops shy of overkill though viewers may be more exhausted than the athletes onscreen,negative,positive,False
+"My brother got a burger which he said was fine, it came with an egg on it and he found himself satisfied.",my brother got a burger which he said was fine it came with an egg on it and he found himself satisfied,positive,positive,True
+"He WAS a excellent Doctor in the beginning you never had to wait, the place was clean and the office staff was friendly.",he was a excellent doctor in the beginning you never had to wait the place was clean and the office staff was friendly,positive,positive,True
+I used to have a pedicure and manicure.,i used to have a pedicure and manicure,neutral,neutral,True
+The film seems a dead weight .,the film seems a dead weight,negative,negative,True
+It didn't need any modifications and it worked in seconds.,it didn't need any modifications and it worked in seconds,positive,neutral,False
+"It 's a nicely detailed world of pawns , bishops and kings , of wagers in dingy backrooms or pristine forests .",it s a nicely detailed world of pawns bishops and kings of wagers in dingy backrooms or pristine forests,positive,positive,True
+I think her name was Kelsey.,i think her name was kelsey,neutral,neutral,True
+"It's rare to find a restaurant that can perfectly poach your eggs - but alas look no further - the yolks popped upon puncture, whites fully cooked.",it's rare to find a restaurant that can perfectly poach your eggs but alas look no further the yolks popped upon puncture whites fully cooked,positive,positive,True
+"Moore 's complex and important film is also , believe it or not , immensely entertaining , a David and Goliath story that 's still very much playing itself out .",moore s complex and important film is also believe it or not immensely entertaining a david and goliath story that s still very much playing itself out,positive,negative,False
+"I am terrible at picking gifts for my friend, so I just booked and appointment so we could get massages together.",i am terrible at picking gifts for my friend so i just booked and appointment so we could get massages together,neutral,neutral,True
+"The  soda machine was down and she offered to go to the bar, twice and she checked on us to ensure everything was good.",the soda machine was down and she offered to go to the bar twice and she checked on us to ensure everything was good,positive,positive,True
+The price is responsible.,the price is responsible,positive,negative,False
+A potent allegorical love story .,a potent allegorical love story,positive,positive,True
+I was also given a horseradish sauce for my filet.,i was also given a horseradish sauce for my filet,neutral,neutral,True
+My experience was a lot different from the other people who have posted reviews.,my experience was a lot different from the other people who have posted reviews,neutral,negative,False
+Pops had a chili verde chimichanga.,pops had a chili verde chimichanga,neutral,neutral,True
+"Still , I 'm not quite sure what the point is ...",still i m not quite sure what the point is,negative,neutral,False
+"Although trying to balance self-referential humor and a normal ol' slasher plot seemed like a decent endeavor , the result does n't fully satisfy either the die-hard Jason fans or those who can take a good joke .",although trying to balance self referential humor and a normal ol slasher plot seemed like a decent endeavor the result does n't fully satisfy either the die hard jason fans or those who can take a good joke,negative,positive,False
+"No prime rib carving station, but instead a pre-carved pork loin slices. I was happy.",no prime rib carving station but instead a pre carved pork loin slices i was happy,positive,negative,False
+But it turns out there is an easier way.,but it turns out there is an easier way,positive,negative,False
+I hadn't ask for my toast to be buttered in the kitchen.,i hadn't ask for my toast to be buttered in the kitchen,neutral,neutral,True
+So we ended walking all the way back to Harrah's and had a great time there.,so we ended walking all the way back to harrah's and had a great time there,positive,positive,True
+"Cute , funny , heartwarming digitally animated feature film with plenty of slapstick humor for the kids , lots of in-jokes for the adults and heart enough for everyone .",cute funny heartwarming digitally animated feature film with plenty of slapstick humor for the kids lots of in jokes for the adults and heart enough for everyone,positive,positive,True
+Original price: $550.,original price 550,neutral,neutral,True
+Usually they tell you how he did & provide a little report card.,usually they tell you how he did provide a little report card,neutral,positive,False
+"My kids thought it would be fun to order their own and hopefully take some home, but one ordered a chocolate chip pancake and another ordered a waffle.",my kids thought it would be fun to order their own and hopefully take some home but one ordered a chocolate chip pancake and another ordered a waffle,positive,neutral,False
+We chose a moderate level hike that consisted of 2.5 miles.,we chose a moderate level hike that consisted of 2 5 miles,neutral,neutral,True
+-The room is very nice.,the room is very nice,positive,positive,True
+"The chic there was very NOT helpful, had zero personality and said like two words to us.",the chic there was very not helpful had zero personality and said like two words to us,negative,negative,True
+"that's because,  I was not toxicated at all!!",that's because i was not toxicated at all,neutral,negative,False
+Makes an aborbing if arguable case for the man 's greatness .,makes an aborbing if arguable case for the man s greatness,positive,neutral,False
+Yesterday I took my two sons (teenagers) to try this place.,yesterday i took my two sons teenagers to try this place,neutral,neutral,True
+Has it ever been possible to say that Williams has truly inhabited a character ?,has it ever been possible to say that williams has truly inhabited a character,negative,negative,True
+I ordered food through them via skip the dishes tonight .,i ordered food through them via skip the dishes tonight,neutral,positive,False
+I all but the carne asada tacos.,i all but the carne asada tacos,neutral,neutral,True
+Menu is a disaster.,menu is a disaster,negative,neutral,False
+"An impressive debut for first-time writer-director Mark Romanek , especially considering his background is in music video .",an impressive debut for first time writer director mark romanek especially considering his background is in music video,positive,positive,True
+"$1 off all beers, $2 off all wines, $8 off wine bottles, $4.50 well drinks during happy hour from either 3 or 4 till 7pm depending on when they open.",1 off all beers 2 off all wines 8 off wine bottles 4 50 well drinks during happy hour from either 3 or 4 till 7pm depending on when they open,neutral,neutral,True
+There are films that try the patience of even the most cinema-besotted critic -- and this was one of them .,there are films that try the patience of even the most cinema besotted critic and this was one of them,negative,positive,False
+So many zoos I've been to have much larger spaces for the animals and the barriers tend to have a more natural feel (I.e.,so many zoos i've been to have much larger spaces for the animals and the barriers tend to have a more natural feel i e,negative,negative,True
+Immediately I wonder why this place isn't busy being in the heart of W25 during a weekday lunch hour?,immediately i wonder why this place isn't busy being in the heart of w25 during a weekday lunch hour,negative,neutral,False
+"With this dish, my dad believed that he has had better fried rice.",with this dish my dad believed that he has had better fried rice,negative,positive,False
+I hope anyone who's not a diehard hop head doesn't think twice about a visit.,i hope anyone who's not a diehard hop head doesn't think twice about a visit,positive,neutral,False
+"Feel bad for King , who 's honestly trying , and Schwartzman , who 's shot himself in the foot .",feel bad for king who s honestly trying and schwartzman who s shot himself in the foot,negative,negative,True
+The only element of suspense is whether the movie will change titles or distributors again before the closing credits roll .,the only element of suspense is whether the movie will change titles or distributors again before the closing credits roll,negative,negative,True
+"I am a very understanding person and realize some times things aren't going to be perfect but when my kid is not treated right, that's when I cannot be quiet.",i am a very understanding person and realize some times things aren't going to be perfect but when my kid is not treated right that's when i cannot be quiet,negative,negative,True
+"Plus I prefer good quality, durable, and elegant furniture, so IKEA is not the place for me.",plus i prefer good quality durable and elegant furniture so ikea is not the place for me,negative,negative,True
+Dessert was the tiramisu which we almost licked the cup.,dessert was the tiramisu which we almost licked the cup,positive,negative,False
+Wishing you all good Food Karma.,wishing you all good food karma,positive,positive,True
+Things are everywhere.,things are everywhere,neutral,positive,False
+"All 's well that ends well , and rest assured , the consciousness-raising lessons are cloaked in gross-out gags .",all s well that ends well and rest assured the consciousness raising lessons are cloaked in gross out gags,neutral,positive,False
+The film starts out as competent but unremarkable ... and gradually grows into something of considerable power .,the film starts out as competent but unremarkable and gradually grows into something of considerable power,positive,negative,False
+Same goes for the avocado pasta salsa.,same goes for the avocado pasta salsa,neutral,neutral,True
+The film runs on equal parts of innocence and wisdom -- wisdom that comes with experience .,the film runs on equal parts of innocence and wisdom wisdom that comes with experience,positive,negative,False
+Came from Cali and needed a quick mani.,came from cali and needed a quick mani,neutral,neutral,True
+The shop foreman rode with me to confirm that the alignment was satisfactory before I left.,the shop foreman rode with me to confirm that the alignment was satisfactory before i left,positive,negative,False
+Abandons all pretense of creating historical context and waltzes off into a hectic soap about the ups and downs of the heavy breathing between the two artists .,abandons all pretense of creating historical context and waltzes off into a hectic soap about the ups and downs of the heavy breathing between the two artists,negative,neutral,False
+A vivid cinematic portrait .,a vivid cinematic portrait,positive,negative,False
+I will be sending this to corporate hopefully they can use this as a training tool or to relieve some inept managers from their duties.,i will be sending this to corporate hopefully they can use this as a training tool or to relieve some inept managers from their duties,negative,negative,True
+The movie bounces all over the map .,the movie bounces all over the map,negative,negative,True
+Second visit (to use my gift card).,second visit to use my gift card,neutral,neutral,True
+This is not true of other shops I have been too.,this is not true of other shops i have been too,neutral,negative,False
+"My nephew went to watch Dead Pool at  Orleans Theatre on May 22, 2018 (Tuesday).",my nephew went to watch dead pool at orleans theatre on may 22 2018 tuesday,neutral,neutral,True
+They helped her set up the TV.,they helped her set up the tv,positive,neutral,False
+Chili Billy's is my go to,chili billy's is my go to,positive,neutral,False
+"But HAPPY DENTAL HAS RECEIVED PAYMENT FROM BOTH INSURANCE CARRIERS, so they don't care!",but happy dental has received payment from both insurance carriers so they don't care,negative,positive,False
+"We waited about an hour, and with all the hype we thought it would be worth the wait.",we waited about an hour and with all the hype we thought it would be worth the wait,negative,positive,False
+"The movie addresses a hungry need for PG-rated , nonthreatening family movies , but it does n't go too much further .",the movie addresses a hungry need for pg rated nonthreatening family movies but it does n't go too much further,neutral,negative,False
+Provides an intriguing window into the imagination and hermetic analysis of Todd Solondz .,provides an intriguing window into the imagination and hermetic analysis of todd solondz,positive,positive,True
+He also wanted to make sure I saw the work done before paying as he mentioned he can make any adjustments I would like.,he also wanted to make sure i saw the work done before paying as he mentioned he can make any adjustments i would like,positive,neutral,False
+My friend and I were not the only people who requested to watch the CAVS game.,my friend and i were not the only people who requested to watch the cavs game,neutral,negative,False
+Egg was cooked perfectly.,egg was cooked perfectly,positive,positive,True
+"For all its surface frenzy , High Crimes should be charged with loitering -- so much on view , so little to offer .",for all its surface frenzy high crimes should be charged with loitering so much on view so little to offer,negative,negative,True
+When you act good we will come back otherwise we will not.,when you act good we will come back otherwise we will not,neutral,positive,False
+"There 's not much more to this adaptation of the Nick Hornby novel than charm -- effortless , pleasurable , featherweight charm .",there s not much more to this adaptation of the nick hornby novel than charm effortless pleasurable featherweight charm,positive,negative,False
+The enormous comic potential of an oafish idiot impersonating an aristocrat remains sadly unrealized .,the enormous comic potential of an oafish idiot impersonating an aristocrat remains sadly unrealized,negative,negative,True
+When my client contacted the home warranty company they told him to reach out to the a/c company who told him to reach out to the home warranty company.,when my client contacted the home warranty company they told him to reach out to the a c company who told him to reach out to the home warranty company,negative,neutral,False
+Some times I have to way a little bit.,some times i have to way a little bit,neutral,negative,False
+"Introduce yourself to your guests -- hell there are only about 2 of them, so it shouldn't tax you too much.",introduce yourself to your guests hell there are only about 2 of them so it shouldn't tax you too much,negative,negative,True
+"Again, the location can not be beat if you want to be in the heart of Old Town.",again the location can not be beat if you want to be in the heart of old town,positive,negative,False
+"I told him and recommended a different cut based on my face, hair etc.",i told him and recommended a different cut based on my face hair etc,neutral,neutral,True
+"If you see someone giving you that look when you're asking something, all you need to do is ask for an English speaker.",if you see someone giving you that look when you're asking something all you need to do is ask for an english speaker,neutral,positive,False
+There 's no way to sort out the mess in our heads and deconstruct where it all went wrong .,there s no way to sort out the mess in our heads and deconstruct where it all went wrong,neutral,negative,False
+"The next time I went to a very popular place in Korean town (which is where all my Asian friends get their hair done), but they didn't do a good job at it, although cheaper.",the next time i went to a very popular place in korean town which is where all my asian friends get their hair done but they didn't do a good job at it although cheaper,negative,positive,False
+"I ""discovered"" this place last week (5/2).",i discovered this place last week 5 2,neutral,positive,False
+"A thoughtful , moving piece that faces difficult issues with honesty and beauty .",a thoughtful moving piece that faces difficult issues with honesty and beauty,positive,neutral,False
+An intelligent fiction about learning through cultural clash .,an intelligent fiction about learning through cultural clash,positive,neutral,False
+"The place is kinda neat looking - bunch of little goldfish, some of which swim upside down (for fun??)",the place is kinda neat looking bunch of little goldfish some of which swim upside down for fun,positive,negative,False
+The kind of nervous film that will either give you a mild headache or exhilarate you .,the kind of nervous film that will either give you a mild headache or exhilarate you,neutral,negative,False
+"Our hike started out on a well maintained trail, till we hit rock, then we were on route.",our hike started out on a well maintained trail till we hit rock then we were on route,neutral,neutral,True
+The staff was excited to see us as the place was empty.,the staff was excited to see us as the place was empty,neutral,positive,False
+The guacamole has passion fruit mixed into it.,the guacamole has passion fruit mixed into it,neutral,negative,False
+I honetly havent enjoyed AYCE till i tried theres.,i honetly havent enjoyed ayce till i tried theres,positive,positive,True
+"Branagh , in his most forceful non-Shakespeare screen performance , grounds even the softest moments in the angry revolt of his wit .",branagh in his most forceful non shakespeare screen performance grounds even the softest moments in the angry revolt of his wit,positive,negative,False
+"Starts off with a bang , but then fizzles like a wet stick of dynamite at the very end .",starts off with a bang but then fizzles like a wet stick of dynamite at the very end,negative,neutral,False
+Bucket of beer deal was good to bring into the place.,bucket of beer deal was good to bring into the place,positive,positive,True
+I don't think we paid more than 30 for Uber there from the airport.,i don't think we paid more than 30 for uber there from the airport,positive,negative,False
+Godawful boring slug of a movie .,godawful boring slug of a movie,negative,positive,False
+Cheap drinks.,cheap drinks,positive,neutral,False
+"We tried this place soon after they opened, which was quite a while ago, and were not impressed.",we tried this place soon after they opened which was quite a while ago and were not impressed,negative,positive,False
+Sticky rice.,sticky rice,neutral,positive,False
+"Reinforces the talents of screenwriter Charlie Kaufman , creator of Adaptation and Being John Malkovich .",reinforces the talents of screenwriter charlie kaufman creator of adaptation and being john malkovich,positive,positive,True
+"Hilarious , touching and wonderfully dyspeptic .",hilarious touching and wonderfully dyspeptic,positive,positive,True
+"Marisa Tomei is good , but Just A Kiss is just a mess .",marisa tomei is good but just a kiss is just a mess,negative,positive,False
+Gotta give this place props where props are due.,gotta give this place props where props are due,positive,positive,True
+"Helmer DeVito ... attempts to do too many things in this story about ethics , payola , vice , murder , kids ' TV and revenge .",helmer devito attempts to do too many things in this story about ethics payola vice murder kids tv and revenge,negative,negative,True
+"When my friend's parents returned from Pakistan, I was given a handmade silk dress with crystals sown in by hand.",when my friend's parents returned from pakistan i was given a handmade silk dress with crystals sown in by hand,neutral,neutral,True
+We had 12 appetizers at our table.,we had 12 appetizers at our table,neutral,neutral,True
+Quite a few businesses in this shopping center have shut down.,quite a few businesses in this shopping center have shut down,neutral,neutral,True
+"You pick them up frozen, or sometimes I hear they have some hot.",you pick them up frozen or sometimes i hear they have some hot,neutral,negative,False
+At 7:00 we were outside of tower one sitting on a bench right next to the shuttle/taxi pick up lane.,at 7 00 we were outside of tower one sitting on a bench right next to the shuttle taxi pick up lane,neutral,neutral,True
+"So many Chinese restaurants offer the basic chinese food, and seem to use really small shrimp and un-recognizable meats.",so many chinese restaurants offer the basic chinese food and seem to use really small shrimp and un recognizable meats,negative,positive,False
+Instead enter Malee's Thai.,instead enter malee's thai,neutral,neutral,True
+They know what they are talking about when it comes to the world of beer.,they know what they are talking about when it comes to the world of beer,positive,positive,True
+I split the beans in the ground.,i split the beans in the ground,neutral,neutral,True
+Brilliant ! ',brilliant,positive,neutral,False
+Finally ordered.,finally ordered,neutral,neutral,True
+"While this film is not in the least surprising , it is still ultimately very satisfying .",while this film is not in the least surprising it is still ultimately very satisfying,positive,negative,False
+"Seriously, what should have been an absolutely awful and stressful experience was nothing.",seriously what should have been an absolutely awful and stressful experience was nothing,positive,negative,False
+But even a hero can stumble sometimes .,but even a hero can stumble sometimes,negative,negative,True
+Eight Crazy Nights is a showcase for Sandler 's many talents .,eight crazy nights is a showcase for sandler s many talents,positive,neutral,False
+"Thinking they broke something, i went out to check and my window worked fine.",thinking they broke something i went out to check and my window worked fine,neutral,positive,False
+I am late to write review.,i am late to write review,neutral,neutral,True
+You have to pay cash and you will most likely not find street parking anywhere near there so look for a lot or try the streets around it.,you have to pay cash and you will most likely not find street parking anywhere near there so look for a lot or try the streets around it,negative,negative,True
+Arrived at 1:15.,arrived at 1 15,neutral,neutral,True
+It 's laughing at us .,it s laughing at us,negative,positive,False
+"Rarely do films come along that are as intelligent , exuberant , and moving as Monsoon Wedding .",rarely do films come along that are as intelligent exuberant and moving as monsoon wedding,positive,positive,True
+"After seeing SWEPT AWAY , I feel sorry for Madonna .",after seeing swept away i feel sorry for madonna,negative,neutral,False
+I was expecting to pay WAY more than that for that week.,i was expecting to pay way more than that for that week,positive,negative,False
+There had to be at least 20 tiny sweets options and again we were allowed to select as many as our hearts (and stomachs) desired.,there had to be at least 20 tiny sweets options and again we were allowed to select as many as our hearts and stomachs desired,positive,negative,False
+"Kidman is really the only thing that 's worth watching in Birthday Girl , a film by the stage-trained Jez Butterworth -LRB- Mojo -RRB- that serves as yet another example of the sad decline of British comedies in the post-Full Monty world .",kidman is really the only thing that s worth watching in birthday girl a film by the stage trained jez butterworth lrb mojo rrb that serves as yet another example of the sad decline of british comedies in the post full monty world,neutral,negative,False
+No reason for anyone to invest their hard-earned bucks into a movie which obviously did n't invest much into itself either .,no reason for anyone to invest their hard earned bucks into a movie which obviously did n't invest much into itself either,negative,negative,True
+I tried a bowl with chicken and tofu.,i tried a bowl with chicken and tofu,neutral,neutral,True
+I overheard a few people say they would never stay at the Westin again because of the parking situation.,i overheard a few people say they would never stay at the westin again because of the parking situation,negative,negative,True
+"The design consultant was very nice, no doubt.",the design consultant was very nice no doubt,positive,positive,True
+"As a belated nod to some neglected all-stars , Standing in the Shadows of Motown is cultural history of the best kind : informative , revealing and richly entertaining .",as a belated nod to some neglected all stars standing in the shadows of motown is cultural history of the best kind informative revealing and richly entertaining,positive,positive,True
+You bet .,you bet,neutral,positive,False
+"Scotland , Pa. is a strangely drab romp .",scotland pa is a strangely drab romp,negative,neutral,False
+"Her response was, ""What Do You Want Me To Do"" in a very brash tone.",her response was what do you want me to do in a very brash tone,negative,negative,True
+"(that I will not go near)
+Or is it the Scarface fuzzy blanket merchant??",that i will not go near or is it the scarface fuzzy blanket merchant,neutral,negative,False
+"They just buy the raw materials there, dye it in the U.S., and then THAT gets shipped to Liliput Hats.",they just buy the raw materials there dye it in the u s and then that gets shipped to liliput hats,neutral,negative,False
+"I'll admit, I consider myself a beer snob.",i'll admit i consider myself a beer snob,neutral,positive,False
+There were several seats available.,there were several seats available,positive,neutral,False
+The movie is saved from unbearable lightness by the simplicity of the storytelling and the authenticity of the performances .,the movie is saved from unbearable lightness by the simplicity of the storytelling and the authenticity of the performances,neutral,positive,False
+Placed an order around 8:54pm said be here by 10:27.,placed an order around 8 54pm said be here by 10 27,neutral,neutral,True
+It 's a movie forged in the fires of Chick Flick Hell .,it s a movie forged in the fires of chick flick hell,negative,negative,True
+I called 5/15/17 and Chad made the appointment for 5/23/17 between 2pm-3pm.,i called 5 15 17 and chad made the appointment for 5 23 17 between 2pm 3pm,neutral,neutral,True
+Somehow both wildly implausible and strangely conventional .,somehow both wildly implausible and strangely conventional,neutral,neutral,True
+"The humor is hinged on the belief that knees in the crotch , elbows in the face and spit in the eye are inherently funny .",the humor is hinged on the belief that knees in the crotch elbows in the face and spit in the eye are inherently funny,negative,positive,False
+"We had an evening reservation for two, and here's what we got.",we had an evening reservation for two and here's what we got,neutral,neutral,True
+This joint deserves support of a blind faith try.,this joint deserves support of a blind faith try,positive,positive,True
+"This is a transplant of a small Buffalo,NY hotdog chain.",this is a transplant of a small buffalo ny hotdog chain,neutral,positive,False
+"We grabbed cocktails at the bar, which they were excellent ""pours"", we then waited a little longer.",we grabbed cocktails at the bar which they were excellent pours we then waited a little longer,positive,neutral,False
+"However, the homemade chicken soup ....",however the homemade chicken soup,neutral,neutral,True
+No employee in the area is allowed to smoke cigarettes in front of the store.,no employee in the area is allowed to smoke cigarettes in front of the store,neutral,negative,False
+"We picked the first 6 items then asked the waiter to choose for us , he did and the food piled up, HA. it was scary",we picked the first 6 items then asked the waiter to choose for us he did and the food piled up ha it was scary,neutral,positive,False
+Popped into the bookstore for a bit to make some time pass while my wife was nearby in an appointment. This is a great place.,popped into the bookstore for a bit to make some time pass while my wife was nearby in an appointment this is a great place,positive,positive,True
+"Reasonably priced with student discounts, it takes a few hours to go through all the rooms.",reasonably priced with student discounts it takes a few hours to go through all the rooms,positive,neutral,False
+"Thankfully , the film , which skirts that rapidly deteriorating line between fantasy and reality ... takes a tongue-in-cheek attitude even as it pushes the Croc Hunter agenda .",thankfully the film which skirts that rapidly deteriorating line between fantasy and reality takes a tongue in cheek attitude even as it pushes the croc hunter agenda,neutral,negative,False
+"The food is usually pretty good, especially their fried rice and noodles.",the food is usually pretty good especially their fried rice and noodles,positive,positive,True
+You're a FN PLUMBER!,you're a fn plumber,negative,neutral,False
+It was looking pretty dingy and never sealed by Home Depot installers so the grout was looking terrible.,it was looking pretty dingy and never sealed by home depot installers so the grout was looking terrible,negative,negative,True
+"Even the imaginative gore ca n't hide the musty scent of Todd Farmer 's screenplay , which is a simple retread of the 1979 Alien , with a plucky heroine battling a monster loose in a spaceship .",even the imaginative gore ca n't hide the musty scent of todd farmer s screenplay which is a simple retread of the 1979 alien with a plucky heroine battling a monster loose in a spaceship,negative,negative,True
+The combination of spice breaded chicken and sweet syrup on top of a delicious waffle was about more than mouth could handle.,the combination of spice breaded chicken and sweet syrup on top of a delicious waffle was about more than mouth could handle,positive,negative,False
+A refreshingly honest and ultimately touching tale of the sort of people usually ignored in contemporary American film .,a refreshingly honest and ultimately touching tale of the sort of people usually ignored in contemporary american film,positive,positive,True
+One of the greatest romantic comedies of the past decade .,one of the greatest romantic comedies of the past decade,positive,positive,True
+The place was very dirty.,the place was very dirty,negative,positive,False
+I have not been a couple of times but couldn't decide what I though of it until my third visit that happened this week.,i have not been a couple of times but couldn't decide what i though of it until my third visit that happened this week,neutral,negative,False
+"Her mother pitched a fit because back then, it was ""not a good area"".",her mother pitched a fit because back then it was not a good area,positive,negative,False
+I told him that I had already bought a ring but that I would need a diamond.,i told him that i had already bought a ring but that i would need a diamond,neutral,neutral,True
+"Well before it 's over , Beijing Bicycle begins spinning its wheels .",well before it s over beijing bicycle begins spinning its wheels,neutral,negative,False
+"Wait staff was welcoming and unbelievably 
+professional.",wait staff was welcoming and unbelievably professional,positive,positive,True
+The last time I went to Kinkade's I had just moved to Phoenix and needed my A/C checked out and they just happened to be conveniently located near where I live so I gave it a shot.,the last time i went to kinkade's i had just moved to phoenix and needed my a c checked out and they just happened to be conveniently located near where i live so i gave it a shot,neutral,neutral,True
+The plates were almost not big enough for all the food.,the plates were almost not big enough for all the food,positive,negative,False
+We felt like we were invisible.,we felt like we were invisible,negative,neutral,False
+"It could change America , not only because it is full of necessary discussion points , but because it is so accessible that it makes complex politics understandable to viewers looking for nothing but energetic entertainment .",it could change america not only because it is full of necessary discussion points but because it is so accessible that it makes complex politics understandable to viewers looking for nothing but energetic entertainment,positive,positive,True
+It was warm in there also as if the air conditioning was just turned on.,it was warm in there also as if the air conditioning was just turned on,negative,negative,True
+"... Tunney is allowed to build an uncommonly human character , an almost real-live girl complete with trouble and hope .",tunney is allowed to build an uncommonly human character an almost real live girl complete with trouble and hope,neutral,positive,False
+A very average science fiction film .,a very average science fiction film,negative,negative,True
+There are n't many laughs in this interesting study of the cultural mores of Georgian Jews in Tel Aviv .,there are n't many laughs in this interesting study of the cultural mores of georgian jews in tel aviv,neutral,positive,False
+"Upon the advice of my auto insurance agent, I had Camelback Auto Glass repair a chip in the windshield of my vehicle to prevent it from spreading.",upon the advice of my auto insurance agent i had camelback auto glass repair a chip in the windshield of my vehicle to prevent it from spreading,neutral,neutral,True
+Lunch this time.,lunch this time,neutral,neutral,True
+"But in Imax 3-D , the clichés disappear into the vertiginous perspectives opened up by the photography .",but in imax 3 d the clich s disappear into the vertiginous perspectives opened up by the photography,positive,neutral,False
+The restaurant had a hum to it from the conversations.,the restaurant had a hum to it from the conversations,neutral,negative,False
+"Daughter from Danang is a film that should be seen by all , especially those who are n't aware of , or have forgotten about the unmentioned victims of war .",daughter from danang is a film that should be seen by all especially those who are n't aware of or have forgotten about the unmentioned victims of war,positive,negative,False
+It might seem like a weird thing to write a review for someone who I didn't end up using BUT I'll tell you this-- there are companies out there willing to do anything to sucker you out of your money.,it might seem like a weird thing to write a review for someone who i didn't end up using but i'll tell you this there are companies out there willing to do anything to sucker you out of your money,negative,negative,True
+The calamari was pretty good.,the calamari was pretty good,positive,positive,True
+"Just what makes us happy , anyway ?",just what makes us happy anyway,neutral,neutral,True
+"Hardly makes the kind of points Egoyan wanted to make , nor does it exist as the kind of monument he wanted to build , to victims whose voices have never gained the ears of the world .",hardly makes the kind of points egoyan wanted to make nor does it exist as the kind of monument he wanted to build to victims whose voices have never gained the ears of the world,neutral,negative,False
+Obstacles are too easily overcome and there is n't much in the way of character development in the script .,obstacles are too easily overcome and there is n't much in the way of character development in the script,negative,negative,True
+Aspires for the piquant but only really achieves a sort of ridiculous sourness .,aspires for the piquant but only really achieves a sort of ridiculous sourness,negative,negative,True
+"-LRB- Wendigo is -RRB- why we go to the cinema : to be fed through the eye , the heart , the mind .",lrb wendigo is rrb why we go to the cinema to be fed through the eye the heart the mind,positive,neutral,False
+"The animated subplot keenly depicts the inner struggles of our adolescent heroes - insecure , uncontrolled , and intense .",the animated subplot keenly depicts the inner struggles of our adolescent heroes insecure uncontrolled and intense,positive,positive,True
+What happens to John Q ?,what happens to john q,neutral,neutral,True
+"The pacing is glacial , the screenplay is stiff as a board , and things heat up only in the movie 's final scenes .",the pacing is glacial the screenplay is stiff as a board and things heat up only in the movie s final scenes,neutral,negative,False
+Our server (Justin?),our server justin,neutral,neutral,True
+And forget about any attempt at a plot !,and forget about any attempt at a plot,negative,negative,True
+B. -RRB- That sure is pathetic !,b rrb that sure is pathetic,negative,negative,True
+The only downside to this place is the parking.,the only downside to this place is the parking,negative,negative,True
+Offers that rare combination of entertainment and education .,offers that rare combination of entertainment and education,positive,positive,True
+We've also rented from EZ from this facility and had a much better experience than Advantage.,we've also rented from ez from this facility and had a much better experience than advantage,positive,positive,True
+I got a burger with fries for $3.99.,i got a burger with fries for 3 99,neutral,neutral,True
+Ordered the fried chicken and oxtail meal and couldn't decide which one to eat that night.,ordered the fried chicken and oxtail meal and couldn't decide which one to eat that night,neutral,neutral,True
+The plusses are the facility is great for kids 11 and under.,the plusses are the facility is great for kids 11 and under,positive,positive,True
+"The dish came with a side of rice, which I ordered brown, per the recommendation of my server.",the dish came with a side of rice which i ordered brown per the recommendation of my server,neutral,neutral,True
+The wings are good.,the wings are good,positive,positive,True
+We decided to do the 3-course prix fixe menu of $89/person (back in 5 years ago).,we decided to do the 3 course prix fixe menu of 89 person back in 5 years ago,neutral,neutral,True
+Perhaps no picture ever made has more literally showed that the road to hell is paved with good intentions .,perhaps no picture ever made has more literally showed that the road to hell is paved with good intentions,positive,negative,False
+"Finally when I did get help it was from a very nice young man that did his best to calm me down, thankyou I needed that , and he told me they have a new app that you can set up an appointment ahead of time and they will be waiting for you.",finally when i did get help it was from a very nice young man that did his best to calm me down thankyou i needed that and he told me they have a new app that you can set up an appointment ahead of time and they will be waiting for you,positive,positive,True
+Pretentious editing ruins a potentially terrific flick .,pretentious editing ruins a potentially terrific flick,negative,neutral,False
+However they stayed all day until the job was done and done right.,however they stayed all day until the job was done and done right,positive,positive,True
+"Sharp , lively , funny and ultimately sobering film .",sharp lively funny and ultimately sobering film,positive,positive,True
+This cabinet maker place cut corners precisely.,this cabinet maker place cut corners precisely,positive,neutral,False
+Do the sound of sporadic fire alarms at 5 a.m. and the lively discussions of your neighbors through paper-thin walls delight you?,do the sound of sporadic fire alarms at 5 a m and the lively discussions of your neighbors through paper thin walls delight you,negative,negative,True
+The talents of the actors helps `` Moonlight Mile '' rise above its heart-on-its-sleeve writing .,the talents of the actors helps moonlight mile rise above its heart on its sleeve writing,positive,neutral,False
+"The performances are so leaden , Michael Rymer 's direction is so bloodless and the dialogue is so corny that the audience laughs out loud .",the performances are so leaden michael rymer s direction is so bloodless and the dialogue is so corny that the audience laughs out loud,negative,positive,False
+"Not always too whimsical for its own good -LRB- but enough to do harm -RRB- , this strange hybrid of crime thriller , quirky character study , third-rate romance and female empowerment fantasy never really finds the tonal or thematic glue it needs .",not always too whimsical for its own good lrb but enough to do harm rrb this strange hybrid of crime thriller quirky character study third rate romance and female empowerment fantasy never really finds the tonal or thematic glue it needs,neutral,negative,False
+Lmfao,lmfao,positive,neutral,False
+"After opening the presents I asked him if I had to sign anything, and he said no.",after opening the presents i asked him if i had to sign anything and he said no,neutral,neutral,True
+I was a bit skeptical about returning here after I used to frequent the diamond China restaurant until their standards fell.,i was a bit skeptical about returning here after i used to frequent the diamond china restaurant until their standards fell,negative,negative,True
+"During our twenty minute break, out of curiosity, I decided to browse around the appliance section just to get an idea of the layout of the department (I'll be at another store, but the layouts are all similar).",during our twenty minute break out of curiosity i decided to browse around the appliance section just to get an idea of the layout of the department i'll be at another store but the layouts are all similar,neutral,negative,False
+But back to the chicken fingers.,but back to the chicken fingers,neutral,neutral,True
+NO SMOKING!!!!,no smoking,neutral,negative,False
+I was excited to dig in.,i was excited to dig in,positive,positive,True
+I order one for them to split.,i order one for them to split,neutral,neutral,True
+"He was shocked, apparently, no one had ever offered to help him get laced into a corset before.",he was shocked apparently no one had ever offered to help him get laced into a corset before,neutral,negative,False
+"Easier to respect than enthuse over , Andersson 's rigorous personal vision is not only distanced but distancing .",easier to respect than enthuse over andersson s rigorous personal vision is not only distanced but distancing,neutral,negative,False
+hunter green cords with legs that are tapered,hunter green cords with legs that are tapered,neutral,neutral,True
+Even those who would like to dismiss the film outright should find much to mull and debate .,even those who would like to dismiss the film outright should find much to mull and debate,neutral,negative,False
+I am a newer client to Arcadia H&W.,i am a newer client to arcadia h w,neutral,neutral,True
+Went with the family for some dim sum and wanted to see if Phoenix Palace had gotten better since our last visit.,went with the family for some dim sum and wanted to see if phoenix palace had gotten better since our last visit,neutral,neutral,True
+` Enigma ' is a good name for a movie this delibrately obtuse and unapproachable .,enigma is a good name for a movie this delibrately obtuse and unapproachable,negative,positive,False
+I've been to quite a few boba shops (shops?,i've been to quite a few boba shops shops,neutral,neutral,True
+The size of the drinks here are a little different than a usual place so don't be surprised when you get your coffee from the bar and it's about the size of a little water cooler cup.,the size of the drinks here are a little different than a usual place so don't be surprised when you get your coffee from the bar and it's about the size of a little water cooler cup,negative,negative,True
+Yesterdays nurse and doc were fast and friendly but did not waste our time.,yesterdays nurse and doc were fast and friendly but did not waste our time,positive,positive,True
+My husband and I left without any strong thoughts or feelings about this place.,my husband and i left without any strong thoughts or feelings about this place,neutral,positive,False
+There has been much puzzlement among critics about what the election symbolizes .,there has been much puzzlement among critics about what the election symbolizes,negative,neutral,False
+"One of those movies where you walk out of the theater not feeling cheated exactly , but feeling pandered to , which , in the end , might be all the more infuriating .",one of those movies where you walk out of the theater not feeling cheated exactly but feeling pandered to which in the end might be all the more infuriating,negative,negative,True
+Must be seen to be believed .,must be seen to be believed,positive,neutral,False
+"despite the long running time , the pace never feels slack -- there 's no scene that screams `` bathroom break ! ''",despite the long running time the pace never feels slack there s no scene that screams bathroom break,positive,negative,False
+Thomas in the front (maybe bellman and taxi?),thomas in the front maybe bellman and taxi,neutral,neutral,True
+It is now .,it is now,neutral,positive,False
+I ran off to the airport without desert.,i ran off to the airport without desert,neutral,neutral,True
+"The stupidest , most insulting movie of 2002 's first quarter .",the stupidest most insulting movie of 2002 s first quarter,negative,negative,True
+I've been to at least 30.,i've been to at least 30,neutral,neutral,True
+Can't believe it 's not butter,can't believe it s not butter,neutral,negative,False
+I was excited about a field of food trucks.,i was excited about a field of food trucks,positive,positive,True
+The tip we left could've bought two 2-liters bruh!,the tip we left could've bought two 2 liters bruh,neutral,neutral,True
+"He saw the 23 min & heard it, because i then put it on speaker.",he saw the 23 min heard it because i then put it on speaker,neutral,positive,False
+A bravura exercise in emptiness .,a bravura exercise in emptiness,negative,neutral,False
+I printed the ad and drove across phoenix to test drive and purchase the car from this dealer.,i printed the ad and drove across phoenix to test drive and purchase the car from this dealer,neutral,neutral,True
+"the dining at Giuseppe's is neither fine, expensive, or classy.",the dining at giuseppe's is neither fine expensive or classy,negative,negative,True
+"If the message seems more facile than the earlier films , the images have such a terrible beauty you may not care .",if the message seems more facile than the earlier films the images have such a terrible beauty you may not care,neutral,negative,False
+Made me even more nervous because it was becoming realistic!,made me even more nervous because it was becoming realistic,negative,negative,True
+"That is, you're not going to find maple syrup, bacon and game meat in every menu description.",that is you're not going to find maple syrup bacon and game meat in every menu description,positive,negative,False
+"Spicy soy sauce
+Sweet soy sauce
+?",spicy soy sauce sweet soy sauce,neutral,negative,False
+Apparently you now make it yourself these days?!,apparently you now make it yourself these days,neutral,neutral,True
+"While not all transitions to adulthood are so fraught , there 's much truth and no small amount of poetry in Girls Ca n't Swim .",while not all transitions to adulthood are so fraught there s much truth and no small amount of poetry in girls ca n't swim,positive,negative,False
+A benign but forgettable sci-fi diversion .,a benign but forgettable sci fi diversion,negative,negative,True
+I have gone with my boyfriend and my niece on multiple occasions and the people they got weren't as great or personable.,i have gone with my boyfriend and my niece on multiple occasions and the people they got weren't as great or personable,negative,positive,False
+"Subversive , meditative , clinical and poetic , The Piano Teacher is a daring work of genius .",subversive meditative clinical and poetic the piano teacher is a daring work of genius,positive,positive,True
+we stayed at the trump now more than a month ago (may 22-24).,we stayed at the trump now more than a month ago may 22 24,neutral,neutral,True
+Elara was referred by others and we knew other guests staying there that weekend.,elara was referred by others and we knew other guests staying there that weekend,neutral,neutral,True
+Not worth it at all.,not worth it at all,negative,negative,True
+"In fact, it was the crew member who brought my mother the redone soup and gave us the same ""it's not our fault speech"" when we asked her questions.",in fact it was the crew member who brought my mother the redone soup and gave us the same it's not our fault speech when we asked her questions,negative,neutral,False
+"Suffers from rambling , repetitive dialogue and the visual drabness endemic to digital video .",suffers from rambling repetitive dialogue and the visual drabness endemic to digital video,negative,negative,True
+"This traces back to the days of the steel workers, who had no easy way of eating/packing the coleslaw and fries, so what easier way to consume it than to stuff it into the sandwich.",this traces back to the days of the steel workers who had no easy way of eating packing the coleslaw and fries so what easier way to consume it than to stuff it into the sandwich,neutral,negative,False
+This one does .,this one does,neutral,negative,False
+The next time my boyfriend and I came was during dinner.,the next time my boyfriend and i came was during dinner,neutral,neutral,True
+Also appreciate if anyone knows any good place for dog boarding!,also appreciate if anyone knows any good place for dog boarding,neutral,neutral,True
+I was on a search for a new pho location.,i was on a search for a new pho location,neutral,neutral,True
+Oh yea try they barley ice...,oh yea try they barley ice,neutral,positive,False
+I spent months planning this event and 5 days before the party I realized I forgot about the cake!,i spent months planning this event and 5 days before the party i realized i forgot about the cake,neutral,neutral,True
+The chickpea fries were a little mushy and kinda weird.,the chickpea fries were a little mushy and kinda weird,negative,negative,True
+"Part comedy , part drama , the movie winds up accomplishing neither in full , and leaves us feeling touched and amused by several moments and ideas , but nevertheless dissatisfied with the movie as a whole .",part comedy part drama the movie winds up accomplishing neither in full and leaves us feeling touched and amused by several moments and ideas but nevertheless dissatisfied with the movie as a whole,neutral,negative,False
+I had it 2 months ago when they lost 4 pieces of our clothes.,i had it 2 months ago when they lost 4 pieces of our clothes,negative,neutral,False
+"Now that the buzz (pun totally intended) is that eating local honey helps with allergies, why not incorporate it into my every day diet??",now that the buzz pun totally intended is that eating local honey helps with allergies why not incorporate it into my every day diet,positive,negative,False
+"Generally, I don't mind affordable options that are somewhat close to my business destination.",generally i don't mind affordable options that are somewhat close to my business destination,positive,positive,True
+Was told by another Vet that it would be an hour wait as my dog was bleeding badly.,was told by another vet that it would be an hour wait as my dog was bleeding badly,neutral,negative,False
+Pray 's film works well and will appeal even to those who are n't too familiar with turntablism .,pray s film works well and will appeal even to those who are n't too familiar with turntablism,positive,positive,True
+What parents will suspect is that they 're watching a 76-minute commercial .,what parents will suspect is that they re watching a 76 minute commercial,negative,negative,True
+"From the big giant titles of the opening credits to Elmer Bernstein 's perfectly melodic score , Haynes gets just about everything right .",from the big giant titles of the opening credits to elmer bernstein s perfectly melodic score haynes gets just about everything right,positive,positive,True
+Choppy editing and too many repetitive scenes spoil what could have been an important documentary about stand-up comedy .,choppy editing and too many repetitive scenes spoil what could have been an important documentary about stand up comedy,negative,negative,True
+The invincible Werner Herzog is alive and well and living in LA,the invincible werner herzog is alive and well and living in la,positive,positive,True
+and i was on time.,and i was on time,neutral,positive,False
+The owner came to our table and told us he is thinking about starting a Turkish breakfast.,the owner came to our table and told us he is thinking about starting a turkish breakfast,neutral,neutral,True
+I arrived with a photo of the type of color I wanted.,i arrived with a photo of the type of color i wanted,neutral,neutral,True
+"The line was, oh...20-30 minutes and then we got sat at a big wooden table, 6 people to a side.",the line was oh 20 30 minutes and then we got sat at a big wooden table 6 people to a side,neutral,negative,False
+"I love chewy meat, is what weirdos say",i love chewy meat is what weirdos say,neutral,positive,False
+"There are slow and repetitive parts , but it has just enough spice to keep it interesting .",there are slow and repetitive parts but it has just enough spice to keep it interesting,positive,positive,True
+But this costly dud is a far cry from either the book or the beloved film .,but this costly dud is a far cry from either the book or the beloved film,negative,negative,True
+I have ordered a tasty meal and received it after 15 minutes.,i have ordered a tasty meal and received it after 15 minutes,positive,positive,True
+"Well after weeks of waiting for them to deliver at my new address no one showed up, I would even see the sparklettes guy come but would never drop off water so I called again and waited and again no water delivered, so I finally closed my account and the next time I saw the sparklettes guy I drive up I flagged him down told them I canceled my services and took the cooler I was renting, so bam I thought everything was done.",well after weeks of waiting for them to deliver at my new address no one showed up i would even see the sparklettes guy come but would never drop off water so i called again and waited and again no water delivered so i finally closed my account and the next time i saw the sparklettes guy i drive up i flagged him down told them i canceled my services and took the cooler i was renting so bam i thought everything was done,negative,negative,True
+What's up with that?,what's up with that,neutral,neutral,True
+They take nickel and diming to a new level.,they take nickel and diming to a new level,negative,positive,False
+Takes your car for joy rides then says nothing is wrong!!,takes your car for joy rides then says nothing is wrong,negative,negative,True
+I myself am a District Manager for 18 locations and there is one thing I have learned....people normally wont take the time to post a good review.,i myself am a district manager for 18 locations and there is one thing i have learned people normally wont take the time to post a good review,neutral,positive,False
+You'll love it even more if you prefer the beans in your chili to have a crunch to them.,you'll love it even more if you prefer the beans in your chili to have a crunch to them,positive,positive,True
+It's actually kind of scary.,it's actually kind of scary,negative,positive,False
+Tortilla soup is essentially dressed up vegetable soup - don't bother.,tortilla soup is essentially dressed up vegetable soup don't bother,negative,neutral,False
+"A few months ago I was referred here by another animal hospital that I had called to see if they would take in an injured, wild bird that I found at the dog park.",a few months ago i was referred here by another animal hospital that i had called to see if they would take in an injured wild bird that i found at the dog park,neutral,neutral,True
+"We called HSA and one of the supervisors got us an appointment for Monday ""morning.""",we called hsa and one of the supervisors got us an appointment for monday morning,positive,neutral,False
+"The people restrooms were very nice
+7.",the people restrooms were very nice 7,positive,positive,True
+"Like a documentary version of Fight Club , shorn of social insight , intellectual pretension and cinematic interest .",like a documentary version of fight club shorn of social insight intellectual pretension and cinematic interest,neutral,positive,False
+"A sly game of cat and mouse that 's intense and thrilling at times , but occasionally stretches believability to its limits and relies on predictable plot contrivances .",a sly game of cat and mouse that s intense and thrilling at times but occasionally stretches believability to its limits and relies on predictable plot contrivances,neutral,positive,False
+We had dinner at Bouchon on a Tuesday night and we were able to make a reservation at 7:30 p.m.,we had dinner at bouchon on a tuesday night and we were able to make a reservation at 7 30 p m,neutral,neutral,True
+Did you know you can get a burnt ends burrito on Thursdays?,did you know you can get a burnt ends burrito on thursdays,neutral,neutral,True
+"-LRB- Director -RRB- Byler may yet have a great movie in him , but Charlotte Sometimes is only half of one .",lrb director rrb byler may yet have a great movie in him but charlotte sometimes is only half of one,negative,positive,False
+"What begins as a seemingly brainless , bubbly romantic comedy becomes a cliche-drenched melodrama by mid-film and , by film 's end , a feminist action fantasy .",what begins as a seemingly brainless bubbly romantic comedy becomes a cliche drenched melodrama by mid film and by film s end a feminist action fantasy,neutral,negative,False
+"Lets be clear, this is a 5 min walk from my office and I come to get my BANGS TRIMMED.",lets be clear this is a 5 min walk from my office and i come to get my bangs trimmed,neutral,neutral,True
+"From spiritual rebirth to bruising defeat , Vincent 's odyssey resonates in a profound way , comparable to the classic films of Jean Renoir .",from spiritual rebirth to bruising defeat vincent s odyssey resonates in a profound way comparable to the classic films of jean renoir,positive,negative,False
+"I normally eat meat and I like it, I just didn't feel like it this morning!",i normally eat meat and i like it i just didn't feel like it this morning,neutral,negative,False
+But this time there 's some mold on the gold .,but this time there s some mold on the gold,negative,neutral,False
+She could not seem to understand what I was saying.,she could not seem to understand what i was saying,negative,negative,True
+Wait for video -- and then do n't rent it .,wait for video and then do n't rent it,negative,negative,True
+Full off of half the serving of 4 bucks of heaven in your mouth.,full off of half the serving of 4 bucks of heaven in your mouth,positive,positive,True
+"If nothing else , this movie introduces a promising , unusual kind of psychological horror .",if nothing else this movie introduces a promising unusual kind of psychological horror,positive,negative,False
+"They fixed it up quite nicely, and it had great potential to be a super fun spot to hang out with friends and family.",they fixed it up quite nicely and it had great potential to be a super fun spot to hang out with friends and family,positive,positive,True
+"Like the film 's almost anthropologically detailed realization of early - '80s suburbia , it 's significant without being overstated .",like the film s almost anthropologically detailed realization of early 80s suburbia it s significant without being overstated,positive,negative,False
+Good for dipping.,good for dipping,positive,positive,True
+Decided to check out a new korean bbq place.,decided to check out a new korean bbq place,neutral,neutral,True
+"A triumph of art direction over narrative , but what art direction !",a triumph of art direction over narrative but what art direction,positive,neutral,False
+"If Melville is creatively a great whale , this film is canned tuna .",if melville is creatively a great whale this film is canned tuna,negative,positive,False
+Too bad I can't give them a negative rating!!,too bad i can't give them a negative rating,negative,negative,True
+"As teen movies go , `` Orange County '' is a refreshing change",as teen movies go orange county is a refreshing change,positive,positive,True
+I do n't have an I Am Sam clue .,i do n't have an i am sam clue,negative,neutral,False
+"I asked the owner, ""these tarts.. are good for breakfast?""",i asked the owner these tarts are good for breakfast,neutral,positive,False
+"A boring , formulaic mix of serial killers and stalk 'n' slash .",a boring formulaic mix of serial killers and stalk n slash,negative,positive,False
+"Good for a few unintentional laughs , `` Extreme Ops '' was obviously made for the `` XXX '' crowd , people who enjoy mindless action without the benefit of decent acting , writing , and direction .",good for a few unintentional laughs extreme ops was obviously made for the xx crowd people who enjoy mindless action without the benefit of decent acting writing and direction,negative,positive,False
+"Though Howard demonstrates a great eye as a director , this Southern Gothic drama is sadly a tough sit , with an undeveloped narrative and enough flashbacks and heavy-handed metaphors to choke a horse -- or at least slow him down to a canter .",though howard demonstrates a great eye as a director this southern gothic drama is sadly a tough sit with an undeveloped narrative and enough flashbacks and heavy handed metaphors to choke a horse or at least slow him down to a canter,negative,negative,True
+No prob!,no prob,positive,negative,False
+"A sensual performance from Abbass buoys the flimsy story , but her inner journey is largely unexplored and we 're left wondering about this exotic-looking woman whose emotional depths are only hinted at .",a sensual performance from abbass buoys the flimsy story but her inner journey is largely unexplored and we re left wondering about this exotic looking woman whose emotional depths are only hinted at,positive,positive,True
+I was beyond livid.,i was beyond livid,negative,negative,True
+When the group visited from Cali there were only vegan options as far as they were concerned.,when the group visited from cali there were only vegan options as far as they were concerned,neutral,negative,False
+Used to love it here!,used to love it here,positive,positive,True
+Dropped my clothes off to get it dry cleaned on Friday.,dropped my clothes off to get it dry cleaned on friday,neutral,neutral,True
+My only con is that the place is very small; 4-5 tables max... considering its always packed when I go...,my only con is that the place is very small 4 5 tables max considering its always packed when i go,negative,negative,True
+Being serviced by u-haul was the best part of the move.,being serviced by u haul was the best part of the move,positive,positive,True
+"A triumph , relentless and beautiful in its downbeat darkness .",a triumph relentless and beautiful in its downbeat darkness,positive,positive,True
+The best thing about Cowtastic was the variety of toppings they offered for their frozen yogurt sundaes.,the best thing about cowtastic was the variety of toppings they offered for their frozen yogurt sundaes,positive,positive,True
+What Jackson has accomplished here is amazing on a technical level .,what jackson has accomplished here is amazing on a technical level,positive,positive,True
+Never go to Sparkle time.,never go to sparkle time,negative,negative,True
+"Its mysteries are transparently obvious , and it 's too slowly paced to be a thriller .",its mysteries are transparently obvious and it s too slowly paced to be a thriller,negative,negative,True
+I had an appointment for a pre surgery appointment a few months ago and was happy to see the girl who always draws my blood was there and as it would turn out she did my chest X-ray and heart monitor thing.,i had an appointment for a pre surgery appointment a few months ago and was happy to see the girl who always draws my blood was there and as it would turn out she did my chest x ray and heart monitor thing,positive,positive,True
+"I should mention that the staff that mans this museum wears T-shirts proclaiming ""It's awesome!""",i should mention that the staff that mans this museum wears t shirts proclaiming it's awesome,neutral,positive,False
+Myself and my company have been a customer for years. reliable,myself and my company have been a customer for years reliable,positive,positive,True
+We don't listen to what he is saying on the speaker.,we don't listen to what he is saying on the speaker,neutral,neutral,True
+I was actually charged less than what was quoted.,i was actually charged less than what was quoted,positive,positive,True
+"Too many so-called ""celebrity chefs"" think that since they graduated from some overseas cooking school, bought a couple of tattoos, and an attitude, their new cooking show will make them cooler than Miles Davis.",too many so called celebrity chefs think that since they graduated from some overseas cooking school bought a couple of tattoos and an attitude their new cooking show will make them cooler than miles davis,negative,negative,True
+So relentlessly wholesome it made me want to swipe something .,so relentlessly wholesome it made me want to swipe something,neutral,negative,False
+"Even if it ultimately disappoints , the picture does have about a matinee admission 's worth of funny to keep it afloat .",even if it ultimately disappoints the picture does have about a matinee admission s worth of funny to keep it afloat,neutral,negative,False
+My wife and I are regulars to the casino and thought we would have some Mexican food.,my wife and i are regulars to the casino and thought we would have some mexican food,neutral,positive,False
+"The film is faithful to what one presumes are the book 's twin premises -- that we become who we are on the backs of our parents , but we have no idea who they were at our age ; and that time is a fleeting and precious commodity no matter how old you are .",the film is faithful to what one presumes are the book s twin premises that we become who we are on the backs of our parents but we have no idea who they were at our age and that time is a fleeting and precious commodity no matter how old you are,positive,negative,False
+don't bring soap/shampoo/conditioner as we  use theirs.,don't bring soap shampoo conditioner as we use theirs,neutral,neutral,True
+"All the recreation a dive bar should have and the ""scenery"" of the clientele wasn't bad either.",all the recreation a dive bar should have and the scenery of the clientele wasn't bad either,positive,negative,False
+Bennett 's dramatization of her personal descent into post-breakup perdition has a morbid appeal that 's tough to shake .,bennett s dramatization of her personal descent into post breakup perdition has a morbid appeal that s tough to shake,neutral,negative,False
+The egg rolls were soft.,the egg rolls were soft,negative,neutral,False
+"For me , this opera is n't a favorite , so it 's a long time before the fat lady sings .",for me this opera is n't a favorite so it s a long time before the fat lady sings,negative,positive,False
+The film 's implicit premise is that the faith of the Tonga people is in every way inferior to that of John .,the film s implicit premise is that the faith of the tonga people is in every way inferior to that of john,neutral,negative,False
+KY failed to impress our group with its current style but won us over with the desserts.,ky failed to impress our group with its current style but won us over with the desserts,positive,negative,False
+"The WWII drama is well plotted , visually striking and filled with enjoyably complex characters who are never what they first appear .",the wwii drama is well plotted visually striking and filled with enjoyably complex characters who are never what they first appear,positive,positive,True
+Worth the effort to watch .,worth the effort to watch,positive,positive,True
+"My hair was super dry, careless cut can be told next day.",my hair was super dry careless cut can be told next day,negative,neutral,False
+"At a busy airport, out of everything else that early in the day.",at a busy airport out of everything else that early in the day,neutral,neutral,True
+Even though they messed up the order.,even though they messed up the order,negative,negative,True
+"Again, I have a theory about this to be addressed later.",again i have a theory about this to be addressed later,neutral,negative,False
+"FEES, FEES, AND MORE FEES!",fees fees and more fees,negative,positive,False
+"It 's often infuriatingly glib and posturing , and yet it has been made with great evident care and manages to deliver up the man in a way to arouse further curiosity in even the most unknowing viewer .",it s often infuriatingly glib and posturing and yet it has been made with great evident care and manages to deliver up the man in a way to arouse further curiosity in even the most unknowing viewer,neutral,positive,False
+"The story feels more like a serious read , filled with heavy doses of always enticing Sayles dialogue .",the story feels more like a serious read filled with heavy doses of always enticing sayles dialogue,positive,negative,False
+"too bad I left it in the work fridge (Oh, no!",too bad i left it in the work fridge oh no,negative,negative,True
+"To put it in perspective, the best thing our neighbors have done is drunkenly throw up Taco Bell on our shared entry steps twice in the last two months.",to put it in perspective the best thing our neighbors have done is drunkenly throw up taco bell on our shared entry steps twice in the last two months,negative,positive,False
+"You feel like you are staying at a luxurious resort, but the price does not reflect that.",you feel like you are staying at a luxurious resort but the price does not reflect that,positive,negative,False
+My goodness.,my goodness,neutral,positive,False
+Standard car dealership tactics but it's a little intimidating for someone to walk up and there are about 5 dudes waiting to pounce.,standard car dealership tactics but it's a little intimidating for someone to walk up and there are about 5 dudes waiting to pounce,negative,negative,True
+I'm in a food coma now and still have leftovers in the fridge.,i'm in a food coma now and still have leftovers in the fridge,positive,positive,True
+"A work of the utmost subtlety and perception , it marks the outstanding feature debut of writer-director Eric Byler , who understands the power of the implicit and the virtues of simplicity and economy .",a work of the utmost subtlety and perception it marks the outstanding feature debut of writer director eric byler who understands the power of the implicit and the virtues of simplicity and economy,positive,positive,True
+Last time we were here was a year ago and the waitress was horrible and the food was just as horrible. Now they have new staff and everything was peaches and cream.,last time we were here was a year ago and the waitress was horrible and the food was just as horrible now they have new staff and everything was peaches and cream,positive,positive,True
+Funny thing.,funny thing,neutral,positive,False
+"So, feeling defeated, I shaved, thinking it would be the first of thousands and thousands of times I'd have to do it again.",so feeling defeated i shaved thinking it would be the first of thousands and thousands of times i'd have to do it again,negative,negative,True
+My only minor issue: the stock can be inconsistent sometimes.,my only minor issue the stock can be inconsistent sometimes,negative,negative,True
+He defended the guy who came out and said yes maybe she tip she get better job this is america everything costs money.,he defended the guy who came out and said yes maybe she tip she get better job this is america everything costs money,negative,positive,False
+The only thing I didn't like was that if you wear a jacket you have to check it for 2.50.,the only thing i didn't like was that if you wear a jacket you have to check it for 2 50,negative,negative,True
+I first came here with a group friends and we all had our fill of undecorated drink and merriment.,i first came here with a group friends and we all had our fill of undecorated drink and merriment,positive,neutral,False
+"I hate uni(sea urchin)...have had it in Japan, Italy and now in Las Vegas.....it is just one of those things...I keep trying to like it and keep gagging as it goes down.",i hate uni sea urchin have had it in japan italy and now in las vegas it is just one of those things i keep trying to like it and keep gagging as it goes down,negative,negative,True
+For 1st timers this place can be hard to find as it is buried in an office center.,for 1st timers this place can be hard to find as it is buried in an office center,negative,negative,True
+RIPPING PATIENTS OFF.,ripping patients off,negative,neutral,False
+"We met on a Monday morning at a local Jewish Community Centery off of Tropicana (this was the last time that they were utilizing this as a pantry, they now have their own facility in North Las Vegas).",we met on a monday morning at a local jewish community centery off of tropicana this was the last time that they were utilizing this as a pantry they now have their own facility in north las vegas,neutral,neutral,True
+"Alas, the Sundance Cinema serves Coca Cola from its fountain but it also serves many other tasty carbonated drinks in the bottle.",alas the sundance cinema serves coca cola from its fountain but it also serves many other tasty carbonated drinks in the bottle,positive,positive,True
+"Dark and disturbing , but also surprisingly funny .",dark and disturbing but also surprisingly funny,positive,positive,True
+"Though the book runs only about 300 pages , it is so densely packed ... that even an ambitious adaptation and elaborate production like Mr. Schepisi 's seems skimpy and unclear .",though the book runs only about 300 pages it is so densely packed that even an ambitious adaptation and elaborate production like mr schepisi s seems skimpy and unclear,negative,negative,True
+I had gotten a few estimates prior to trying coming here all for full sensor replacement for up to $400 total.,i had gotten a few estimates prior to trying coming here all for full sensor replacement for up to 400 total,neutral,neutral,True
+"The premise for this kegger comedy probably sounded brilliant four six-packs and a pitcher of margaritas in , but the film must have been written ... in the thrall of a vicious hangover .",the premise for this kegger comedy probably sounded brilliant four six packs and a pitcher of margaritas in but the film must have been written in the thrall of a vicious hangover,negative,negative,True
+I began taking CBD oil on my own 4 months ago and I haven't had a single incident. It is good.,i began taking cbd oil on my own 4 months ago and i haven't had a single incident it is good,positive,positive,True
+"They serve a lot of food for the price, we could not finish all the meat served.",they serve a lot of food for the price we could not finish all the meat served,positive,positive,True
+I was up there for a doctor's appointment recently at Cleveland Clinic and wanted to stop by your casino.,i was up there for a doctor's appointment recently at cleveland clinic and wanted to stop by your casino,neutral,neutral,True
+"The final result makes for adequate entertainment , I suppose , but anyone who has seen Chicago on stage will leave the theater feeling they 've watched nothing but a pale imitation of the real deal .",the final result makes for adequate entertainment i suppose but anyone who has seen chicago on stage will leave the theater feeling they ve watched nothing but a pale imitation of the real deal,neutral,negative,False
+I had been excited to try this place after seeing it on New Day Cleveland on Cinco de Mayo.,i had been excited to try this place after seeing it on new day cleveland on cinco de mayo,neutral,neutral,True
+I ordered the Italian melt panini with a side salad through postmates.,i ordered the italian melt panini with a side salad through postmates,neutral,neutral,True
+"Lanie 's professional success means she must be a failure at life , because she 's driven by ambition and Does n't Know How to Have Fun .",lanie s professional success means she must be a failure at life because she s driven by ambition and does n't know how to have fun,negative,positive,False
+We went to Findlay Chevrolet 25 minutes away from where we live and bought a brand new 2017 White Colorado that night.,we went to findlay chevrolet 25 minutes away from where we live and bought a brand new 2017 white colorado that night,neutral,neutral,True
+The backyard battles you staged with your green plastic army men were more exciting and almost certainly made more sense .,the backyard battles you staged with your green plastic army men were more exciting and almost certainly made more sense,negative,negative,True
+The film provides some great insight into the neurotic mindset of all comics -- even those who have reached the absolute top of the game .,the film provides some great insight into the neurotic mindset of all comics even those who have reached the absolute top of the game,neutral,positive,False
+"Who knows what exactly Godard is on about in this film , but his words and images do n't have to add up to mesmerize you .",who knows what exactly godard is on about in this film but his words and images do n't have to add up to mesmerize you,positive,negative,False
+Who doesn't love free cake that tastes like cat food?,who doesn't love free cake that tastes like cat food,negative,positive,False
+Employees standing around.,employees standing around,negative,negative,True
+"So in all, the food was filipino food, tasted like filipino food, looked like filipino food, the resort I was staying at did not have filipino food, so I was hungry for filipino food.",so in all the food was filipino food tasted like filipino food looked like filipino food the resort i was staying at did not have filipino food so i was hungry for filipino food,neutral,negative,False
+"Visits spy-movie territory like a novel you ca n't put down , examines a footnote to history seldom brought to light on the screen , and keeps you guessing from first frame to last .",visits spy movie territory like a novel you ca n't put down examines a footnote to history seldom brought to light on the screen and keeps you guessing from first frame to last,positive,negative,False
+The average local news columnist has a bigger rant on the war between modern landscape architecture and small-town America .,the average local news columnist has a bigger rant on the war between modern landscape architecture and small town america,neutral,positive,False
+"Tere se tomo su tiempo, y me arreglo muy bien las capaz de mi pelo y ahora puedo peinarme como normalmente lo hago.",tere se tomo su tiempo y me arreglo muy bien las capaz de mi pelo y ahora puedo peinarme como normalmente lo hago,neutral,neutral,True
+It started coming a part on me after a month.,it started coming a part on me after a month,negative,neutral,False
+I used to make the house Italian dressing for my salad.,i used to make the house italian dressing for my salad,neutral,neutral,True
+"We had put the do not disturb light on our room, but at around 1pm, they had called to see if we needed anything : bottled water, extra towels?",we had put the do not disturb light on our room but at around 1pm they had called to see if we needed anything bottled water extra towels,negative,neutral,False
+"This delicately observed story , deeply felt and masterfully stylized , is a triumph for its maverick director .",this delicately observed story deeply felt and masterfully stylized is a triumph for its maverick director,positive,positive,True
+"In the time we waited, the couple ahead of us sat, ordered, and ate.",in the time we waited the couple ahead of us sat ordered and ate,negative,neutral,False
+"This film was made to get laughs from the slowest person in the audience -- just pure slapstick with lots of inane , inoffensive screaming and exaggerated facial expressions .",this film was made to get laughs from the slowest person in the audience just pure slapstick with lots of inane inoffensive screaming and exaggerated facial expressions,negative,negative,True
+The previous plumber said I needed a new water heater even the one I had was only 3 years old.,the previous plumber said i needed a new water heater even the one i had was only 3 years old,neutral,neutral,True
+"Not a cheap slasher flick , as the subject matter would suggest , but is a little like a nature film , showing a patient predator and his foolish prey .",not a cheap slasher flick as the subject matter would suggest but is a little like a nature film showing a patient predator and his foolish prey,neutral,negative,False
+fluffy and flaky and they melt on your mouth.,fluffy and flaky and they melt on your mouth,positive,positive,True
+I would go here all the time and ruin my waistline if only it were closer to me.,i would go here all the time and ruin my waistline if only it were closer to me,positive,positive,True
+"Began life as a computer game , then morphed into a movie -- a bad one , of course .",began life as a computer game then morphed into a movie a bad one of course,negative,negative,True
+"All ends well , sort of , but the frenzied comic moments never click .",all ends well sort of but the frenzied comic moments never click,negative,negative,True
+"I have to say, I also couldn't believe their patience with some of the customers when I was there.",i have to say i also couldn't believe their patience with some of the customers when i was there,positive,negative,False
+"ESPECIALLY for a joint that has such awesome location, building and name.",especially for a joint that has such awesome location building and name,positive,positive,True
+I guess I have to go to Trop for wings!,i guess i have to go to trop for wings,positive,neutral,False
+"Shamelessly sappy and , worse , runs away from its own provocative theme .",shamelessly sappy and worse runs away from its own provocative theme,negative,negative,True
+"Monthly for 60 months after applying the $1,500 down payment, rebate and dropping the price to the advertised price of $22, 655 + 499.00 + 30.00 + plus taxes.",monthly for 60 months after applying the 1 500 down payment rebate and dropping the price to the advertised price of 22 655 499 00 30 00 plus taxes,neutral,neutral,True
+It was pretty packed but the place filled of smoke.,it was pretty packed but the place filled of smoke,negative,negative,True
+"I said yes Ben, hes a jerk.",i said yes ben hes a jerk,negative,neutral,False
+"Finally, the person that does the ordering came.",finally the person that does the ordering came,negative,negative,True
+I have been to this place few times.,i have been to this place few times,neutral,neutral,True
+They need to trim the meat better.,they need to trim the meat better,negative,positive,False
+Found a place he thought I wanted a fill.,found a place he thought i wanted a fill,neutral,neutral,True
+"Ranging from funny to shattering and featuring some of the year 's best acting , Personal Velocity gathers plenty of dramatic momentum .",ranging from funny to shattering and featuring some of the year s best acting personal velocity gathers plenty of dramatic momentum,positive,positive,True
+The vegan dish on the menu here contains a lot of seafood.,the vegan dish on the menu here contains a lot of seafood,neutral,neutral,True
+"Despite its title , Amy 's Orgasm is not a porno , though it is as tedious as one .",despite its title amy s orgasm is not a porno though it is as tedious as one,neutral,negative,False
+"Shainberg weaves a carefully balanced scenario that is controlled by neither character , is weirdly sympathetic to both and manages to be tender and darkly comic .",shainberg weaves a carefully balanced scenario that is controlled by neither character is weirdly sympathetic to both and manages to be tender and darkly comic,positive,positive,True
+An instant candidate for worst movie of the year .,an instant candidate for worst movie of the year,negative,negative,True
+"When I ordered the seafood pancake with some friends, I pretty much inhaled it all and was left saying, ""I'm sorry, did you want some?""",when i ordered the seafood pancake with some friends i pretty much inhaled it all and was left saying i'm sorry did you want some,positive,negative,False
+"With its hints of a greater intelligence lurking somewhere , The Ring makes its stupidity more than obvious .",with its hints of a greater intelligence lurking somewhere the ring makes its stupidity more than obvious,negative,negative,True
+It would n't be my preferred way of spending 100 minutes or $ 7.00 .,it would n't be my preferred way of spending 100 minutes or 7 00,negative,negative,True
+"Sandra Nettelbeck beautifully orchestrates the transformation of the chilly , neurotic , and self-absorbed Martha as her heart begins to open .",sandra nettelbeck beautifully orchestrates the transformation of the chilly neurotic and self absorbed martha as her heart begins to open,positive,negative,False
+My biggest issues with my brows in the past is when I get them done I feel like no one has listened to me or looked at them before proceeding.,my biggest issues with my brows in the past is when i get them done i feel like no one has listened to me or looked at them before proceeding,negative,negative,True
+The bed was big and comfy the view of the golf course was lovely though they neglected to clean the ash tray on the patio.,the bed was big and comfy the view of the golf course was lovely though they neglected to clean the ash tray on the patio,positive,positive,True
+"I ordered a Vesper, a very common martini, and even explained what was in the drink so they did not confuse it.",i ordered a vesper a very common martini and even explained what was in the drink so they did not confuse it,neutral,negative,False
+"Almost every scene in this film is a gem that could stand alone , a perfectly realized observation of mood , behavior and intent .",almost every scene in this film is a gem that could stand alone a perfectly realized observation of mood behavior and intent,positive,positive,True
+(I bring my own that I make at home.).,i bring my own that i make at home,neutral,neutral,True
+"The service is alright, nothing special. It is great.",the service is alright nothing special it is great,positive,positive,True
+Well I was very excited and thought how cute/charming on the outside the restaurant looked.,well i was very excited and thought how cute charming on the outside the restaurant looked,positive,positive,True
+You read me back my order and it sounded right.,you read me back my order and it sounded right,positive,positive,True
+I took my husband here to zap off some broken capillaries around his nose and under his eyes before our wedding.,i took my husband here to zap off some broken capillaries around his nose and under his eyes before our wedding,neutral,neutral,True
+I had a mishap filling a small hand truck tire with air compressor and the tire exploded.,i had a mishap filling a small hand truck tire with air compressor and the tire exploded,negative,neutral,False
+"When a company has 4 stars and I can order delivery through Yelp, I don't hesitate.",when a company has 4 stars and i can order delivery through yelp i don't hesitate,positive,negative,False

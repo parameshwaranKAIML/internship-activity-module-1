@@ -1,0 +1,1341 @@
+{
+  "split_info": {
+    "split": "validation_only_15pct",
+    "random_state": 42,
+    "note": "Reproduces train.py 70/15/15 stratified_split; test splits untouched."
+  },
+  "calibration": {
+    "email": {
+      "task": "email",
+      "model_class": "LogisticRegression",
+      "n_val": 225,
+      "n_correct": 217,
+      "n_incorrect": 8,
+      "val_metrics": {
+        "accuracy": 0.9644444444444444,
+        "precision": 0.9338842975206612,
+        "recall": 1.0,
+        "f1_score": 0.9658119658119658,
+        "confusion_matrix": [
+          [
+            104,
+            8
+          ],
+          [
+            0,
+            113
+          ]
+        ],
+        "confusion_matrix_labeled": {
+          "labels": [
+            "legitimate",
+            "spam"
+          ],
+          "matrix": [
+            [
+              104,
+              8
+            ],
+            [
+              0,
+              113
+            ]
+          ],
+          "true_negatives": 104,
+          "false_positives": 8,
+          "false_negatives": 0,
+          "true_positives": 113,
+          "by_label": {
+            "legitimate": {
+              "legitimate": 104,
+              "spam": 8
+            },
+            "spam": {
+              "legitimate": 0,
+              "spam": 113
+            }
+          }
+        },
+        "false_negatives": 0,
+        "false_positives": 8,
+        "support": {
+          "total": 225,
+          "legitimate": 112,
+          "spam": 113
+        },
+        "positive_label": "spam",
+        "labels": [
+          "legitimate",
+          "spam"
+        ]
+      },
+      "brier_score": 0.06696,
+      "ece_10_bins_confidence": 0.189368,
+      "ece_5_bins_confidence": 0.189368,
+      "ece_10_bins_positive_prob": 0.193493,
+      "ece_5_bins_positive_prob": 0.193493,
+      "mean_confidence_all": 0.775076,
+      "mean_confidence_correct": 0.783091,
+      "mean_confidence_incorrect": 0.557673,
+      "confidence_gap_correct_minus_incorrect": 0.225417,
+      "calibration_bins_10_confidence": [
+        {
+          "bin": "(0.50, 0.60]",
+          "count": 20,
+          "avg_confidence": 0.55812,
+          "avg_accuracy": 0.65,
+          "abs_gap": 0.09188
+        },
+        {
+          "bin": "(0.60, 0.70]",
+          "count": 39,
+          "avg_confidence": 0.656754,
+          "avg_accuracy": 0.974359,
+          "abs_gap": 0.317605
+        },
+        {
+          "bin": "(0.70, 0.80]",
+          "count": 54,
+          "avg_confidence": 0.751326,
+          "avg_accuracy": 1.0,
+          "abs_gap": 0.248674
+        },
+        {
+          "bin": "(0.80, 0.90]",
+          "count": 84,
+          "avg_confidence": 0.845301,
+          "avg_accuracy": 1.0,
+          "abs_gap": 0.154699
+        },
+        {
+          "bin": "(0.90, 1.00]",
+          "count": 28,
+          "avg_confidence": 0.929979,
+          "avg_accuracy": 1.0,
+          "abs_gap": 0.070021
+        }
+      ],
+      "calibration_bins_10_positive_prob": [
+        {
+          "bin": "[0.00, 0.10]",
+          "count": 27,
+          "avg_pos_prob": 0.069035,
+          "frac_positive": 0.0,
+          "abs_gap": 0.069035
+        },
+        {
+          "bin": "(0.10, 0.20]",
+          "count": 30,
+          "avg_pos_prob": 0.151992,
+          "frac_positive": 0.0,
+          "abs_gap": 0.151992
+        },
+        {
+          "bin": "(0.20, 0.30]",
+          "count": 22,
+          "avg_pos_prob": 0.247359,
+          "frac_positive": 0.0,
+          "abs_gap": 0.247359
+        },
+        {
+          "bin": "(0.30, 0.40]",
+          "count": 20,
+          "avg_pos_prob": 0.341284,
+          "frac_positive": 0.0,
+          "abs_gap": 0.341284
+        },
+        {
+          "bin": "(0.40, 0.50]",
+          "count": 5,
+          "avg_pos_prob": 0.460326,
+          "frac_positive": 0.0,
+          "abs_gap": 0.460326
+        },
+        {
+          "bin": "(0.50, 0.60]",
+          "count": 15,
+          "avg_pos_prob": 0.564269,
+          "frac_positive": 0.533333,
+          "abs_gap": 0.030936
+        },
+        {
+          "bin": "(0.60, 0.70]",
+          "count": 19,
+          "avg_pos_prob": 0.654688,
+          "frac_positive": 0.947368,
+          "abs_gap": 0.29268
+        },
+        {
+          "bin": "(0.70, 0.80]",
+          "count": 32,
+          "avg_pos_prob": 0.750422,
+          "frac_positive": 1.0,
+          "abs_gap": 0.249578
+        },
+        {
+          "bin": "(0.80, 0.90]",
+          "count": 54,
+          "avg_pos_prob": 0.843797,
+          "frac_positive": 1.0,
+          "abs_gap": 0.156203
+        },
+        {
+          "bin": "(0.90, 1.00]",
+          "count": 1,
+          "avg_pos_prob": 0.903342,
+          "frac_positive": 1.0,
+          "abs_gap": 0.096658
+        }
+      ]
+    },
+    "sms": {
+      "task": "sms",
+      "model_class": "LogisticRegression",
+      "n_val": 193,
+      "n_correct": 184,
+      "n_incorrect": 9,
+      "val_metrics": {
+        "accuracy": 0.9533678756476683,
+        "precision": 0.9888888888888889,
+        "recall": 0.9175257731958762,
+        "f1_score": 0.9518716577540107,
+        "confusion_matrix": [
+          [
+            95,
+            1
+          ],
+          [
+            8,
+            89
+          ]
+        ],
+        "confusion_matrix_labeled": {
+          "labels": [
+            "ham",
+            "spam"
+          ],
+          "matrix": [
+            [
+              95,
+              1
+            ],
+            [
+              8,
+              89
+            ]
+          ],
+          "true_negatives": 95,
+          "false_positives": 1,
+          "false_negatives": 8,
+          "true_positives": 89,
+          "by_label": {
+            "ham": {
+              "ham": 95,
+              "spam": 1
+            },
+            "spam": {
+              "ham": 8,
+              "spam": 89
+            }
+          }
+        },
+        "false_negatives": 8,
+        "false_positives": 1,
+        "support": {
+          "total": 193,
+          "ham": 96,
+          "spam": 97
+        },
+        "positive_label": "spam",
+        "labels": [
+          "ham",
+          "spam"
+        ]
+      },
+      "brier_score": 0.076763,
+      "ece_10_bins_confidence": 0.186223,
+      "ece_5_bins_confidence": 0.186223,
+      "ece_10_bins_positive_prob": 0.186223,
+      "ece_5_bins_positive_prob": 0.181122,
+      "mean_confidence_all": 0.767145,
+      "mean_confidence_correct": 0.773118,
+      "mean_confidence_incorrect": 0.645026,
+      "confidence_gap_correct_minus_incorrect": 0.128092,
+      "calibration_bins_10_confidence": [
+        {
+          "bin": "(0.50, 0.60]",
+          "count": 14,
+          "avg_confidence": 0.561268,
+          "avg_accuracy": 0.714286,
+          "abs_gap": 0.153018
+        },
+        {
+          "bin": "(0.60, 0.70]",
+          "count": 28,
+          "avg_confidence": 0.657816,
+          "avg_accuracy": 0.928571,
+          "abs_gap": 0.270755
+        },
+        {
+          "bin": "(0.70, 0.80]",
+          "count": 68,
+          "avg_confidence": 0.749704,
+          "avg_accuracy": 0.970588,
+          "abs_gap": 0.220884
+        },
+        {
+          "bin": "(0.80, 0.90]",
+          "count": 74,
+          "avg_confidence": 0.845697,
+          "avg_accuracy": 0.986486,
+          "abs_gap": 0.140789
+        },
+        {
+          "bin": "(0.90, 1.00]",
+          "count": 9,
+          "avg_confidence": 0.913432,
+          "avg_accuracy": 1.0,
+          "abs_gap": 0.086568
+        }
+      ],
+      "calibration_bins_10_positive_prob": [
+        {
+          "bin": "[0.00, 0.10]",
+          "count": 3,
+          "avg_pos_prob": 0.075166,
+          "frac_positive": 0.0,
+          "abs_gap": 0.075166
+        },
+        {
+          "bin": "(0.10, 0.20]",
+          "count": 30,
+          "avg_pos_prob": 0.147828,
+          "frac_positive": 0.033333,
+          "abs_gap": 0.114495
+        },
+        {
+          "bin": "(0.20, 0.30]",
+          "count": 41,
+          "avg_pos_prob": 0.249068,
+          "frac_positive": 0.04878,
+          "abs_gap": 0.200288
+        },
+        {
+          "bin": "(0.30, 0.40]",
+          "count": 21,
+          "avg_pos_prob": 0.33909,
+          "frac_positive": 0.095238,
+          "abs_gap": 0.243852
+        },
+        {
+          "bin": "(0.40, 0.50]",
+          "count": 8,
+          "avg_pos_prob": 0.436537,
+          "frac_positive": 0.375,
+          "abs_gap": 0.061537
+        },
+        {
+          "bin": "(0.50, 0.60]",
+          "count": 6,
+          "avg_pos_prob": 0.558341,
+          "frac_positive": 0.833333,
+          "abs_gap": 0.274992
+        },
+        {
+          "bin": "(0.60, 0.70]",
+          "count": 7,
+          "avg_pos_prob": 0.648535,
+          "frac_positive": 1.0,
+          "abs_gap": 0.351465
+        },
+        {
+          "bin": "(0.70, 0.80]",
+          "count": 27,
+          "avg_pos_prob": 0.747839,
+          "frac_positive": 1.0,
+          "abs_gap": 0.252161
+        },
+        {
+          "bin": "(0.80, 0.90]",
+          "count": 44,
+          "avg_pos_prob": 0.841283,
+          "frac_positive": 1.0,
+          "abs_gap": 0.158717
+        },
+        {
+          "bin": "(0.90, 1.00]",
+          "count": 6,
+          "avg_pos_prob": 0.907731,
+          "frac_positive": 1.0,
+          "abs_gap": 0.092269
+        }
+      ]
+    },
+    "url": {
+      "task": "url",
+      "model_class": "LogisticRegression",
+      "n_val": 240,
+      "n_correct": 178,
+      "n_incorrect": 62,
+      "val_metrics": {
+        "accuracy": 0.7416666666666667,
+        "precision": 0.8020833333333334,
+        "recall": 0.6416666666666667,
+        "f1_score": 0.7129629629629629,
+        "confusion_matrix": [
+          [
+            101,
+            19
+          ],
+          [
+            43,
+            77
+          ]
+        ],
+        "confusion_matrix_labeled": {
+          "labels": [
+            "legitimate",
+            "phishing"
+          ],
+          "matrix": [
+            [
+              101,
+              19
+            ],
+            [
+              43,
+              77
+            ]
+          ],
+          "true_negatives": 101,
+          "false_positives": 19,
+          "false_negatives": 43,
+          "true_positives": 77,
+          "by_label": {
+            "legitimate": {
+              "legitimate": 101,
+              "phishing": 19
+            },
+            "phishing": {
+              "legitimate": 43,
+              "phishing": 77
+            }
+          }
+        },
+        "false_negatives": 43,
+        "false_positives": 19,
+        "support": {
+          "total": 240,
+          "legitimate": 120,
+          "phishing": 120
+        },
+        "positive_label": "phishing",
+        "labels": [
+          "legitimate",
+          "phishing"
+        ]
+      },
+      "brier_score": 0.16697,
+      "ece_10_bins_confidence": 0.028418,
+      "ece_5_bins_confidence": 0.016582,
+      "ece_10_bins_positive_prob": 0.056366,
+      "ece_5_bins_positive_prob": 0.045,
+      "mean_confidence_all": 0.725085,
+      "mean_confidence_correct": 0.756813,
+      "mean_confidence_incorrect": 0.633994,
+      "confidence_gap_correct_minus_incorrect": 0.122819,
+      "calibration_bins_10_confidence": [
+        {
+          "bin": "(0.50, 0.60]",
+          "count": 59,
+          "avg_confidence": 0.551497,
+          "avg_accuracy": 0.576271,
+          "abs_gap": 0.024775
+        },
+        {
+          "bin": "(0.60, 0.70]",
+          "count": 62,
+          "avg_confidence": 0.651941,
+          "avg_accuracy": 0.629032,
+          "abs_gap": 0.022909
+        },
+        {
+          "bin": "(0.70, 0.80]",
+          "count": 50,
+          "avg_confidence": 0.750008,
+          "avg_accuracy": 0.78,
+          "abs_gap": 0.029992
+        },
+        {
+          "bin": "(0.80, 0.90]",
+          "count": 28,
+          "avg_confidence": 0.837496,
+          "avg_accuracy": 0.892857,
+          "abs_gap": 0.055361
+        },
+        {
+          "bin": "(0.90, 1.00]",
+          "count": 41,
+          "avg_confidence": 0.978326,
+          "avg_accuracy": 1.0,
+          "abs_gap": 0.021674
+        }
+      ],
+      "calibration_bins_10_positive_prob": [
+        {
+          "bin": "(0.10, 0.20]",
+          "count": 15,
+          "avg_pos_prob": 0.16847,
+          "frac_positive": 0.2,
+          "abs_gap": 0.03153
+        },
+        {
+          "bin": "(0.20, 0.30]",
+          "count": 43,
+          "avg_pos_prob": 0.246541,
+          "frac_positive": 0.232558,
+          "abs_gap": 0.013983
+        },
+        {
+          "bin": "(0.30, 0.40]",
+          "count": 47,
+          "avg_pos_prob": 0.347708,
+          "frac_positive": 0.361702,
+          "abs_gap": 0.013994
+        },
+        {
+          "bin": "(0.40, 0.50]",
+          "count": 39,
+          "avg_pos_prob": 0.444678,
+          "frac_positive": 0.333333,
+          "abs_gap": 0.111345
+        },
+        {
+          "bin": "(0.50, 0.60]",
+          "count": 20,
+          "avg_pos_prob": 0.544037,
+          "frac_positive": 0.4,
+          "abs_gap": 0.144037
+        },
+        {
+          "bin": "(0.60, 0.70]",
+          "count": 15,
+          "avg_pos_prob": 0.65084,
+          "frac_positive": 0.6,
+          "abs_gap": 0.05084
+        },
+        {
+          "bin": "(0.70, 0.80]",
+          "count": 7,
+          "avg_pos_prob": 0.72881,
+          "frac_positive": 0.857143,
+          "abs_gap": 0.128333
+        },
+        {
+          "bin": "(0.80, 0.90]",
+          "count": 13,
+          "avg_pos_prob": 0.84438,
+          "frac_positive": 1.0,
+          "abs_gap": 0.15562
+        },
+        {
+          "bin": "(0.90, 1.00]",
+          "count": 41,
+          "avg_pos_prob": 0.978326,
+          "frac_positive": 1.0,
+          "abs_gap": 0.021674
+        }
+      ]
+    }
+  },
+  "url_validation_error_analysis": {
+    "n_val_total": 240,
+    "n_val_phishing": 120,
+    "n_false_negatives": 43,
+    "n_true_positives": 77,
+    "n_false_positives": 19,
+    "fn_rate_of_phishing": 0.358333,
+    "fn_patterns": {
+      "https_count": 21,
+      "https_pct": 48.84,
+      "no_suspicious_keywords_count": 43,
+      "no_suspicious_keywords_pct": 100.0,
+      "short_url_le_35_count": 19,
+      "short_url_le_35_pct": 44.19,
+      "low_digit_le_2_count": 34,
+      "low_digit_le_2_pct": 79.07,
+      "zero_digit_count": 28,
+      "zero_digit_pct": 65.12,
+      "no_ip_address_count": 43,
+      "no_shortener_count": 43,
+      "zero_subdomains_count": 16,
+      "zero_subdomains_pct": 37.21,
+      "has_nonempty_path_count": 32,
+      "has_nonempty_path_pct": 74.42,
+      "mean_hostname_entropy": 3.3814,
+      "mean_url_entropy": 4.2131,
+      "top_tlds_in_fn": [
+        [
+          "com",
+          20
+        ],
+        [
+          "org",
+          2
+        ],
+        [
+          "rs",
+          2
+        ],
+        [
+          "net",
+          2
+        ],
+        [
+          "za",
+          1
+        ],
+        [
+          "top",
+          1
+        ],
+        [
+          "to",
+          1
+        ],
+        [
+          "sk",
+          1
+        ],
+        [
+          "cz",
+          1
+        ],
+        [
+          "ru",
+          1
+        ]
+      ],
+      "brand_token_hits_not_in_keywords": [
+        "https://drive.google.com/file/d/1HdVx7J89H5l7yz39iDGzhQji93JnkL_c/view",
+        "https://docs.google.com/document/d/e/2PACX-1vQacj-F-4bjUzEqCPuLKEWnftlZU10pq0Ljc_9nx_6zZUfQ4XINe_li1s99akzcJ4AIZkiYLrB6BJJr/pub",
+        "https://forms.office.com/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAAYAAAyCQTVURjExWUxNSU4zNUVCTzRYWlY4QVIwT1FRSi4u",
+        "http://www.automatemyhome.com/wp-includes/fonts/file/files/db/file.dropbox/index.php",
+        "http://dline.info/new/themes/sevn/home/amazon",
+        "https://forms.office.com/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAAMAABxPdKJUMklJWjZSNVpDUEc1TUtMUVpQQTNLUFNWUC4u",
+        "http://mfacebook.blogspot.rs/",
+        "http://google.parser.co.in/"
+      ]
+    },
+    "fn_feature_stats": {
+      "url_length": {
+        "mean": 48.3953,
+        "median": 39.0,
+        "min": 22.0,
+        "max": 132.0,
+        "frac_nonzero": 1.0
+      },
+      "hostname_length": {
+        "mean": 17.4186,
+        "median": 16.0,
+        "min": 7.0,
+        "max": 31.0,
+        "frac_nonzero": 1.0
+      },
+      "num_dots": {
+        "mean": 2.186,
+        "median": 2.0,
+        "min": 1.0,
+        "max": 5.0,
+        "frac_nonzero": 1.0
+      },
+      "num_subdomains": {
+        "mean": 0.907,
+        "median": 1.0,
+        "min": 0.0,
+        "max": 4.0,
+        "frac_nonzero": 0.6279
+      },
+      "is_https": {
+        "mean": 0.4884,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 1.0,
+        "frac_nonzero": 0.4884
+      },
+      "is_ip_address": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "frac_nonzero": 0.0
+      },
+      "special_char_count": {
+        "mean": 8.6047,
+        "median": 8.0,
+        "min": 5.0,
+        "max": 16.0,
+        "frac_nonzero": 1.0
+      },
+      "digit_count": {
+        "mean": 1.5581,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 14.0,
+        "frac_nonzero": 0.3488
+      },
+      "is_shortener": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "frac_nonzero": 0.0
+      },
+      "suspicious_keyword_count": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "frac_nonzero": 0.0
+      },
+      "path_length": {
+        "mean": 17.9302,
+        "median": 12.0,
+        "min": 0.0,
+        "max": 104.0,
+        "frac_nonzero": 0.9535
+      },
+      "query_param_count": {
+        "mean": 0.1395,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 1.0,
+        "frac_nonzero": 0.1395
+      },
+      "has_unusual_port": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "frac_nonzero": 0.0
+      },
+      "has_at_symbol": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "frac_nonzero": 0.0
+      },
+      "hyphen_count": {
+        "mean": 0.1163,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 1.0,
+        "frac_nonzero": 0.1163
+      },
+      "is_idn": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "frac_nonzero": 0.0
+      }
+    },
+    "tp_feature_stats": {
+      "url_length": {
+        "mean": 109.2727,
+        "median": 81.0,
+        "min": 29.0,
+        "max": 938.0,
+        "frac_nonzero": 1.0
+      },
+      "hostname_length": {
+        "mean": 27.4545,
+        "median": 26.0,
+        "min": 10.0,
+        "max": 69.0,
+        "frac_nonzero": 1.0
+      },
+      "num_dots": {
+        "mean": 3.026,
+        "median": 3.0,
+        "min": 1.0,
+        "max": 10.0,
+        "frac_nonzero": 1.0
+      },
+      "num_subdomains": {
+        "mean": 1.1039,
+        "median": 1.0,
+        "min": 0.0,
+        "max": 4.0,
+        "frac_nonzero": 0.7662
+      },
+      "is_https": {
+        "mean": 0.2468,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 1.0,
+        "frac_nonzero": 0.2468
+      },
+      "is_ip_address": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "frac_nonzero": 0.0
+      },
+      "special_char_count": {
+        "mean": 13.5844,
+        "median": 12.0,
+        "min": 5.0,
+        "max": 38.0,
+        "frac_nonzero": 1.0
+      },
+      "digit_count": {
+        "mean": 24.2468,
+        "median": 8.0,
+        "min": 0.0,
+        "max": 679.0,
+        "frac_nonzero": 0.7273
+      },
+      "is_shortener": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "frac_nonzero": 0.0
+      },
+      "suspicious_keyword_count": {
+        "mean": 0.8052,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 4.0,
+        "frac_nonzero": 0.4026
+      },
+      "path_length": {
+        "mean": 34.4805,
+        "median": 26.0,
+        "min": 0.0,
+        "max": 115.0,
+        "frac_nonzero": 0.974
+      },
+      "query_param_count": {
+        "mean": 0.9091,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 5.0,
+        "frac_nonzero": 0.3766
+      },
+      "has_unusual_port": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "frac_nonzero": 0.0
+      },
+      "has_at_symbol": {
+        "mean": 0.0909,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 1.0,
+        "frac_nonzero": 0.0909
+      },
+      "hyphen_count": {
+        "mean": 0.4026,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 2.0,
+        "frac_nonzero": 0.3117
+      },
+      "is_idn": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "frac_nonzero": 0.0
+      }
+    },
+    "missing_features_identified": [
+      "Domain age / WHOIS registration & registrar reputation (newly registered domains often look lexically clean)",
+      "Lexical / Shannon character entropy of hostname and path (catches randomized/DGA-like subdomains or path tokens)",
+      "Brand-similarity / homoglyph & typosquatting distance (edit distance / visual confusable check against top brands beyond exact keyword match)",
+      "Path-token and char n-gram TF-IDF / subword features (current 16-feature extractor ignores all non-keyword path/domain tokens)",
+      "TLD risk / rare-TLD indicator (e.g., .xyz, .top, .icu, .cfd, country-code abuse) and free-hosting/cloud-storage host flags"
+    ],
+    "false_negatives": [
+      {
+        "url": "http://www.gmfs.co.za/js/Gdocs/s/",
+        "p_phishing": 0.130923,
+        "p_legitimate": 0.869077,
+        "url_length": 33,
+        "is_https": 0,
+        "digit_count": 0,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 2,
+        "path_length": 12
+      },
+      {
+        "url": "http://snprobbx.pbz.r.uk.a2ip.ru/?_fb_noscript=1",
+        "p_phishing": 0.171089,
+        "p_legitimate": 0.828911,
+        "url_length": 48,
+        "is_https": 0,
+        "digit_count": 2,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 4,
+        "path_length": 1
+      },
+      {
+        "url": "https://urbanmeisters.ovh/wp-admin/css/colors/blue/sparka/DE/",
+        "p_phishing": 0.184197,
+        "p_legitimate": 0.815803,
+        "url_length": 61,
+        "is_https": 1,
+        "digit_count": 0,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 0,
+        "path_length": 36
+      },
+      {
+        "url": "https://r7vfe.csb.app/",
+        "p_phishing": 0.211359,
+        "p_legitimate": 0.788641,
+        "url_length": 22,
+        "is_https": 1,
+        "digit_count": 1,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 1,
+        "path_length": 1
+      },
+      {
+        "url": "https://anon.to/uRnAyx",
+        "p_phishing": 0.224319,
+        "p_legitimate": 0.775681,
+        "url_length": 22,
+        "is_https": 1,
+        "digit_count": 0,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 0,
+        "path_length": 7
+      },
+      {
+        "url": "https://vbf9iuherwiu.wl.r.appspot.com/wp-content/php_info.php",
+        "p_phishing": 0.241088,
+        "p_legitimate": 0.758912,
+        "url_length": 61,
+        "is_https": 1,
+        "digit_count": 1,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 3,
+        "path_length": 24
+      },
+      {
+        "url": "http://dline.info/new/themes/sevn/home/amazon",
+        "p_phishing": 0.243397,
+        "p_legitimate": 0.756603,
+        "url_length": 45,
+        "is_https": 0,
+        "digit_count": 0,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 0,
+        "path_length": 28
+      },
+      {
+        "url": "http://www.dmega.co.kr/dmega/data/qna/sec/page.php?email=ZmFpdGhAc2VtYW50aWMuaW5mbw==",
+        "p_phishing": 0.245443,
+        "p_legitimate": 0.754557,
+        "url_length": 85,
+        "is_https": 0,
+        "digit_count": 4,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 2,
+        "path_length": 28
+      },
+      {
+        "url": "http://google.parser.co.in/",
+        "p_phishing": 0.246421,
+        "p_legitimate": 0.753579,
+        "url_length": 27,
+        "is_https": 0,
+        "digit_count": 0,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 2,
+        "path_length": 1
+      },
+      {
+        "url": "https://mahoganyusa.com/config/Yahoo/Mail/",
+        "p_phishing": 0.251695,
+        "p_legitimate": 0.748305,
+        "url_length": 42,
+        "is_https": 1,
+        "digit_count": 0,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 0,
+        "path_length": 19
+      },
+      {
+        "url": "https://1drv.ms/o/s!AsDOqhDzchZKcekSmE1zxZ0tBys",
+        "p_phishing": 0.255876,
+        "p_legitimate": 0.744124,
+        "url_length": 47,
+        "is_https": 1,
+        "digit_count": 3,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 0,
+        "path_length": 32
+      },
+      {
+        "url": "https://bugsliker.net/",
+        "p_phishing": 0.293042,
+        "p_legitimate": 0.706958,
+        "url_length": 22,
+        "is_https": 1,
+        "digit_count": 0,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 0,
+        "path_length": 1
+      },
+      {
+        "url": "https://ge6lar.webwavecms.com/ebok-pge",
+        "p_phishing": 0.299642,
+        "p_legitimate": 0.700358,
+        "url_length": 38,
+        "is_https": 1,
+        "digit_count": 1,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 1,
+        "path_length": 9
+      },
+      {
+        "url": "http://www.bcp.futbolfinanciero.com.pe/",
+        "p_phishing": 0.310261,
+        "p_legitimate": 0.689739,
+        "url_length": 39,
+        "is_https": 0,
+        "digit_count": 0,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 3,
+        "path_length": 1
+      },
+      {
+        "url": "https://englishstudio.ir/layout/",
+        "p_phishing": 0.315287,
+        "p_legitimate": 0.684713,
+        "url_length": 32,
+        "is_https": 1,
+        "digit_count": 0,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 0,
+        "path_length": 8
+      },
+      {
+        "url": "http://mikilpi.cz/logs/csv/89",
+        "p_phishing": 0.318172,
+        "p_legitimate": 0.681828,
+        "url_length": 29,
+        "is_https": 0,
+        "digit_count": 2,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 0,
+        "path_length": 12
+      },
+      {
+        "url": "https://www.perfectliker.net",
+        "p_phishing": 0.321874,
+        "p_legitimate": 0.678126,
+        "url_length": 28,
+        "is_https": 1,
+        "digit_count": 0,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 1,
+        "path_length": 0
+      },
+      {
+        "url": "http://www.grupomissael.com/En/wp-includes/js/hotmail/hotmail/default.php",
+        "p_phishing": 0.32446,
+        "p_legitimate": 0.67554,
+        "url_length": 73,
+        "is_https": 0,
+        "digit_count": 0,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 1,
+        "path_length": 46
+      },
+      {
+        "url": "https://docs.google.com/document/d/e/2PACX-1vQacj-F-4bjUzEqCPuLKEWnftlZU10pq0Ljc_9nx_6zZUfQ4XINe_li1s99akzcJ4AIZkiYLrB6BJJr/pub",
+        "p_phishing": 0.327368,
+        "p_legitimate": 0.672632,
+        "url_length": 127,
+        "is_https": 1,
+        "digit_count": 14,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 1,
+        "path_length": 104
+      },
+      {
+        "url": "http://y80yyxccn.df.r.appspot.com/wp-content/uploads.php",
+        "p_phishing": 0.330464,
+        "p_legitimate": 0.669536,
+        "url_length": 56,
+        "is_https": 0,
+        "digit_count": 2,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 3,
+        "path_length": 23
+      },
+      {
+        "url": "https://sagararafat.com/point",
+        "p_phishing": 0.334564,
+        "p_legitimate": 0.665436,
+        "url_length": 29,
+        "is_https": 1,
+        "digit_count": 0,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 0,
+        "path_length": 6
+      },
+      {
+        "url": "http://www.fuertecondor.com/img/",
+        "p_phishing": 0.341081,
+        "p_legitimate": 0.658919,
+        "url_length": 32,
+        "is_https": 0,
+        "digit_count": 0,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 1,
+        "path_length": 5
+      },
+      {
+        "url": "http://xmz.sushmagp.com",
+        "p_phishing": 0.346607,
+        "p_legitimate": 0.653393,
+        "url_length": 23,
+        "is_https": 0,
+        "digit_count": 0,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 1,
+        "path_length": 0
+      },
+      {
+        "url": "http://flavena.co.rs/mc.html",
+        "p_phishing": 0.36641,
+        "p_legitimate": 0.63359,
+        "url_length": 28,
+        "is_https": 0,
+        "digit_count": 0,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 1,
+        "path_length": 8
+      },
+      {
+        "url": "https://drive.google.com/file/d/1HdVx7J89H5l7yz39iDGzhQji93JnkL_c/view",
+        "p_phishing": 0.368056,
+        "p_legitimate": 0.631944,
+        "url_length": 70,
+        "is_https": 1,
+        "digit_count": 10,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 1,
+        "path_length": 46
+      },
+      {
+        "url": "http://watsonspestcontrol.com.au/loss/drpbxx/drpbxx/",
+        "p_phishing": 0.375614,
+        "p_legitimate": 0.624386,
+        "url_length": 52,
+        "is_https": 0,
+        "digit_count": 0,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 1,
+        "path_length": 20
+      },
+      {
+        "url": "https://de-tailor.com/xleans/news",
+        "p_phishing": 0.38688,
+        "p_legitimate": 0.61312,
+        "url_length": 33,
+        "is_https": 1,
+        "digit_count": 0,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 0,
+        "path_length": 12
+      },
+      {
+        "url": "http://mfacebook.blogspot.rs/",
+        "p_phishing": 0.389224,
+        "p_legitimate": 0.610776,
+        "url_length": 29,
+        "is_https": 0,
+        "digit_count": 0,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 1,
+        "path_length": 1
+      },
+      {
+        "url": "http://detes.sk/1122//?sec=Susan",
+        "p_phishing": 0.396799,
+        "p_legitimate": 0.603201,
+        "url_length": 32,
+        "is_https": 0,
+        "digit_count": 4,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 0,
+        "path_length": 7
+      },
+      {
+        "url": "http://lamvb.czweb.org/ar.htm",
+        "p_phishing": 0.397184,
+        "p_legitimate": 0.602816,
+        "url_length": 29,
+        "is_https": 0,
+        "digit_count": 0,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 1,
+        "path_length": 7
+      },
+      {
+        "url": "http://oldegreen.com/recal/yahoo/home/index.php",
+        "p_phishing": 0.410794,
+        "p_legitimate": 0.589206,
+        "url_length": 47,
+        "is_https": 0,
+        "digit_count": 0,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 0,
+        "path_length": 27
+      },
+      {
+        "url": "https://ti-aruba.blogspot.com/",
+        "p_phishing": 0.411235,
+        "p_legitimate": 0.588765,
+        "url_length": 30,
+        "is_https": 1,
+        "digit_count": 0,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 1,
+        "path_length": 1
+      },
+      {
+        "url": "http://yahrzeitremembrance.org/wp-includes/SimplePie/play/home/",
+        "p_phishing": 0.414472,
+        "p_legitimate": 0.585528,
+        "url_length": 63,
+        "is_https": 0,
+        "digit_count": 0,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 0,
+        "path_length": 33
+      },
+      {
+        "url": "http://lassolinks.com/wp-includes/certificates/PDF/index.php",
+        "p_phishing": 0.414778,
+        "p_legitimate": 0.585222,
+        "url_length": 60,
+        "is_https": 0,
+        "digit_count": 0,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 0,
+        "path_length": 39
+      },
+      {
+        "url": "http://www.automatemyhome.com/wp-includes/fonts/file/files/db/file.dropbox/index.php",
+        "p_phishing": 0.429376,
+        "p_legitimate": 0.570624,
+        "url_length": 84,
+        "is_https": 0,
+        "digit_count": 0,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 1,
+        "path_length": 55
+      },
+      {
+        "url": "https://remsy.app.link/hMeIfqZPu2?ds5632dsad",
+        "p_phishing": 0.438438,
+        "p_legitimate": 0.561562,
+        "url_length": 44,
+        "is_https": 1,
+        "digit_count": 5,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 1,
+        "path_length": 11
+      },
+      {
+        "url": "https://forms.office.com/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAAMAABxPdKJUMklJWjZSNVpDUEc1TUtMUVpQQTNLUFNWUC4u",
+        "p_phishing": 0.441739,
+        "p_legitimate": 0.558261,
+        "url_length": 132,
+        "is_https": 1,
+        "digit_count": 3,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 1,
+        "path_length": 24
+      },
+      {
+        "url": "https://vzkzuzwegfymgnhzcgew.top/yusei/",
+        "p_phishing": 0.444614,
+        "p_legitimate": 0.555386,
+        "url_length": 39,
+        "is_https": 1,
+        "digit_count": 0,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 0,
+        "path_length": 7
+      },
+      {
+        "url": "https://matchcom.js-freedom.com/",
+        "p_phishing": 0.445717,
+        "p_legitimate": 0.554283,
+        "url_length": 32,
+        "is_https": 1,
+        "digit_count": 0,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 1,
+        "path_length": 1
+      },
+      {
+        "url": "https://boma-ren.firebaseapp.com/",
+        "p_phishing": 0.463178,
+        "p_legitimate": 0.536822,
+        "url_length": 33,
+        "is_https": 1,
+        "digit_count": 0,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 1,
+        "path_length": 1
+      },
+      {
+        "url": "https://forms.office.com/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAAYAAAyCQTVURjExWUxNSU4zNUVCTzRYWlY4QVIwT1FRSi4u",
+        "p_phishing": 0.486598,
+        "p_legitimate": 0.513402,
+        "url_length": 132,
+        "is_https": 1,
+        "digit_count": 5,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 1,
+        "path_length": 24
+      },
+      {
+        "url": "http://zerbe-medien.com/blog/control/",
+        "p_phishing": 0.496365,
+        "p_legitimate": 0.503635,
+        "url_length": 37,
+        "is_https": 0,
+        "digit_count": 0,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 0,
+        "path_length": 14
+      },
+      {
+        "url": "http://mail.subcultuur.nl/~u43730p39181/pki-validation",
+        "p_phishing": 0.498769,
+        "p_legitimate": 0.501231,
+        "url_length": 54,
+        "is_https": 0,
+        "digit_count": 10,
+        "suspicious_keyword_count": 0,
+        "num_subdomains": 1,
+        "path_length": 29
+      }
+    ]
+  }
+}

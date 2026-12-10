@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartGuard AI — Local Threat Intelligence &amp; Detection</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar" aria-label="Primary Navigation">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z"/>
+            <path d="M9 12l2 2 4-4"/>
+          </svg>
+        </div>
+        <div>
+          <h1 class="brand-title">SmartGuard AI</h1>
+          <p class="brand-sub">Offline Threat Triage</p>
+        </div>
+      </div>
+
+      <nav class="nav-list" role="tablist" aria-orientation="vertical">
+        <button class="nav-item active" data-view="dashboard" role="tab" aria-selected="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+          <span>Dashboard</span>
+        </button>
+        <button class="nav-item" data-view="email" role="tab" aria-selected="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+          <span>Email Scanner</span>
+        </button>
+        <button class="nav-item" data-view="sms" role="tab" aria-selected="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+          <span>SMS Scanner</span>
+        </button>
+        <button class="nav-item" data-view="url" role="tab" aria-selected="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"/></svg>
+          <span>URL Scanner</span>
+        </button>
+        <button class="nav-item" data-view="history" role="tab" aria-selected="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span>Detection History</span>
+        </button>
+        <button class="nav-item" data-view="metrics" role="tab" aria-selected="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          <span>Model Performance</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="status-pill" id="sidebar-health-pill">
+          <span class="status-dot" id="sidebar-health-dot"></span>
+          <span id="sidebar-health-text">Checking system...</span>
+        </div>
+        <p class="privacy-footnote">100% local inference. Metadata-only storage.</p>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <div class="main-wrap">
+      <header class="topbar">
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+        <div class="topbar-title-group">
+          <h2 id="view-title">Dashboard</h2>
+          <p id="view-subtitle">Overview of local detection activity, model readiness, and recent scans</p>
+        </div>
+        <div class="topbar-actions">
+          <span class="badge badge-info" id="offline-badge">Local Offline Mode</span>
+        </div>
+      </header>
+
+      <main class="content">
+        <!-- VIEW 1: DASHBOARD -->
+        <section id="view-dashboard" class="view active" aria-labelledby="view-title">
+          <div class="kpi-grid">
+            <article class="card kpi-card">
+              <div class="kpi-label">Total Scans</div>
+              <div class="kpi-value" id="kpi-total-scans">0</div>
+              <div class="kpi-meta" id="kpi-by-type">Email: 0 &bull; SMS: 0 &bull; URL: 0</div>
+            </article>
+            <article class="card kpi-card">
+              <div class="kpi-label">Spam Detections</div>
+              <div class="kpi-value text-warn" id="kpi-spam-count">0</div>
+              <div class="kpi-meta">Email &amp; SMS predictions labeled spam</div>
+            </article>
+            <article class="card kpi-card">
+              <div class="kpi-label">Phishing Detections</div>
+              <div class="kpi-value text-danger" id="kpi-phishing-count">0</div>
+              <div class="kpi-meta">URL predictions labeled phishing</div>
+            </article>
+            <article class="card kpi-card">
+              <div class="kpi-label">System &amp; Model Status</div>
+              <div class="kpi-value" id="kpi-model-status">--</div>
+              <div class="engine-pills" id="kpi-engine-pills">
+                <span class="pill">Email</span>
+                <span class="pill">SMS</span>
+                <span class="pill">URL</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="dashboard-grid">
+            <article class="card">
+              <div class="card-header">
+                <h3>Quick Scan Launch</h3>
+              </div>
+              <p class="muted-text">Select a local analyzer to inspect suspicious messages or links without external network calls.</p>
+              <div class="quick-actions">
+                <button class="btn btn-primary" data-jump="email">Scan Email</button>
+                <button class="btn btn-primary" data-jump="sms">Scan SMS</button>
+                <button class="btn btn-primary" data-jump="url">Scan URL</button>
+              </div>
+              <div class="divider"></div>
+              <h4 class="subhead">Risk Category Distribution</h4>
+              <div id="dashboard-risk-bars" class="bar-chart"></div>
+            </article>
+
+            <article class="card">
+              <div class="card-header">
+                <h3>Recent Scan History (Metadata Only)</h3>
+                <button class="btn btn-ghost btn-sm" data-jump="history">View All</button>
+              </div>
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>ID</th>
+                      <th>Type</th>
+                      <th>Prediction</th>
+                      <th>Risk</th>
+                      <th>Score</th>
+                      <th>Timestamp</th>
+                    </tr>
+                  </thead>
+                  <tbody id="dashboard-recent-tbody">
+                    <tr><td colspan="6" class="empty-cell">Loading recent scans...</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- VIEW 2: EMAIL SCANNER -->
+        <section id="view-email" class="view" hidden>
+          <div class="scanner-layout">
+            <article class="card scanner-card">
+              <div class="card-header">
+                <h3>Email Threat Scanner</h3>
+                <span class="badge badge-neutral">TF-IDF + LogisticRegression</span>
+              </div>
+              <form id="email-form" novalidate>
+                <div class="form-group">
+                  <label for="email-subject">Subject</label>
+                  <input type="text" id="email-subject" name="subject" maxlength="500" placeholder="e.g., Urgent: Verify your account credentials">
+                </div>
+                <div class="form-group">
+                  <label for="email-sender">Sender <span class="optional-tag">(optional)</span></label>
+                  <input type="text" id="email-sender" name="sender" maxlength="320" placeholder="e.g., security-alert@example.com">
+                </div>
+                <div class="form-group">
+                  <label for="email-body">Email Body</label>
+                  <textarea id="email-body" name="body" rows="7" maxlength="100000" placeholder="Paste the email content here..."></textarea>
+                </div>
+                <div class="form-row">
+                  <label class="checkbox-label">
+                    <input type="checkbox" id="email-save-history" checked>
+                    <span>Save metadata-only result to history</span>
+                  </label>
+                </div>
+                <div class="alert alert-error" id="email-error" role="alert" hidden></div>
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary" id="email-submit-btn">
+                    <span class="btn-spinner" hidden></span>
+                    <span>Analyze Email</span>
+                  </button>
+                  <button type="button" class="btn btn-ghost" id="email-clear-btn">Clear</button>
+                </div>
+              </form>
+            </article>
+            <div id="email-result-slot" class="result-slot"></div>
+          </div>
+        </section>
+
+        <!-- VIEW 3: SMS SCANNER -->
+        <section id="view-sms" class="view" hidden>
+          <div class="scanner-layout">
+            <article class="card scanner-card">
+              <div class="card-header">
+                <h3>SMS Threat Scanner</h3>
+                <span class="badge badge-neutral">TF-IDF + LogisticRegression</span>
+              </div>
+              <form id="sms-form" novalidate>
+                <div class="form-group">
+                  <label for="sms-message">SMS Message</label>
+                  <textarea id="sms-message" name="message" rows="6" maxlength="5000" placeholder="Paste the SMS text message here..."></textarea>
+                  <div class="char-counter" id="sms-char-counter">0 / 5000</div>
+                </div>
+                <div class="form-row">
+                  <label class="checkbox-label">
+                    <input type="checkbox" id="sms-save-history" checked>
+                    <span>Save metadata-only result to history</span>
+                  </label>
+                </div>
+                <div class="alert alert-error" id="sms-error" role="alert" hidden></div>
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary" id="sms-submit-btn">
+                    <span class="btn-spinner" hidden></span>
+                    <span>Analyze SMS</span>
+                  </button>
+                  <button type="button" class="btn btn-ghost" id="sms-clear-btn">Clear</button>
+                </div>
+              </form>
+            </article>
+            <div id="sms-result-slot" class="result-slot"></div>
+          </div>
+        </section>
+
+        <!-- VIEW 4: URL SCANNER -->
+        <section id="view-url" class="view" hidden>
+          <div class="scanner-layout">
+            <article class="card scanner-card">
+              <div class="card-header">
+                <h3>URL Threat Scanner</h3>
+                <span class="badge badge-neutral">16 Lexical Features + LR</span>
+              </div>
+
+              <div class="alert alert-info">
+                <strong>Strict Local Analysis:</strong> Submitted URLs are analyzed strictly locally using lexical and structural features. SmartGuard AI <strong>never</strong> opens, fetches, resolves, or visits submitted URLs.
+              </div>
+              <div class="alert alert-warn">
+                <strong>Known Model Limitation (56.67% Test Recall):</strong> The URL structural model achieved 56.67% phishing recall on the offline test set. A <strong>Low-risk</strong> result does <strong>not</strong> guarantee a URL is safe, especially for HTTPS links or short/clean-looking domains.
+              </div>
+
+              <form id="url-form" novalidate>
+                <div class="form-group">
+                  <label for="url-input">URL to Inspect</label>
+                  <input type="text" id="url-input" name="url" maxlength="2048" placeholder="e.g., https://example.com/login or http://192.168.1.1/verify">
+                </div>
+                <div class="form-row">
+                  <label class="checkbox-label">
+                    <input type="checkbox" id="url-save-history" checked>
+                    <span>Save metadata-only result to history</span>
+                  </label>
+                </div>
+                <div class="alert alert-error" id="url-error" role="alert" hidden></div>
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary" id="url-submit-btn">
+                    <span class="btn-spinner" hidden></span>
+                    <span>Analyze URL</span>
+                  </button>
+                  <button type="button" class="btn btn-ghost" id="url-clear-btn">Clear</button>
+                </div>
+              </form>
+            </article>
+            <div id="url-result-slot" class="result-slot"></div>
+          </div>
+        </section>
+
+        <!-- VIEW 5: DETECTION HISTORY -->
+        <section id="view-history" class="view" hidden>
+          <article class="card">
+            <div class="card-header wrap-header">
+              <div>
+                <h3>Detection History</h3>
+                <p class="muted-text">Privacy-first metadata log only. Raw email bodies, SMS text, and submitted URLs are never stored or retrievable.</p>
+              </div>
+              <div class="history-controls">
+                <div class="filter-group" role="group" aria-label="Filter history by input type">
+                  <button class="btn btn-sm filter-btn active" data-filter="all">All</button>
+                  <button class="btn btn-sm filter-btn" data-filter="email">Email</button>
+                  <button class="btn btn-sm filter-btn" data-filter="sms">SMS</button>
+                  <button class="btn btn-sm filter-btn" data-filter="url">URL</button>
+                </div>
+                <button class="btn btn-ghost btn-sm" id="history-refresh-btn">Refresh</button>
+                <button class="btn btn-danger btn-sm" id="history-clear-btn">Clear History</button>
+              </div>
+            </div>
+
+            <div class="alert alert-error" id="history-error" role="alert" hidden></div>
+
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>ID</th>
+                    <th>Input Type</th>
+                    <th>Prediction</th>
+                    <th>Model Confidence</th>
+                    <th>Risk Score</th>
+                    <th>Risk Category</th>
+                    <th>Timestamp (UTC)</th>
+                  </tr>
+                </thead>
+                <tbody id="history-tbody">
+                  <tr><td colspan="7" class="empty-cell">Loading history...</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+        </section>
+
+        <!-- VIEW 6: MODEL PERFORMANCE -->
+        <section id="view-metrics" class="view" hidden>
+          <div class="alert alert-info">
+            <strong>Offline Test Set Evaluation vs. Live Detections:</strong> The metrics below reflect offline benchmark performance on held-out test splits from <code>evaluation_results.json</code>. They are static reference benchmarks and do <strong>not</strong> represent live scan accuracy on unseen real-world traffic.
+          </div>
+
+          <div class="alert alert-error" id="metrics-error" role="alert" hidden></div>
+          <div id="metrics-grid" class="metrics-grid">
+            <article class="card"><p class="muted-text">Loading model evaluation metrics...</p></article>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Confirmation Modal for Clearing History -->
+  <div class="modal-backdrop" id="confirm-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <h3 id="modal-title">Clear All Detection History?</h3>
+      <p class="muted-text">This permanently deletes all metadata-only scan records and associated feedback from the local SQLite database. This action cannot be undone.</p>
+      <div class="form-actions">
+        <button class="btn btn-danger" id="modal-confirm-btn">Yes, Clear History</button>
+        <button class="btn btn-ghost" id="modal-cancel-btn">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/app.js') }}" defer></script>
+</body>
+</html>

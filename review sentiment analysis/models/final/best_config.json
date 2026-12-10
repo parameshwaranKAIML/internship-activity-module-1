@@ -1,0 +1,61 @@
+{
+  "selection_metric": "validation_macro_f1",
+  "validation_metrics": {
+    "accuracy": 0.5406,
+    "precision_macro": 0.5433,
+    "recall_macro": 0.5406,
+    "f1_macro": 0.5411,
+    "class_wise": {
+      "negative": {
+        "precision": 0.497,
+        "recall": 0.5533,
+        "f1": 0.5237
+      },
+      "neutral": {
+        "precision": 0.5765,
+        "recall": 0.5418,
+        "f1": 0.5586
+      },
+      "positive": {
+        "precision": 0.5563,
+        "recall": 0.5267,
+        "f1": 0.5411
+      }
+    }
+  },
+  "model_params": {
+    "model_family": "LogisticRegression",
+    "C": 1.0,
+    "l1_ratio": 0.0,
+    "regularization": "L2",
+    "solver": "lbfgs",
+    "class_weight": "balanced",
+    "max_iter": 1000,
+    "random_state": 42
+  },
+  "tfidf_params": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "max_features": 10000,
+    "min_df": 2,
+    "max_df": 0.95,
+    "sublinear_tf": true
+  },
+  "preprocessing_settings": {
+    "lowercase": true,
+    "remove_html_tags": true,
+    "remove_urls": true,
+    "normalize_repeated_characters": "3+ consecutive letters -> 2",
+    "remove_unnecessary_special_chars": "keep a-z, 0-9, word-internal apostrophes",
+    "preserve_negations": true,
+    "remove_stopwords": false,
+    "normalize_whitespace": true
+  },
+  "label_order": [
+    "negative",
+    "neutral",
+    "positive"
+  ]
+}

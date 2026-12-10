@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Sentiment Analyzer</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script src="{{ url_for('static', filename='js/app.js') }}" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            <path d="M8 10h8"></path>
+            <path d="M8 14h4"></path>
+          </svg>
+        </span>
+        <span class="brand-name">Customer Sentiment Analyzer</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#analyze" class="nav-link">Analyze</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <span class="hero-badge">NLP Sentiment Classification</span>
+        <h1>Understand Your Customer Opinions</h1>
+        <p class="hero-description">
+          Analyze customer reviews in real time using our TF-IDF and Logistic Regression pipeline.
+          Classify feedback into Positive, Neutral, or Negative sentiment with per-class probability scores.
+        </p>
+        <div class="hero-actions">
+          <a href="#analyze" class="btn btn-primary btn-lg">Analyze Reviews</a>
+          <a href="#about" class="btn btn-secondary btn-lg">How It Works</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="analyze" class="analyzer-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Single Review Analyzer</h2>
+          <p>Enter a customer review below or try one of the quick-fill examples to inspect model predictions.</p>
+        </div>
+
+        <div class="analyzer-grid">
+          <div class="card analyzer-card">
+            <form id="sentiment-form" novalidate>
+              <div class="form-group">
+                <div class="label-row">
+                  <label for="review-input" class="form-label">Customer Review Text</label>
+                  <span id="char-counter" class="char-counter" aria-live="polite">0 / 5000 characters</span>
+                </div>
+                <textarea
+                  id="review-input"
+                  name="review"
+                  class="review-textarea"
+                  rows="6"
+                  maxlength="5000"
+                  placeholder="Paste or type a customer review here (e.g., 'The product quality is amazing and delivery was super fast!')..."
+                  required
+                ></textarea>
+              </div>
+
+              <div class="sample-bar" aria-label="Sample reviews">
+                <span class="sample-label">Quick fill:</span>
+                <button
+                  type="button"
+                  class="btn-chip"
+                  data-sample="The product quality is amazing and delivery was super fast! Everything arrived well packaged and works perfectly."
+                >
+                  Positive sample
+                </button>
+                <button
+                  type="button"
+                  class="btn-chip"
+                  data-sample="The item arrived on time and matches the description. Nothing extraordinary, but it does what it is supposed to do."
+                >
+                  Neutral sample
+                </button>
+                <button
+                  type="button"
+                  class="btn-chip"
+                  data-sample="Terrible experience. The item broke after two days and customer support never responded to my refund request."
+                >
+                  Negative sample
+                </button>
+                <button type="button" id="clear-btn" class="btn-chip btn-chip-muted">Clear</button>
+              </div>
+
+              <div id="error-banner" class="error-banner" role="alert" hidden></div>
+
+              <div class="form-actions">
+                <button type="submit" id="analyze-btn" class="btn btn-primary">
+                  <span class="btn-spinner" aria-hidden="true"></span>
+                  <span class="btn-text">Analyze Sentiment</span>
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <section id="result-section" class="card result-card" aria-live="polite" hidden>
+            <div class="result-header">
+              <div>
+                <span class="result-eyebrow">Predicted Sentiment</span>
+                <h3 id="predicted-label" class="predicted-label">—</h3>
+              </div>
+              <span id="sentiment-badge" class="sentiment-badge">—</span>
+            </div>
+
+            <div class="probabilities-block">
+              <h4 class="block-title">Class Probabilities</h4>
+              <div id="probabilities-list" class="probabilities-list"></div>
+            </div>
+
+            <div class="submitted-review-block">
+              <h4 class="block-title">Submitted Review</h4>
+              <blockquote id="submitted-review" class="submitted-review"></blockquote>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>About the System</h2>
+          <p>
+            Built on an end-to-end machine learning pipeline trained on real customer feedback with transparent evaluation metrics.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="card about-card">
+            <h3>Dataset &amp; Classes</h3>
+            <p>
+              Trained on the Hugging Face <code>sentiment_merged</code> dataset covering three sentiment classes:
+              <strong>Positive</strong>, <strong>Negative</strong>, and <strong>Neutral</strong>.
+            </p>
+          </article>
+
+          <article class="card about-card">
+            <h3>NLP Preprocessing &amp; Features</h3>
+            <p>
+              Incoming reviews pass through text normalization (lowercasing, URL and HTML tag removal, whitespace cleanup)
+              before <strong>TF-IDF</strong> feature extraction converts text into weighted n-gram vectors.
+            </p>
+          </article>
+
+          <article class="card about-card">
+            <h3>Classification Model</h3>
+            <p>
+              A tuned <strong>Logistic Regression</strong> classifier predicts the sentiment label and outputs calibrated
+              class probabilities across all three categories.
+            </p>
+          </article>
+
+          <article class="card about-card metrics-card">
+            <h3>Honest Model Performance</h3>
+            <p>
+              Three-class sentiment classification on diverse, noisy reviews is a challenging baseline task.
+              On the held-out test set, the model achieves:
+            </p>
+            <dl class="metrics-list">
+              <div class="metric-item">
+                <dt>Test Accuracy</dt>
+                <dd>55.73%</dd>
+              </div>
+              <div class="metric-item">
+                <dt>Macro F1 Score</dt>
+                <dd>55.75%</dd>
+              </div>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Customer Sentiment Analyzer &mdash; Flask + TF-IDF + Logistic Regression</p>
+    </div>
+  </footer>
+</body>
+</html>

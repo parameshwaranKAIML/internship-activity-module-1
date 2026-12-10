@@ -1,0 +1,587 @@
+{
+  "random_state": 42,
+  "split_ratio": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "email": {
+    "dataset": "datasets\\email.csv",
+    "split_sizes": {
+      "total": 1500,
+      "train": 1050,
+      "validation": 225,
+      "test": 225
+    },
+    "overlap": {
+      "exact": {
+        "train_val_unique": 0,
+        "train_test_unique": 0,
+        "val_test_unique": 0,
+        "val_rows_in_train": 0,
+        "test_rows_in_train": 0
+      },
+      "normalized": {
+        "train_val_unique": 0,
+        "train_test_unique": 0,
+        "val_test_unique": 0,
+        "val_rows_in_train": 0,
+        "test_rows_in_train": 0
+      }
+    },
+    "validation": {
+      "MultinomialNB": {
+        "accuracy": 0.9777777777777777,
+        "precision": 0.9821428571428571,
+        "recall": 0.9734513274336283,
+        "f1_score": 0.9777777777777777,
+        "confusion_matrix": [
+          [
+            110,
+            2
+          ],
+          [
+            3,
+            110
+          ]
+        ],
+        "confusion_matrix_labeled": {
+          "labels": [
+            "legitimate",
+            "spam"
+          ],
+          "matrix": [
+            [
+              110,
+              2
+            ],
+            [
+              3,
+              110
+            ]
+          ],
+          "true_negatives": 110,
+          "false_positives": 2,
+          "false_negatives": 3,
+          "true_positives": 110,
+          "by_label": {
+            "legitimate": {
+              "legitimate": 110,
+              "spam": 2
+            },
+            "spam": {
+              "legitimate": 3,
+              "spam": 110
+            }
+          }
+        },
+        "false_negatives": 3,
+        "false_positives": 2,
+        "support": {
+          "total": 225,
+          "legitimate": 112,
+          "spam": 113
+        },
+        "positive_label": "spam",
+        "labels": [
+          "legitimate",
+          "spam"
+        ],
+        "selection_score": 0.9760471976401179,
+        "train_time_seconds": 0.5912
+      },
+      "LogisticRegression": {
+        "accuracy": 0.9644444444444444,
+        "precision": 0.9338842975206612,
+        "recall": 1.0,
+        "f1_score": 0.9658119658119658,
+        "confusion_matrix": [
+          [
+            104,
+            8
+          ],
+          [
+            0,
+            113
+          ]
+        ],
+        "confusion_matrix_labeled": {
+          "labels": [
+            "legitimate",
+            "spam"
+          ],
+          "matrix": [
+            [
+              104,
+              8
+            ],
+            [
+              0,
+              113
+            ]
+          ],
+          "true_negatives": 104,
+          "false_positives": 8,
+          "false_negatives": 0,
+          "true_positives": 113,
+          "by_label": {
+            "legitimate": {
+              "legitimate": 104,
+              "spam": 8
+            },
+            "spam": {
+              "legitimate": 0,
+              "spam": 113
+            }
+          }
+        },
+        "false_negatives": 0,
+        "false_positives": 8,
+        "support": {
+          "total": 225,
+          "legitimate": 112,
+          "spam": 113
+        },
+        "positive_label": "spam",
+        "labels": [
+          "legitimate",
+          "spam"
+        ],
+        "selection_score": 0.9794871794871794,
+        "train_time_seconds": 0.658
+      }
+    },
+    "selected_model": "LogisticRegression",
+    "selection_criterion": "0.6 * validation_f1_score + 0.4 * validation_spam_recall",
+    "test": {
+      "LogisticRegression": {
+        "accuracy": 0.9777777777777777,
+        "precision": 0.9734513274336283,
+        "recall": 0.9821428571428571,
+        "f1_score": 0.9777777777777777,
+        "confusion_matrix": [
+          [
+            110,
+            3
+          ],
+          [
+            2,
+            110
+          ]
+        ],
+        "confusion_matrix_labeled": {
+          "labels": [
+            "legitimate",
+            "spam"
+          ],
+          "matrix": [
+            [
+              110,
+              3
+            ],
+            [
+              2,
+              110
+            ]
+          ],
+          "true_negatives": 110,
+          "false_positives": 3,
+          "false_negatives": 2,
+          "true_positives": 110,
+          "by_label": {
+            "legitimate": {
+              "legitimate": 110,
+              "spam": 3
+            },
+            "spam": {
+              "legitimate": 2,
+              "spam": 110
+            }
+          }
+        },
+        "false_negatives": 2,
+        "false_positives": 3,
+        "support": {
+          "total": 225,
+          "legitimate": 113,
+          "spam": 112
+        },
+        "positive_label": "spam",
+        "labels": [
+          "legitimate",
+          "spam"
+        ]
+      }
+    },
+    "model_artifact": {
+      "path": "models\\email_pipeline.joblib",
+      "size_bytes": 91209
+    }
+  },
+  "sms": {
+    "dataset": "datasets\\sms.csv",
+    "split_sizes": {
+      "total": 1284,
+      "train": 898,
+      "validation": 193,
+      "test": 193
+    },
+    "overlap": {
+      "exact": {
+        "train_val_unique": 0,
+        "train_test_unique": 0,
+        "val_test_unique": 0,
+        "val_rows_in_train": 0,
+        "test_rows_in_train": 0
+      },
+      "normalized": {
+        "train_val_unique": 3,
+        "train_test_unique": 3,
+        "val_test_unique": 1,
+        "val_rows_in_train": 3,
+        "test_rows_in_train": 3
+      }
+    },
+    "validation": {
+      "MultinomialNB": {
+        "accuracy": 0.9481865284974094,
+        "precision": 1.0,
+        "recall": 0.8969072164948454,
+        "f1_score": 0.9456521739130435,
+        "confusion_matrix": [
+          [
+            96,
+            0
+          ],
+          [
+            10,
+            87
+          ]
+        ],
+        "confusion_matrix_labeled": {
+          "labels": [
+            "ham",
+            "spam"
+          ],
+          "matrix": [
+            [
+              96,
+              0
+            ],
+            [
+              10,
+              87
+            ]
+          ],
+          "true_negatives": 96,
+          "false_positives": 0,
+          "false_negatives": 10,
+          "true_positives": 87,
+          "by_label": {
+            "ham": {
+              "ham": 96,
+              "spam": 0
+            },
+            "spam": {
+              "ham": 10,
+              "spam": 87
+            }
+          }
+        },
+        "false_negatives": 10,
+        "false_positives": 0,
+        "support": {
+          "total": 193,
+          "ham": 96,
+          "spam": 97
+        },
+        "positive_label": "spam",
+        "labels": [
+          "ham",
+          "spam"
+        ],
+        "selection_score": 0.9261541909457642,
+        "train_time_seconds": 0.0484
+      },
+      "LogisticRegression": {
+        "accuracy": 0.9533678756476683,
+        "precision": 0.9888888888888889,
+        "recall": 0.9175257731958762,
+        "f1_score": 0.9518716577540107,
+        "confusion_matrix": [
+          [
+            95,
+            1
+          ],
+          [
+            8,
+            89
+          ]
+        ],
+        "confusion_matrix_labeled": {
+          "labels": [
+            "ham",
+            "spam"
+          ],
+          "matrix": [
+            [
+              95,
+              1
+            ],
+            [
+              8,
+              89
+            ]
+          ],
+          "true_negatives": 95,
+          "false_positives": 1,
+          "false_negatives": 8,
+          "true_positives": 89,
+          "by_label": {
+            "ham": {
+              "ham": 95,
+              "spam": 1
+            },
+            "spam": {
+              "ham": 8,
+              "spam": 89
+            }
+          }
+        },
+        "false_negatives": 8,
+        "false_positives": 1,
+        "support": {
+          "total": 193,
+          "ham": 96,
+          "spam": 97
+        },
+        "positive_label": "spam",
+        "labels": [
+          "ham",
+          "spam"
+        ],
+        "selection_score": 0.938133303930757,
+        "train_time_seconds": 0.0585
+      }
+    },
+    "selected_model": "LogisticRegression",
+    "selection_criterion": "0.6 * validation_f1_score + 0.4 * validation_spam_recall",
+    "test": {
+      "LogisticRegression": {
+        "accuracy": 0.9637305699481865,
+        "precision": 0.968421052631579,
+        "recall": 0.9583333333333334,
+        "f1_score": 0.9633507853403142,
+        "confusion_matrix": [
+          [
+            94,
+            3
+          ],
+          [
+            4,
+            92
+          ]
+        ],
+        "confusion_matrix_labeled": {
+          "labels": [
+            "ham",
+            "spam"
+          ],
+          "matrix": [
+            [
+              94,
+              3
+            ],
+            [
+              4,
+              92
+            ]
+          ],
+          "true_negatives": 94,
+          "false_positives": 3,
+          "false_negatives": 4,
+          "true_positives": 92,
+          "by_label": {
+            "ham": {
+              "ham": 94,
+              "spam": 3
+            },
+            "spam": {
+              "ham": 4,
+              "spam": 92
+            }
+          }
+        },
+        "false_negatives": 4,
+        "false_positives": 3,
+        "support": {
+          "total": 193,
+          "ham": 97,
+          "spam": 96
+        },
+        "positive_label": "spam",
+        "labels": [
+          "ham",
+          "spam"
+        ]
+      }
+    },
+    "model_artifact": {
+      "path": "models\\sms_pipeline.joblib",
+      "size_bytes": 55964
+    }
+  },
+  "url": {
+    "dataset": "datasets\\urls.csv",
+    "split_sizes": {
+      "total": 1600,
+      "train": 1120,
+      "validation": 240,
+      "test": 240
+    },
+    "overlap": {
+      "exact": {
+        "train_val_unique": 0,
+        "train_test_unique": 0,
+        "val_test_unique": 0,
+        "val_rows_in_train": 0,
+        "test_rows_in_train": 0
+      },
+      "normalized": {
+        "train_val_unique": 3,
+        "train_test_unique": 1,
+        "val_test_unique": 0,
+        "val_rows_in_train": 3,
+        "test_rows_in_train": 1
+      }
+    },
+    "validation": {
+      "LogisticRegression": {
+        "accuracy": 0.7416666666666667,
+        "precision": 0.8020833333333334,
+        "recall": 0.6416666666666667,
+        "f1_score": 0.7129629629629629,
+        "confusion_matrix": [
+          [
+            101,
+            19
+          ],
+          [
+            43,
+            77
+          ]
+        ],
+        "confusion_matrix_labeled": {
+          "labels": [
+            "legitimate",
+            "phishing"
+          ],
+          "matrix": [
+            [
+              101,
+              19
+            ],
+            [
+              43,
+              77
+            ]
+          ],
+          "true_negatives": 101,
+          "false_positives": 19,
+          "false_negatives": 43,
+          "true_positives": 77,
+          "by_label": {
+            "legitimate": {
+              "legitimate": 101,
+              "phishing": 19
+            },
+            "phishing": {
+              "legitimate": 43,
+              "phishing": 77
+            }
+          }
+        },
+        "false_negatives": 43,
+        "false_positives": 19,
+        "support": {
+          "total": 240,
+          "legitimate": 120,
+          "phishing": 120
+        },
+        "positive_label": "phishing",
+        "labels": [
+          "legitimate",
+          "phishing"
+        ],
+        "selection_score": 0.6844444444444444,
+        "train_time_seconds": 0.0484
+      }
+    },
+    "selected_model": "LogisticRegression",
+    "selection_criterion": "0.6 * validation_f1_score + 0.4 * validation_spam_recall",
+    "test": {
+      "LogisticRegression": {
+        "accuracy": 0.7083333333333334,
+        "precision": 0.7906976744186046,
+        "recall": 0.5666666666666667,
+        "f1_score": 0.6601941747572816,
+        "confusion_matrix": [
+          [
+            102,
+            18
+          ],
+          [
+            52,
+            68
+          ]
+        ],
+        "confusion_matrix_labeled": {
+          "labels": [
+            "legitimate",
+            "phishing"
+          ],
+          "matrix": [
+            [
+              102,
+              18
+            ],
+            [
+              52,
+              68
+            ]
+          ],
+          "true_negatives": 102,
+          "false_positives": 18,
+          "false_negatives": 52,
+          "true_positives": 68,
+          "by_label": {
+            "legitimate": {
+              "legitimate": 102,
+              "phishing": 18
+            },
+            "phishing": {
+              "legitimate": 52,
+              "phishing": 68
+            }
+          }
+        },
+        "false_negatives": 52,
+        "false_positives": 18,
+        "support": {
+          "total": 240,
+          "legitimate": 120,
+          "phishing": 120
+        },
+        "positive_label": "phishing",
+        "labels": [
+          "legitimate",
+          "phishing"
+        ]
+      }
+    },
+    "model_artifact": {
+      "path": "models\\url_pipeline.joblib",
+      "size_bytes": 1395
+    }
+  }
+}
